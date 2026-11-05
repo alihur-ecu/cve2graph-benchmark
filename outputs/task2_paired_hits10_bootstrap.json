@@ -1,0 +1,25 @@
+{
+  "metric": "paired_hits_at_10_difference",
+  "contrast": "phase26_fine_tuned_cross_encoder_minus_base_fusion",
+  "query_count": 2000,
+  "resample_count": 1000,
+  "seed": 20260524,
+  "query_order": "sorted CVE identifier",
+  "percentile": "linear interpolation at 0.025 and 0.975",
+  "point_estimate": 0.1615,
+  "lower": 0.1449875,
+  "upper": 0.178,
+  "point_estimate_rounded_3dp": 0.162,
+  "lower_rounded_3dp": 0.145,
+  "upper_rounded_3dp": 0.178,
+  "inputs": [
+    {
+      "path": "outputs/cve_cwe_benchmark_test_results.json",
+      "sha256": "af619d6601ee5199afd587c12c9eaeb0fed779334a91eae4e9991a99dbc999ca"
+    },
+    {
+      "path": "outputs/cve_cwe_phase26_test_results.json",
+      "sha256": "68521b08f81e796dac0c022cc7bd49c5fc139089babd5366e7405caaa1e32d3a"
+    }
+  ]
+}

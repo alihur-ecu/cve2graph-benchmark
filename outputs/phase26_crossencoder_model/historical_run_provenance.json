@@ -1,0 +1,13 @@
+{
+  "note": "Reconstructed from the pinned test record. The split path is the locked file in this tree, and its sha256 was computed from that file.",
+  "base_model_id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "base_model_revision": null,
+  "prior_epochs": 2,
+  "epochs_this_run": 1,
+  "total_epochs": 3,
+  "resumed_from": "outputs/phase26_igpu_benchmark_model",
+  "bf16": true,
+  "negatives": 4,
+  "splits_file": "experiments/splits/cve_cwe_splits.json",
+  "splits_sha256": "a1e04943d876817b3d8b224d5cfdcd3d3870c23cfba1a078c4f3a979695061b9"
+}

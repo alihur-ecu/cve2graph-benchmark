@@ -1,0 +1,4 @@
+requests>=2.28
+neo4j>=5.0
+ijson>=3.2
+pytest>=7.0

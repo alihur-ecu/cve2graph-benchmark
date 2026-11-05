@@ -1,0 +1,51 @@
+cve_id,technique_id,technique_name,final_relation,adjudicated,evidence_span,reason
+CVE-2023-0750,T1040,Network Sniffing,not_relevant,false,,Bypassing a front-end authentication check is a different action from passively sniffing network traffic.
+CVE-2023-0793,T1110,Brute Force,relevant,false,Weak Password Requirements in GitHub repository thorsten/phpmyfaq prior to 3.1.11.,"Weak password requirements are the same action as brute force, because access depends on guessing a password the product allows to be weak."
+CVE-2023-1693,T1548,Abuse Elevation Control Mechanism,unsure,false,,
+CVE-2023-20939,T1499.004,Application or System Exploitation,not_relevant,false,,Memory corruption that yields local privilege escalation is a different action from exploiting a crash to deny availability.
+CVE-2023-21339,T1499,Endpoint Denial of Service,relevant,false,trigger ANR by showing a malicious message due to resource exhaustion,Making an application unresponsive by resource exhaustion is the same action as endpoint denial of service.
+CVE-2023-21777,T1548,Abuse Elevation Control Mechanism,unsure,false,Azure App Service on Azure Stack Hub Elevation of Privilege Vulnerability,"The text is only a title naming elevation of privilege, with no mechanism that shows an elevation control is abused."
+CVE-2023-24049,T1110,Brute Force,not_relevant,false,,
+CVE-2023-24502,T1110,Brute Force,relevant,false,an easily calculated password,"An easily calculated access-point password is the same action as brute force, because access comes from deriving or guessing that password."
+CVE-2023-24720,T1574.010,Services File Permissions Weakness,not_relevant,false,,Uploading a crafted EPUB to run code is a different action from replacing a service binary because of weak file permissions.
+CVE-2023-24852,T1548,Abuse Elevation Control Mechanism,unsure,false,,
+CVE-2023-2523,T1574.010,Services File Permissions Weakness,not_relevant,false,,Unrestricted upload through a web handler is a different action from replacing a service binary.
+CVE-2023-25655,T1574.010,Services File Permissions Weakness,not_relevant,false,,Uploading any file in the management system is a different action from replacing a service binary.
+CVE-2023-26261,T1574.006,Dynamic Linker Hijacking,not_relevant,false,,Blind XPath injection that steals another user's session is a different action from hijacking the dynamic linker.
+CVE-2023-26597,T1499,Endpoint Denial of Service,relevant,false,Controller DoS due to buffer overflow,A controller denial of service caused by a crafted message is the same action as endpoint denial of service.
+CVE-2023-27298,T1574.007,Path Interception by PATH Environment Variable,unsure,false,Uncontrolled search path in the WULT software,"The text describes an uncontrolled search path and does not name the PATH environment variable, so the PATH-specific action stays unconfirmed."
+CVE-2023-2754,T1056.004,Credential API Hooking,not_relevant,false,,Letting another device on the local network see DNS queries is a different action from hooking credential API functions.
+CVE-2023-27963,T1211,Exploitation for Stealth,not_relevant,false,,"A shortcut using sensitive data without a prompt is a missing authorization check, not exploitation that hides activity from detection."
+CVE-2023-28121,T1548,Abuse Elevation Control Mechanism,relevant,false,allows an unauthenticated attacker to send requests on behalf of an elevated user,
+CVE-2023-2828,T1498.001,Direct Network Flood,not_relevant,false,,Exceeding a DNS resolver cache limit by query order is a different action from a high-volume direct network flood.
+CVE-2023-29627,T1574.010,Services File Permissions Weakness,not_relevant,false,,Arbitrary file upload that runs code is a different action from replacing a service binary.
+CVE-2023-29657,T1574.010,Services File Permissions Weakness,not_relevant,false,,Uploading a zip of PHP pages is a different action from replacing a service binary.
+CVE-2023-30264,T1574.010,Services File Permissions Weakness,not_relevant,false,,Unrestricted file upload in an admin template handler is a different action from replacing a service binary.
+CVE-2023-31017,T1003,OS Credential Dumping,not_relevant,false,,Writing arbitrary data through reparse points is a different action from dumping OS credential material.
+CVE-2023-3116,T1574.010,Services File Permissions Weakness,relevant,false,allow a local attacker get confidential information or rewrite sensitive file through incorrect default permissions,
+CVE-2023-31412,T1110.002,Password Cracking,relevant,false,"If an attacker manages to retrieve the hash, it could lead to collision attacks and the potential retrieval of the password.",Recovering a password from a retrieved weak hash is the same action as password cracking.
+CVE-2023-32619,T1552.001,Credentials In Files,not_relevant,false,,Logging in with hard-coded credentials is a different action from searching filesystems for stored credential files.
+CVE-2023-3273,T1027.009,Embedded Payloads,not_relevant,false,,Changing device settings because access control is missing is a different action from embedding a payload inside another file.
+CVE-2023-33563,T1548,Abuse Elevation Control Mechanism,not_relevant,false,,Taking over an account by changing its email or password without verification is a different action from abusing an elevation control.
+CVE-2023-36052,T1606.001,Web Cookies,not_relevant,false,,
+CVE-2023-36540,T1574.007,Path Interception by PATH Environment Variable,unsure,false,Untrusted search path in the installer for Zoom Desktop Client for Windows,"The text describes an untrusted search path in an installer and does not name the PATH environment variable, so the PATH-specific action stays unconfirmed."
+CVE-2023-36859,T1027.006,HTML Smuggling,not_relevant,false,,Injecting arbitrary commands is a different action from smuggling a payload inside an HTML file.
+CVE-2023-37427,T1027.006,HTML Smuggling,not_relevant,false,,Running arbitrary commands through a web management interface is a different action from HTML smuggling.
+CVE-2023-37912,T1574.005,Executable Installer File Permissions Weakness,not_relevant,false,,A wiki macro running in a higher-privilege context is a different action from overwriting an installer binary.
+CVE-2023-37949,T1211,Exploitation for Stealth,not_relevant,false,,Capturing stored credentials through a missing permission check is a different action from exploiting a flaw to hide from detection.
+CVE-2023-38497,T1574.010,Services File Permissions Weakness,not_relevant,false,,Another local user editing world-writable extracted crate files is a different action from replacing a Windows service binary.
+CVE-2023-38543,T1498.001,Direct Network Flood,not_relevant,false,,A local denial of service from a vulnerable configuration is a different action from a high-volume direct network flood.
+CVE-2023-38721,T1548,Abuse Elevation Control Mechanism,relevant,false,local privilege escalation vulnerability. A malicious actor could gain access to a command line with elevated privileges allowing root access to the host operating system,
+CVE-2023-39382,T1574.006,Dynamic Linker Hijacking,not_relevant,false,,An input-validation bug that restarts virtual machines is a different action from dynamic linker hijacking.
+CVE-2023-39970,T1574.010,Services File Permissions Weakness,not_relevant,false,,Unrestricted file upload that leads to remote code execution is a different action from replacing a service binary.
+CVE-2023-4009,T1548,Abuse Elevation Control Mechanism,relevant,false,authenticated user with project owner or project user admin access to generate an API key with the privileges of org owner resulting in privilege escalation,
+CVE-2023-40165,T1574.006,Dynamic Linker Hijacking,not_relevant,false,,Replacing a published gem through weak input checks is a different action from dynamic linker hijacking.
+CVE-2023-41061,T1574.006,Dynamic Linker Hijacking,not_relevant,false,,Code execution from a crafted attachment is a different action from hijacking the dynamic linker.
+CVE-2023-41121,T1499,Endpoint Denial of Service,relevant,false,remote attackers can cause system service processes to crash,Crashing system service processes so the service is unavailable is the same action as endpoint denial of service.
+CVE-2023-41450,T1027.006,HTML Smuggling,not_relevant,false,,Executing code through a request parameter is a different action from HTML smuggling.
+CVE-2023-41984,T1027.006,HTML Smuggling,not_relevant,false,,An app executing code with kernel privileges after a memory-handling bug is a different action from HTML smuggling.
+CVE-2023-43321,T1574.010,Services File Permissions Weakness,not_relevant,false,,A file-upload flaw that runs code is a different action from replacing a service binary.
+CVE-2023-4357,T1574.006,Dynamic Linker Hijacking,not_relevant,false,,Bypassing file-access checks with a crafted HTML page is a different action from dynamic linker hijacking.
+CVE-2023-44487,T1499,Endpoint Denial of Service,unsure,false,,
+CVE-2023-44846,T1027.006,HTML Smuggling,not_relevant,false,,Executing code through an admin PHP component is a different action from HTML smuggling.
+CVE-2023-46428,T1574.010,Services File Permissions Weakness,not_relevant,false,,Arbitrary file upload that runs code is a different action from replacing a service binary.

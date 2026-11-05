@@ -1,0 +1,33 @@
+{
+  "phase": "task3_attrition_funnel",
+  "description": "Task 3 attrition funnel breakdown",
+  "run_at": "2026-06-13T05:53:30.341001+00:00",
+  "n_test_cves": 2000,
+  "funnel": {
+    "n_have_rankable_cwe": 2000,
+    "n_reach_capec_bridge": 1565,
+    "n_reach_attack_gold": 623
+  },
+  "attrition": {
+    "no_cwe_in_nvd": 0,
+    "cwe_present_no_description": 0,
+    "cwe_present_no_capec_bridge": 435,
+    "capec_reached_no_gold_attack": 942,
+    "total_unevaluable": 1377
+  },
+  "bottleneck_ranking": [
+    [
+      "CAPEC\u2192ATT&CK gold mapping",
+      942
+    ],
+    [
+      "CAPEC XML bridge (MITRE maintenance)",
+      435
+    ],
+    [
+      "NVD CWE labelling",
+      0
+    ]
+  ],
+  "paper_note": "Add to Table 2 \u00a74.1 footnote \u00a7: Of the 1377 unevaluable Task 3 CVEs, 0 lack a rankable CWE label (NVD bottleneck), 435 have a CWE but no CAPEC EXPLOITED_BY bridge (MITRE XML maintenance gap), and 942 reach CAPEC but have no GOLD_MAPS_TO ATT&CK target (CAPEC\u2192ATT&CK coverage gap)."
+}

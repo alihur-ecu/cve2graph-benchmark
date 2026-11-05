@@ -1,0 +1,32 @@
+{
+  "script": "experiments/train_cve_cwe_crossencoder.py",
+  "appendix_command_args": {
+    "data_dir": "experiments/data",
+    "epochs": 3,
+    "negatives": 4
+  },
+  "base_model_id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "num_labels": 1,
+  "max_length": 512,
+  "loss": "torch.nn.BCEWithLogitsLoss",
+  "optimiser": "torch.optim.AdamW",
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "weight_decay_excluded_parameter_names": [
+    "bias",
+    "LayerNorm.bias",
+    "LayerNorm.weight"
+  ],
+  "train_batch_size": 32,
+  "warmup_steps": 100,
+  "seed": 42,
+  "negative_count": 4,
+  "device_hardcoded": false,
+  "positive_selection": "One positive per training CVE: the first identifier produced by iterating set(gold_by_cve[cve]) that is present in the loaded CWE map. The split writer stores each source-assigned list with sorted(). Other source-assigned CWEs are not additional positives.",
+  "negative_selection": "Highest ranked CWEs from the bi-encoder and TF-IDF fusion ranking at embedding weight 0.55 that fall outside the full source-assigned set, up to the negative count.",
+  "fit_call": "The appendix command does not pass --bf16 or --device. train_crossencoder then calls CrossEncoder.fit without a loss, optimiser, learning rate, or weight decay argument. Those four values are the defaults of CrossEncoder.fit in sentence-transformers 3.4.1, the pin in requirements-ml.txt, with BCEWithLogitsLoss selected because num_labels is 1. The script constant RANDOM_SEED is 42 and is passed into pair construction, which does not draw from it.",
+  "checkpoint_rule": "The Step 6 command does not pass --bf16 or --resume-from. train_crossencoder calls CrossEncoder.fit with output_path set to the model directory and without an evaluator argument, then calls model.save on that same directory. The script does not pass save_best_model or checkpoint_path.",
+  "splits_file": "experiments/splits/cve_cwe_splits.json",
+  "splits_sha256": "a1e04943d876817b3d8b224d5cfdcd3d3870c23cfba1a078c4f3a979695061b9",
+  "note": "This file is the release-time recipe, not a claim that it bitwise-reproduces the archived checkpoint."
+}

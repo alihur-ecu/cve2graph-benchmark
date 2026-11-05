@@ -1,0 +1,391 @@
+# CVE2Graph Neo4j implementation mapping
+# Records Neo4j labels, relationship types, and property keys for the
+# conceptual terms in cve2graph.ttl (paper snapshot 2026-05-23,
+# ontology v1.3). This file owl:imports the TBox; catalog-v001.xml
+# resolves the ontology IRI locally.
+#
+# Store names follow the live graph. EXPLOITED_BY is the relationship
+# type for the conceptual property exploitedVia.
+# Implementers may bind vulnerability: to the same IRI as : .
+
+@prefix :      <https://cve2graph.org/ns/ontology#> .
+@prefix capec: <https://capec.mitre.org/data/xsd/ap_schema_latest#> .
+@prefix cwe:   <https://cwe.mitre.org/data/xsd/cwe_schema_latest#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+################################################################################
+# Mapping ontology
+################################################################################
+
+<https://cve2graph.org/ns/ontology/neo4j-mapping>
+    a owl:Ontology ;
+    owl:versionIRI <https://cve2graph.org/ns/ontology/neo4j-mapping/1.3> ;
+    owl:versionInfo "1.3" ;
+    owl:imports <https://cve2graph.org/ns/ontology> ;
+    rdfs:label "CVE2Graph Neo4j mapping"@en ;
+    rdfs:comment """Neo4j labels, relationship types, and property keys for
+terms in the CVE2Graph TBox."""@en ;
+    dcterms:title "CVE2Graph Neo4j mapping"@en ;
+    dcterms:created "2026-08-31"^^xsd:date ;
+    dcterms:modified "2026-09-02"^^xsd:date .
+
+################################################################################
+# Annotation properties
+################################################################################
+
+:neo4jLabel
+    a owl:AnnotationProperty ;
+    rdfs:label "Neo4j label"@en ;
+    rdfs:comment "Neo4j node label in the live graph. Additive v1.1 labels are extra labels on the same node, not replacements."@en .
+
+:neo4jAlsoHasLabel
+    a owl:AnnotationProperty ;
+    rdfs:label "Neo4j also has label"@en ;
+    rdfs:comment "Additional Neo4j label that co-occurs on the same node (multi-label). Informational only."@en .
+
+:neo4jRelType
+    a owl:AnnotationProperty ;
+    rdfs:label "Neo4j relationship type"@en ;
+    rdfs:comment "Neo4j relationship type in the live graph."@en .
+
+:neo4jProperty
+    a owl:AnnotationProperty ;
+    rdfs:label "Neo4j property"@en ;
+    rdfs:comment "Neo4j property key in the live graph (snake_case)."@en .
+
+################################################################################
+# Class → Neo4j label
+# Organisational grouping classes have no Neo4j label and are omitted.
+################################################################################
+
+:Vulnerability
+    :neo4jLabel "Vulnerability" .
+
+:Software
+    :neo4jLabel "Software" .
+
+:Mitigation
+    :neo4jLabel "Mitigation" .
+
+cwe:Weakness
+    :neo4jLabel "Weakness" .
+
+:AttackPattern
+    :neo4jLabel "AttackPattern" .
+
+capec:Attack_Pattern
+    :neo4jLabel "CAPEC" ;
+    :neo4jAlsoHasLabel "AttackPattern" .
+
+:Technique
+    :neo4jLabel "Technique" ;
+    :neo4jAlsoHasLabel "AttackPattern" .
+
+:Tactic
+    :neo4jLabel "Tactic" .
+
+:ThreatActor
+    :neo4jLabel "ThreatActor" .
+
+:Malware
+    :neo4jLabel "Malware" .
+
+:Tool
+    :neo4jLabel "Tool" .
+
+:BenchmarkDataset
+    :neo4jLabel "BenchmarkDataset" .
+
+:PublicBenchmarkCVE
+    :neo4jLabel "PublicBenchmarkCVE" ;
+    :neo4jAlsoHasLabel "Vulnerability" .
+
+################################################################################
+# Object property → Neo4j relationship type
+################################################################################
+
+:hasWeakness
+    :neo4jRelType "HAS_WEAKNESS" .
+
+:affects
+    :neo4jRelType "AFFECTS" .
+
+:remediates
+    :neo4jRelType "REMEDIATES" .
+
+:childOf
+    :neo4jRelType "CHILD_OF" .
+
+:exploitedVia
+    :neo4jRelType "EXPLOITED_BY" .
+
+# Neo4j relationship type EXPLOITED_BY corresponds to exploitedVia.
+
+:capecChildOf
+    :neo4jRelType "CAPEC_CHILD_OF" .
+
+:belongsToTactic
+    :neo4jRelType "BELONGS_TO_TACTIC" .
+
+:usesTechnique
+    :neo4jRelType "USES_TECHNIQUE" .
+
+:uses
+    :neo4jRelType "USES" .
+
+:usesSoftware
+    :neo4jRelType "USES_SOFTWARE" .
+
+:implementsTechnique
+    :neo4jRelType "IMPLEMENTS_TECHNIQUE" .
+
+:goldMapsTo
+    :neo4jRelType "GOLD_MAPS_TO" .
+
+:candidateMapsTo
+    :neo4jRelType "CANDIDATE_MAPS_TO" .
+
+:mapsTo
+    :neo4jRelType "MAPS_TO" .
+
+:inBenchmarkSplit
+    :neo4jRelType "IN_BENCHMARK_SPLIT" .
+
+################################################################################
+# Data property → Neo4j property key
+################################################################################
+
+:id
+    :neo4jProperty "id" .
+
+:name
+    :neo4jProperty "name" .
+
+:description
+    :neo4jProperty "description" .
+
+:source
+    :neo4jProperty "source" .
+
+:createdFrom
+    :neo4jProperty "created_from" .
+
+:publishedDate
+    :neo4jProperty "published_date" .
+
+:lastModifiedDate
+    :neo4jProperty "last_modified_date" .
+
+:cvssV3Score
+    :neo4jProperty "cvss_v3_score" .
+
+:cvssVector
+    :neo4jProperty "cvss_vector" .
+
+:severity
+    :neo4jProperty "severity" .
+
+:cvssAv
+    :neo4jProperty "cvss_av" .
+
+:cvssAc
+    :neo4jProperty "cvss_ac" .
+
+:cvssPr
+    :neo4jProperty "cvss_pr" .
+
+:cvssUi
+    :neo4jProperty "cvss_ui" .
+
+:cvssScope
+    :neo4jProperty "cvss_scope" .
+
+:cvssC
+    :neo4jProperty "cvss_c" .
+
+:cvssI
+    :neo4jProperty "cvss_i" .
+
+:cvssA
+    :neo4jProperty "cvss_a" .
+
+:inKev
+    :neo4jProperty "in_kev" .
+
+:kevVendorProject
+    :neo4jProperty "kev_vendor_project" .
+
+:kevProduct
+    :neo4jProperty "kev_product" .
+
+:kevVulnerabilityName
+    :neo4jProperty "kev_vulnerability_name" .
+
+:kevDateAdded
+    :neo4jProperty "kev_date_added" .
+
+:kevDueDate
+    :neo4jProperty "kev_due_date" .
+
+:knownRansomwareCampaignUse
+    :neo4jProperty "known_ransomware_campaign_use" .
+
+:epssScore
+    :neo4jProperty "epss_score" .
+
+:epssPercentile
+    :neo4jProperty "epss_percentile" .
+
+:hasExploitDb
+    :neo4jProperty "has_exploit_db" .
+
+:exploitdbIds
+    :neo4jProperty "exploitdb_ids" .
+
+:exploitdbUrls
+    :neo4jProperty "exploitdb_urls" .
+
+:exploitdbCount
+    :neo4jProperty "exploitdb_count" .
+
+:publicCve2attckOverlap
+    :neo4jProperty "public_cve2attck_overlap" .
+
+:publicCve2attckLoadedAt
+    :neo4jProperty "public_cve2attck_loaded_at" .
+
+:cpeUri
+    :neo4jProperty "cpe_uri" .
+
+:vendor
+    :neo4jProperty "vendor" .
+
+:product
+    :neo4jProperty "product" .
+
+:version
+    :neo4jProperty "version" .
+
+:targetSw
+    :neo4jProperty "target_sw" .
+
+:targetHw
+    :neo4jProperty "target_hw" .
+
+:url
+    :neo4jProperty "url" .
+
+:referenceType
+    :neo4jProperty "type" .
+
+:abstractionLevel
+    :neo4jProperty "abstraction_level" .
+
+:xMitrePlatforms
+    :neo4jProperty "x_mitre_platforms" .
+
+:killChainPhase
+    :neo4jProperty "kill_chain_phase" .
+
+:shortName
+    :neo4jProperty "shortname" .
+
+:aliases
+    :neo4jProperty "aliases" .
+
+:motivation
+    :neo4jProperty "motivation" .
+
+:countryOrigin
+    :neo4jProperty "country_origin" .
+
+:malwareTypes
+    :neo4jProperty "malware_types" .
+
+:toolTypes
+    :neo4jProperty "tool_types" .
+
+:platforms
+    :neo4jProperty "platforms" .
+
+:isFamily
+    :neo4jProperty "is_family" .
+
+:sourceUrl
+    :neo4jProperty "source_url" .
+
+:task
+    :neo4jProperty "task" .
+
+:annotationPolicy
+    :neo4jProperty "annotation_policy" .
+
+:updatedAt
+    :neo4jProperty "updated_at" .
+
+:isPrimary
+    :neo4jProperty "is_primary" .
+
+:vulnerableVersionStart
+    :neo4jProperty "vulnerable_version_start" .
+
+:vulnerableVersionEnd
+    :neo4jProperty "vulnerable_version_end" .
+
+:requiresReboot
+    :neo4jProperty "requires_reboot" .
+
+:likelihood
+    :neo4jProperty "likelihood" .
+
+:taxonomyName
+    :neo4jProperty "taxonomy_name" .
+
+:entryId
+    :neo4jProperty "entry_id" .
+
+:entryName
+    :neo4jProperty "entry_name" .
+
+:method
+    :neo4jProperty "method" .
+
+:score
+    :neo4jProperty "score" .
+
+:rank
+    :neo4jProperty "rank" .
+
+:evidence
+    :neo4jProperty "evidence" .
+
+:generatedAt
+    :neo4jProperty "generated_at" .
+
+:benchmarkHit
+    :neo4jProperty "benchmark_hit" .
+
+:confidenceScore
+    :neo4jProperty "confidence_score" .
+
+:lastObserved
+    :neo4jProperty "last_observed" .
+
+:derivedFromRelationship
+    :neo4jProperty "derived_from_relationship" .
+
+:split
+    :neo4jProperty "split" .
+
+:rowCount
+    :neo4jProperty "row_count" .
+
+:externalLabelCount
+    :neo4jProperty "external_label_count" .
+
+:hasExternalAttackLabel
+    :neo4jProperty "has_external_attack_label" .

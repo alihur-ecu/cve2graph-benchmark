@@ -1,0 +1,7 @@
+# Optional dependencies for dense embedding and ML experiments.
+# Keep separate from requirements.txt so the core Neo4j ETL remains lightweight.
+networkx>=3.0
+numpy>=1.24
+scikit-learn>=1.4
+sentence-transformers==3.4.1
+pykeen>=1.10

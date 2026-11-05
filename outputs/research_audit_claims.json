@@ -1,0 +1,124 @@
+{
+  "checks": [
+    {
+      "check": "Phase26 Hits@10",
+      "claimed": 0.717,
+      "actual": 0.7165,
+      "delta": 0.0005,
+      "status": "OK"
+    },
+    {
+      "check": "Phase26 MRR",
+      "claimed": 0.603,
+      "actual": 0.602628,
+      "delta": 0.000372,
+      "status": "OK"
+    },
+    {
+      "check": "Phase28 Hits@10",
+      "claimed": 0.497,
+      "actual": 0.497,
+      "delta": 0.0,
+      "status": "OK"
+    },
+    {
+      "check": "Phase28 MRR",
+      "claimed": 0.318,
+      "actual": 0.317675,
+      "delta": 0.000325,
+      "status": "OK"
+    },
+    {
+      "check": "Phase24 base CWE Hits@10",
+      "claimed": 0.555,
+      "actual": 0.555,
+      "delta": 0.0,
+      "status": "OK"
+    },
+    {
+      "check": "Task1 rigorous Hits@10",
+      "claimed": 0.857,
+      "actual": 0.857143,
+      "delta": 0.000143,
+      "status": "OK"
+    },
+    {
+      "check": "Task1 rigorous MRR",
+      "claimed": 0.542,
+      "actual": 0.541739,
+      "delta": 0.000261,
+      "status": "OK"
+    },
+    {
+      "check": "Proxy P24 Hits@10",
+      "claimed": 0.273,
+      "actual": 0.272873,
+      "delta": 0.000127,
+      "status": "OK"
+    },
+    {
+      "check": "Proxy P25 Hits@10",
+      "claimed": 0.294,
+      "actual": 0.29374,
+      "delta": 0.00026,
+      "status": "OK"
+    },
+    {
+      "check": "Proxy P26 Hits@10",
+      "claimed": 0.267,
+      "actual": 0.266453,
+      "delta": 0.000547,
+      "status": "OK"
+    },
+    {
+      "check": "Phase27 test Hits@10 (val-selected K)",
+      "claimed": 0.303,
+      "actual": 0.303371,
+      "delta": 0.000371,
+      "status": "OK"
+    },
+    {
+      "check": "Phase27 MRR",
+      "claimed": 0.137,
+      "actual": 0.136511,
+      "delta": 0.000489,
+      "status": "OK"
+    },
+    {
+      "check": "Phase27 selected K",
+      "claimed": "K=3",
+      "actual": "K=3 protocol=val_select_test_evaluate",
+      "status": "INFO"
+    },
+    {
+      "check": "Task4 technique popularity Hits@10",
+      "claimed": 0.227,
+      "actual": 0.227174,
+      "delta": 0.000174,
+      "status": "OK"
+    },
+    {
+      "check": "Task4 popularity+bridge 50/50 Hits@10",
+      "claimed": 0.236,
+      "actual": 0.23587,
+      "delta": 0.00013,
+      "status": "OK"
+    },
+    {
+      "check": "Task4 PPMI/SVD multipartite Hits@10",
+      "claimed": 0.089,
+      "actual": 0.08913,
+      "delta": 0.00013,
+      "status": "OK"
+    },
+    {
+      "check": "Task4 DistMult multipartite Hits@10",
+      "claimed": 0.123,
+      "actual": 0.122826,
+      "delta": 0.000174,
+      "status": "OK"
+    }
+  ],
+  "mismatch_count": 0,
+  "tolerance": 0.002
+}

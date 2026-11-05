@@ -1,0 +1,39 @@
+CVE2Graph database snapshot
+
+This database is a derived snapshot for the CVE2Graph benchmark. Keep this file with neo4j.dump.
+
+
+CVE, CWE, CAPEC, and MITRE ATT&CK
+
+This snapshot copies names and English descriptions from CVE, CWE, CAPEC, and MITRE ATT&CK. Any copy must keep MITRE's copyright designation and the CVE, CWE, CAPEC, and ATT&CK terms of use. ATT&CK is a MITRE trademark.
+
+https://www.cve.org/Legal/TermsOfUse
+https://cwe.mitre.org/about/termsofuse.html
+https://capec.mitre.org/about/termsofuse.html
+https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+
+
+NVD
+
+This product uses data from the NVD API but is not endorsed or certified by the NVD. CVSS and CPE come from NVD.
+
+
+CISA KEV
+
+CISA KEV fields are from the KEV catalogue, distributed under CC0 1.0. No CISA logo or DHS seal is included.
+
+https://www.cisa.gov/sites/default/files/licenses/kev/license.txt
+
+
+EPSS
+
+EPSS scores should be attributed to FIRST / Empirical Security.
+
+https://www.first.org/epss
+
+
+Exploit-DB
+
+Exploit-DB contributes identifiers and URLs only. Exploit code and write-ups were not copied. The Exploit-DB catalogue is GPL-2.0.
+
+https://gitlab.com/exploit-database/exploitdb

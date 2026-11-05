@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-08-07T09:38:01Z",
+  "neo4j_version": "2026.04.0",
+  "edition": "community",
+  "source_container": "cve2graph-neo4j",
+  "source_volume": "cve2graph_neo4j_data",
+  "files": {
+    "neo4j.dump": {
+      "sha256": "a3abda0e7f245bc6794a4720e53f3fca2e9465932a26711634d5b5092332f677",
+      "approx_size": "133M",
+      "role": "user database (full graph)"
+    }
+  },
+  "counts_at_dump": {
+    "nodes": 454116,
+    "relationships": 1518401,
+    "Vulnerability": 149115,
+    "Weakness": 1006,
+    "CAPEC": 559,
+    "Technique": 918,
+    "ThreatActor": 178,
+    "HAS_WEAKNESS": 151618,
+    "GOLD_MAPS_TO": 271,
+    "CANDIDATE_MAPS_TO": 44720
+  },
+  "tool": "neo4j-admin database dump"
+}

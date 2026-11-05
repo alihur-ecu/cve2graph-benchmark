@@ -1,0 +1,1397 @@
+# CVE2Graph ontology (OWL 2 DL)
+# Conceptual TBox for the CVE2Graph knowledge-graph schema
+# (paper snapshot 2026-05-23, ontology v1.3).
+# Bindings to the Neo4j property-graph implementation are in
+# cve2graph-neo4j-mapping.ttl. Turtle is the source.
+#
+# CWE Weakness and CAPEC Attack_Pattern are reused via their published
+# XSD# local-name IRIs; those XSDs are not imported. Other catalogues
+# stay annotation-aligned. This namespace holds mapping, evaluation, and
+# graph terms. STIX, ATT&CK, and UCO TBoxes are not imported.
+#
+# Version pins (paper snapshot)
+#   CWE XML v4.20 (content 2026-04-30)
+#   CAPEC XML v3.9 (content 2023-01-24)
+#   ATT&CK Enterprise / Mobile / ICS STIX spec v3.3.0 (content 2026-05-12)
+#   Graph snapshot captured 2026-05-23
+#   NVD CVE 2.0 feeds last modified 2026-05-22
+#
+# Alignment targets used below (class-level; documented, not imported):
+#   CVE / NVD  https://www.cve.org/
+#              https://nvd.nist.gov/vuln
+#   STIX 2.1   https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html
+#              vulnerability     #_q5ytzmajn6re
+#              attack-pattern    #_axjijf603msy
+#              course-of-action  #_a925mpw39txn   (seeAlso only for Mitigation)
+#              intrusion-set     #_5ol9xlbbnrdn
+#              malware           #_s5l7katgbp09
+#              tool              #_z4voa9ndw8v
+#   CWE        https://cwe.mitre.org/data/xsd/cwe_schema_latest#Weakness
+#              (XSD not imported)
+#   CAPEC      https://capec.mitre.org/data/xsd/ap_schema_latest#Attack_Pattern
+#              (XSD not imported)
+#   ATT&CK     https://attack.mitre.org/
+#              techniques / tactics / groups / software
+#              x-mitre-tactic: ATT&CK STIX custom object (not an OASIS SDO)
+#   CPE        https://nvd.nist.gov/products/cpe
+#   CVSS v3    https://www.first.org/cvss/v3-1/specification-document
+#   EPSS       https://www.first.org/epss/
+#   CISA KEV   https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+
+@prefix :      <https://cve2graph.org/ns/ontology#> .
+@prefix capec: <https://capec.mitre.org/data/xsd/ap_schema_latest#> .
+@prefix cwe:   <https://cwe.mitre.org/data/xsd/cwe_schema_latest#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+# Implementers may bind vulnerability: to the same IRI as : .
+
+################################################################################
+# Ontology metadata
+################################################################################
+
+<https://cve2graph.org/ns/ontology>
+    a owl:Ontology ;
+    owl:versionIRI <https://cve2graph.org/ns/ontology/1.3> ;
+    owl:versionInfo "1.3" ;
+    rdfs:label "CVE2Graph ontology"@en ;
+    rdfs:comment """Conceptual OWL 2 DL TBox of the CVE2Graph knowledge-graph
+schema (paper snapshot 2026-05-23). CWE Weakness and CAPEC Attack_Pattern are
+reused via XSD# local-name IRIs (XSDs not imported). Other catalogues stay
+annotation-aligned; this namespace holds mapping and evaluation terms."""@en ;
+    dcterms:title "CVE2Graph ontology"@en ;
+    dcterms:description """Schema of the CVE2Graph knowledge graph:
+vulnerability anchor, taxonomy bridge, ATT&CK adversary layer, and
+leakage-aware evaluation mappings."""@en ;
+    dcterms:creator "CVE2Graph project" ;
+    dcterms:created "2026-08-31"^^xsd:date ;
+    dcterms:modified "2026-09-02"^^xsd:date ;
+    dcterms:source <https://cve2graph.org/ns/ontology> .
+
+################################################################################
+# External annotation properties (declared locally; no owl:imports)
+################################################################################
+
+dcterms:title a owl:AnnotationProperty ;
+    rdfs:label "title"@en .
+
+dcterms:description a owl:AnnotationProperty ;
+    rdfs:label "description"@en .
+
+dcterms:creator a owl:AnnotationProperty ;
+    rdfs:label "creator"@en .
+
+dcterms:created a owl:AnnotationProperty ;
+    rdfs:label "created"@en .
+
+dcterms:modified a owl:AnnotationProperty ;
+    rdfs:label "modified"@en .
+
+dcterms:source a owl:AnnotationProperty ;
+    rdfs:label "source"@en .
+
+skos:example a owl:AnnotationProperty ;
+    rdfs:label "example"@en .
+
+skos:note a owl:AnnotationProperty ;
+    rdfs:label "note"@en .
+
+skos:scopeNote a owl:AnnotationProperty ;
+    rdfs:label "scope note"@en .
+
+################################################################################
+# CVE2Graph annotation properties
+################################################################################
+
+:researchRole
+    a owl:AnnotationProperty ;
+    rdfs:label "research role"@en ;
+    rdfs:comment """CVE2Graph evaluation role of a term. Known values:
+structural_feature, gold_or_eval_edge, label_not_feature, model_output,
+curated_operational, membership_metadata. Gold mapping properties must not
+be used as ranking inputs except in explicitly named oracle ablations."""@en .
+
+:identityKey
+    a owl:AnnotationProperty ;
+    rdfs:label "identity key"@en ;
+    rdfs:comment "Conceptual primary key of a class (the property that identifies an individual of that class)."@en .
+
+################################################################################
+# Named datatypes (XSD facets and closed value sets)
+################################################################################
+
+:CvssV3SeverityDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CVSS v3 severity"@en ;
+    rdfs:comment "FIRST/NVD CVSS v3 qualitative ratings. UNKNOWN is written by the CVE2Graph transform when NVD omits baseSeverity."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf (
+            "NONE"^^xsd:string
+            "LOW"^^xsd:string
+            "MEDIUM"^^xsd:string
+            "HIGH"^^xsd:string
+            "CRITICAL"^^xsd:string
+            "UNKNOWN"^^xsd:string
+        )
+    ] .
+
+:SourceMarkerDatatype
+    a rdfs:Datatype ;
+    rdfs:label "source marker"@en ;
+    rdfs:comment "Closed set of feed markers used on individuals and edges in this schema."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf (
+            "NVD"^^xsd:string
+            "NVD_REFERENCE"^^xsd:string
+            "CWE"^^xsd:string
+            "CAPEC"^^xsd:string
+            "MITRE_ATTACK"^^xsd:string
+            "CAPEC_TAXONOMY_MAPPING"^^xsd:string
+        )
+    ] .
+
+:CweAbstractionDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CWE abstraction level"@en ;
+    rdfs:comment "Official CWE Abstraction enumeration (CWE XML / v4.20). Missing values are simply unasserted; do not store an empty string in OWL."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf (
+            "Pillar"^^xsd:string
+            "Class"^^xsd:string
+            "Base"^^xsd:string
+            "Variant"^^xsd:string
+            "Compound"^^xsd:string
+        )
+    ] .
+
+:CvssAvDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CVSS v3 Attack Vector"@en ;
+    rdfs:comment "CVSS v3.1 AV metric: Network, Adjacent, Local, Physical."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf ( "N"^^xsd:string "A"^^xsd:string "L"^^xsd:string "P"^^xsd:string )
+    ] .
+
+:CvssAcDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CVSS v3 Attack Complexity"@en ;
+    rdfs:comment "CVSS v3.1 AC metric: Low, High."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf ( "L"^^xsd:string "H"^^xsd:string )
+    ] .
+
+:CvssPrDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CVSS v3 Privileges Required"@en ;
+    rdfs:comment "CVSS v3.1 PR metric: None, Low, High."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf ( "N"^^xsd:string "L"^^xsd:string "H"^^xsd:string )
+    ] .
+
+:CvssUiDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CVSS v3 User Interaction"@en ;
+    rdfs:comment "CVSS v3.1 UI metric: None, Required."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf ( "N"^^xsd:string "R"^^xsd:string )
+    ] .
+
+:CvssScopeDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CVSS v3 Scope"@en ;
+    rdfs:comment "CVSS v3.1 S metric: Unchanged, Changed."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf ( "U"^^xsd:string "C"^^xsd:string )
+    ] .
+
+:CvssImpactDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CVSS v3 impact"@en ;
+    rdfs:comment "CVSS v3.1 C/I/A metrics: None, Low, High."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf ( "N"^^xsd:string "L"^^xsd:string "H"^^xsd:string )
+    ] .
+
+:MitigationReferenceTypeDatatype
+    a rdfs:Datatype ;
+    rdfs:label "mitigation reference type"@en ;
+    rdfs:comment "Closed set written from NVD reference tags (Patch/Vendor Advisory, Workaround, Mitigation, else Other)."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf (
+            "Vendor Fix"^^xsd:string
+            "Workaround"^^xsd:string
+            "Mitigation"^^xsd:string
+            "Other"^^xsd:string
+        )
+    ] .
+
+:BenchmarkSplitDatatype
+    a rdfs:Datatype ;
+    rdfs:label "benchmark split"@en ;
+    rdfs:comment "Public CVE2ATT-CK membership uses train and test. val is included because other CVE2Graph locked splits use it."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf ( "train"^^xsd:string "val"^^xsd:string "test"^^xsd:string )
+    ] .
+
+:RansomwareCampaignUseDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CISA KEV ransomware campaign use"@en ;
+    rdfs:comment "CISA Known Exploited Vulnerabilities catalog values for knownRansomwareCampaignUse."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:oneOf ( "Known"^^xsd:string "Unknown"^^xsd:string )
+    ] .
+
+:CvssV3ScoreDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CVSS v3 base score"@en ;
+    rdfs:comment "CVSS v3 base score in [0.0, 10.0]."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:onDatatype xsd:decimal ;
+        owl:withRestrictions (
+            [ xsd:minInclusive "0.0"^^xsd:decimal ]
+            [ xsd:maxInclusive "10.0"^^xsd:decimal ]
+        )
+    ] .
+
+:UnitIntervalDatatype
+    a rdfs:Datatype ;
+    rdfs:label "unit interval"@en ;
+    rdfs:comment "Closed real interval [0.0, 1.0] for EPSS, STIX confidence (after 0-100 normalisation), and CAPEC/CWE likelihood."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:onDatatype xsd:decimal ;
+        owl:withRestrictions (
+            [ xsd:minInclusive "0.0"^^xsd:decimal ]
+            [ xsd:maxInclusive "1.0"^^xsd:decimal ]
+        )
+    ] .
+
+:NonNegativeIntegerDatatype
+    a rdfs:Datatype ;
+    rdfs:label "non-negative integer"@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:onDatatype xsd:integer ;
+        owl:withRestrictions ( [ xsd:minInclusive "0"^^xsd:integer ] )
+    ] .
+
+:PositiveIntegerDatatype
+    a rdfs:Datatype ;
+    rdfs:label "positive integer"@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:onDatatype xsd:integer ;
+        owl:withRestrictions ( [ xsd:minInclusive "1"^^xsd:integer ] )
+    ] .
+
+:Cpe23UriDatatype
+    a rdfs:Datatype ;
+    rdfs:label "CPE 2.3 URI"@en ;
+    rdfs:comment "Well-formed CPE 2.3 URI as stored for affected products."@en ;
+    owl:equivalentClass [
+        a rdfs:Datatype ;
+        owl:onDatatype xsd:string ;
+        owl:withRestrictions ( [ xsd:pattern "cpe:2\\.3:.*" ] )
+    ] .
+
+################################################################################
+# Grouping classes (organisational only — not stored node types)
+################################################################################
+
+:CyberTaxonomyEntity
+    a owl:Class ;
+    rdfs:label "Cyber taxonomy entity"@en ;
+    rdfs:comment """Organisational superclass for standards-backed vulnerability,
+weakness, attack-pattern, and product records. Not a stored graph label."""@en ;
+    skos:note "Browsing aid only. Do not materialise as a node type."@en .
+
+:AdversaryEntity
+    a owl:Class ;
+    rdfs:label "Adversary entity"@en ;
+    rdfs:comment """Organisational superclass for ATT&CK intrusion sets, malware,
+tools, and tactics. Not a stored graph label."""@en ;
+    skos:note "Browsing aid only. Do not materialise as a node type."@en .
+
+:EvaluationArtifact
+    a owl:Class ;
+    rdfs:label "Evaluation artifact"@en ;
+    rdfs:comment """Organisational superclass for benchmark-scope metadata kept
+apart from operational facts so evaluation labels cannot leak into features.
+Not a stored graph label."""@en ;
+    skos:note "Browsing aid only. Do not materialise as a node type."@en .
+
+:AdversarySoftware
+    a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:unionOf ( :Malware :Tool )
+    ] ;
+    rdfs:label "Adversary software"@en ;
+    rdfs:comment """Organisational union of ATT&CK malware and tool. Used as a
+domain/range convenience. Not a stored graph label. Distinct from CPE Software."""@en ;
+    skos:note "Browsing / range aid only. Do not materialise as a node type."@en .
+
+################################################################################
+# Vulnerability-anchor classes
+################################################################################
+
+:Vulnerability
+    a owl:Class ;
+    rdfs:subClassOf :CyberTaxonomyEntity ;
+    rdfs:label "Vulnerability"@en ;
+    rdfs:comment """A publicly disclosed vulnerability record as used in
+CVE2Graph: an NVD CVE 2.0 item. NVD is the only creator of these individuals.
+CISA KEV, FIRST EPSS, and ExploitDB enrich properties and do not mint new
+vulnerabilities."""@en ;
+    :identityKey "id" ;
+    skos:example "CVE-2023-12345" ;
+    rdfs:seeAlso <https://www.cve.org/> ,
+                 <https://nvd.nist.gov/vuln> ,
+                 <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_q5ytzmajn6re> ;
+    dcterms:source <https://nvd.nist.gov/> ;
+    skos:scopeNote """STIX 2.1 Vulnerability (type vulnerability) is a related
+CTI object, cited via seeAlso. No published OWL class IRI is imported."""@en ;
+    owl:hasKey ( :id ) .
+
+:Software
+    a owl:Class ;
+    rdfs:subClassOf :CyberTaxonomyEntity ;
+    rdfs:label "Software"@en ;
+    rdfs:comment """An affected software product/version from NVD CPE match
+data. This is a vulnerable product, not an adversary capability. Distinct from
+ATT&CK Tool and from ATT&CK Malware; those classes must not be merged without
+an explicit crosswalk."""@en ;
+    :identityKey "cpeUri" ;
+    skos:example "cpe:2.3:a:vendor:product:1.0:*:*:*:*:*:*:*" ;
+    rdfs:seeAlso <https://nvd.nist.gov/products/cpe> ,
+                 <https://csrc.nist.gov/projects/security-content-automation-protocol/specifications/cpe> ;
+    dcterms:source <https://nvd.nist.gov/products/cpe> ;
+    owl:hasKey ( :cpeUri ) .
+
+:Mitigation
+    a owl:Class ;
+    rdfs:subClassOf :CyberTaxonomyEntity ;
+    rdfs:label "Mitigation"@en ;
+    rdfs:comment """An NVD reference treated as remediation/mitigation guidance
+and linked back to a vulnerability. These records are vendor advisories,
+patches, workarounds, or mitigation URLs. They are not claimed to satisfy the
+STIX 2.1 Course of Action object (docs note that NVD references may not)."""@en ;
+    :identityKey "id" ;
+    rdfs:seeAlso <https://nvd.nist.gov/vuln> ,
+                 <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_a925mpw39txn> ;
+    dcterms:source <https://nvd.nist.gov/> ;
+    skos:scopeNote """seeAlso STIX Course of Action only. Do not assert
+owl:equivalentClass to course-of-action."""@en ;
+    owl:hasKey ( :id ) .
+
+################################################################################
+# Taxonomy-bridge classes
+################################################################################
+
+cwe:Weakness
+    a owl:Class ;
+    rdfs:subClassOf :CyberTaxonomyEntity ;
+    rdfs:label "Weakness"@en ;
+    rdfs:comment """A CWE weakness-type node. In this graph it is the bridge
+from CVE records to CAPEC attack patterns and the gold target of CVE-to-CWE
+prediction. Snapshot: CWE v4.20."""@en ;
+    :identityKey "id" ;
+    skos:example "CWE-79" ;
+    skos:scopeNote "IRI is CWE XSD#Weakness; the XSD is not imported."@en ;
+    dcterms:source <https://cwe.mitre.org/> ;
+    owl:hasKey ( :id ) .
+
+:AttackPattern
+    a owl:Class ;
+    rdfs:subClassOf :CyberTaxonomyEntity ;
+    rdfs:label "Attack pattern"@en ;
+    rdfs:comment """Shared parent for CAPEC attack patterns and ATT&CK
+techniques. The current graph historically stored both under one type and
+distinguished them by identifier prefix (CAPEC-* vs T*). Additive subclasses
+CAPEC and Technique make that partition explicit. Always discriminate by
+subclass or identifier namespace; do not treat every attack pattern as an
+ATT&CK technique."""@en ;
+    :identityKey "id" ;
+    rdfs:seeAlso <https://capec.mitre.org/> ,
+                 <https://attack.mitre.org/techniques/> ,
+                 <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_axjijf603msy> ;
+    skos:scopeNote "CAPEC and ATT&CK technique are related but distinct KOSes that share this parent in the current schema."@en ;
+    owl:hasKey ( :id ) .
+
+capec:Attack_Pattern
+    a owl:Class ;
+    rdfs:subClassOf :AttackPattern ;
+    rdfs:label "CAPEC"@en ;
+    rdfs:comment """A CAPEC attack pattern (identifier CAPEC-*). Additive v1.1
+specialisation of AttackPattern. Snapshot: CAPEC v3.9."""@en ;
+    :identityKey "id" ;
+    skos:example "CAPEC-66" ;
+    rdfs:seeAlso <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_axjijf603msy> ;
+    skos:scopeNote "IRI is CAPEC XSD#Attack_Pattern; the XSD is not imported."@en ;
+    dcterms:source <https://capec.mitre.org/> ;
+    owl:hasKey ( :id ) .
+
+:Technique
+    a owl:Class ;
+    rdfs:subClassOf :AttackPattern ;
+    rdfs:label "Technique"@en ;
+    rdfs:comment """An ATT&CK technique or sub-technique (identifier T*,
+including Txxxx.yyy). Additive v1.1 specialisation of AttackPattern for
+source MITRE_ATTACK. Snapshot: ATT&CK STIX 2026-05-12 / graph 2026-05-23."""@en ;
+    :identityKey "id" ;
+    skos:example "T1562.001" ;
+    rdfs:seeAlso <https://attack.mitre.org/techniques/> ,
+                 <https://attack.mitre.org/> ,
+                 <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_axjijf603msy> ,
+                 <https://github.com/mitre-attack/attack-stix-data> ;
+    dcterms:source <https://attack.mitre.org/> ;
+    owl:hasKey ( :id ) .
+
+################################################################################
+# Adversary-layer classes
+################################################################################
+
+:Tactic
+    a owl:Class ;
+    rdfs:subClassOf :AdversaryEntity ;
+    rdfs:label "Tactic"@en ;
+    rdfs:comment """An ATT&CK tactic / matrix phase (Enterprise, Mobile, ICS).
+Sourced from ATT&CK STIX x-mitre-tactic objects. Used for topology-aware
+candidate pruning. Snapshot: ATT&CK STIX 2026-05-12."""@en ;
+    :identityKey "id" ;
+    skos:example "TA0005" ;
+    rdfs:seeAlso <https://attack.mitre.org/tactics/> ,
+                 <https://github.com/mitre-attack/attack-stix-data> ;
+    dcterms:source <https://attack.mitre.org/> ;
+    skos:scopeNote "x-mitre-tactic is an ATT&CK custom STIX object, not an OASIS STIX 2.1 SDO. No OASIS class IRI is claimed."@en ;
+    owl:hasKey ( :id ) .
+
+:ThreatActor
+    a owl:Class ;
+    rdfs:subClassOf :AdversaryEntity ;
+    rdfs:label "Threat actor"@en ;
+    rdfs:comment """An ATT&CK intrusion set / adversary group. Sourced from
+STIX 2.1 intrusion-set objects in the ATT&CK bundles. Text is sparse;
+topology is the main attribution signal. Snapshot: ATT&CK STIX 2026-05-12."""@en ;
+    :identityKey "id" ;
+    skos:example "G0001" ;
+    rdfs:seeAlso <https://attack.mitre.org/groups/> ,
+                 <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_5ol9xlbbnrdn> ,
+                 <https://github.com/mitre-attack/attack-stix-data> ;
+    dcterms:source <https://attack.mitre.org/> ;
+    skos:scopeNote """Aligned to ATT&CK groups and to STIX intrusion-set (the
+object type ATT&CK uses for groups), not to the distinct STIX threat-actor SDO."""@en ;
+    owl:hasKey ( :id ) .
+
+:Malware
+    a owl:Class ;
+    rdfs:subClassOf :AdversaryEntity ;
+    rdfs:label "Malware"@en ;
+    rdfs:comment """Adversary-used malware from ATT&CK STIX malware objects.
+Densifies sparse threat-actor topology. Distinct from CPE Software (vulnerable
+product) and from ATT&CK Tool. ATT&CK software IDs use S* for both malware
+and tools; the class, not the identifier prefix, distinguishes them."""@en ;
+    :identityKey "id" ;
+    skos:example "S0001" ;
+    rdfs:seeAlso <https://attack.mitre.org/software/> ,
+                 <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_s5l7katgbp09> ,
+                 <https://github.com/mitre-attack/attack-stix-data> ;
+    dcterms:source <https://attack.mitre.org/> ;
+    owl:hasKey ( :id ) .
+
+:Tool
+    a owl:Class ;
+    rdfs:subClassOf :AdversaryEntity ;
+    rdfs:label "Tool"@en ;
+    rdfs:comment """Adversary-used tool from ATT&CK STIX tool objects
+(legitimate software used by adversaries). Distinct from CPE Software, which
+is a vulnerable product, and from ATT&CK Malware."""@en ;
+    :identityKey "id" ;
+    skos:example "S0002" ;
+    rdfs:seeAlso <https://attack.mitre.org/software/> ,
+                 <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_z4voa9ndw8v> ,
+                 <https://github.com/mitre-attack/attack-stix-data> ;
+    dcterms:source <https://attack.mitre.org/> ;
+    owl:hasKey ( :id ) .
+
+################################################################################
+# Evaluation-layer classes (CVE2Graph terms)
+################################################################################
+
+:BenchmarkDataset
+    a owl:Class ;
+    rdfs:subClassOf :EvaluationArtifact ;
+    rdfs:label "Benchmark dataset"@en ;
+    rdfs:comment """CVE2Graph evaluation-scope marker for an external dataset
+(currently readerbench/CVE2ATT-CK). Lets overlap CVEs be distinguished from
+the main snapshot without creating gold ATT&CK edges in the operational graph."""@en ;
+    :identityKey "id" ;
+    :researchRole "membership_metadata" ;
+    skos:example "readerbench/CVE2ATT-CK" ;
+    rdfs:seeAlso <https://github.com/readerbench/CVE2ATT-CK> ;
+    owl:hasKey ( :id ) .
+
+:PublicBenchmarkCVE
+    a owl:Class ;
+    rdfs:subClassOf :Vulnerability ;
+    rdfs:label "Public benchmark CVE"@en ;
+    rdfs:comment """Additive specialisation of Vulnerability for CVEs loaded
+specifically to overlap the public CVE2ATT-CK benchmark. They may fall
+outside the main 2023+ high/critical research scope. Filter them out of
+production-scope counts unless the query is evaluating that overlap."""@en ;
+    :researchRole "membership_metadata" ;
+    owl:hasKey ( :id ) .
+
+################################################################################
+# Object properties — structural / taxonomy
+################################################################################
+
+:hasWeakness
+    a owl:ObjectProperty ;
+    rdfs:label "has weakness"@en ;
+    rdfs:comment """NVD assigns a vulnerability to a CWE weakness class. Gold
+or evaluation edge for CVE-to-CWE prediction."""@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range cwe:Weakness ;
+    :researchRole "gold_or_eval_edge" ;
+    rdfs:seeAlso <https://nvd.nist.gov/vuln> ,
+                 <https://cwe.mitre.org/> ;
+    skos:scopeNote "NVD CWE reference. Not a STIX relationship type."@en .
+
+:affects
+    a owl:ObjectProperty ;
+    rdfs:label "affects"@en ;
+    rdfs:comment "The vulnerability affects the CPE software product/version. Version ranges on the edge are simplified start/end strings."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :Software ;
+    :researchRole "structural_feature" ;
+    rdfs:seeAlso <https://nvd.nist.gov/products/cpe> .
+
+:remediates
+    a owl:ObjectProperty ;
+    rdfs:label "remediates"@en ;
+    rdfs:comment "A mitigation/reference applies to a vulnerability."@en ;
+    rdfs:domain :Mitigation ;
+    rdfs:range :Vulnerability ;
+    :researchRole "structural_feature" ;
+    rdfs:seeAlso <https://nvd.nist.gov/vuln> ,
+                 <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_a925mpw39txn> ;
+    skos:scopeNote "Name is shared with the STIX course-of-action remediates relation; the domain here is NVD mitigation references, not STIX Course of Action."@en .
+
+:childOf
+    a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "child of"@en ;
+    rdfs:comment """CWE hierarchy: the subject weakness specialises the parent
+weakness. Only direct ChildOf links are stored; transitivity is conceptual.
+Useful for hierarchy-aware reranking. Distinct from capecChildOf."""@en ;
+    rdfs:domain cwe:Weakness ;
+    rdfs:range cwe:Weakness ;
+    :researchRole "structural_feature" ;
+    rdfs:seeAlso <https://cwe.mitre.org/> .
+
+:exploitedVia
+    a owl:ObjectProperty ;
+    rdfs:label "exploited via"@en ;
+    rdfs:comment """A CWE weakness can be exploited via a CAPEC attack pattern
+(CAPEC Related_Attack_Pattern / CanExploit-style bridge). Sources: CAPEC
+XML and CWE XML related-attack-pattern references."""@en ;
+    rdfs:domain cwe:Weakness ;
+    rdfs:range capec:Attack_Pattern ;
+    :researchRole "structural_feature" ;
+    rdfs:seeAlso <https://capec.mitre.org/> ,
+                 <https://cwe.mitre.org/> .
+
+:capecChildOf
+    a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "CAPEC child of"@en ;
+    rdfs:comment """CAPEC hierarchy: the subject pattern specialises the parent
+pattern. Only ChildOf relations are stored; ParentOf is ignored to avoid
+duplicate inverse semantics. Distinct from CWE childOf."""@en ;
+    rdfs:domain capec:Attack_Pattern ;
+    rdfs:range capec:Attack_Pattern ;
+    :researchRole "structural_feature" ;
+    rdfs:seeAlso <https://capec.mitre.org/> .
+
+:belongsToTactic
+    a owl:ObjectProperty ;
+    rdfs:label "belongs to tactic"@en ;
+    rdfs:comment "An ATT&CK technique belongs to an ATT&CK tactic / kill-chain phase. Used for topology-aware candidate pruning and oracle tactic ablation."@en ;
+    rdfs:domain :Technique ;
+    rdfs:range :Tactic ;
+    :researchRole "structural_feature" ;
+    rdfs:seeAlso <https://attack.mitre.org/tactics/> ,
+                 <https://github.com/mitre-attack/attack-stix-data> .
+
+:usesTechnique
+    a owl:ObjectProperty ;
+    rdfs:label "uses technique"@en ;
+    rdfs:comment """A threat actor is known to use an ATT&CK technique
+(ATT&CK STIX intrusion-set uses attack-pattern). Gold or evaluation edge for
+ThreatActor-to-ATT&CK attribution. The current benchmark masks a subset of
+these edges."""@en ;
+    rdfs:domain :ThreatActor ;
+    rdfs:range :Technique ;
+    :researchRole "gold_or_eval_edge" ;
+    rdfs:seeAlso <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html> ,
+                 <https://attack.mitre.org/> .
+
+:uses
+    a owl:ObjectProperty ;
+    rdfs:label "uses"@en ;
+    rdfs:comment """Raw ATT&CK “uses” topology as ingested from STIX
+relationship objects: threat actor to malware/tool, and malware/tool to
+technique. Ontology v1.1 adds typed parallels usesSoftware and
+implementsTechnique without removing this property. Structural context for
+attribution; not the held-out actor-technique gold edge."""@en ;
+    rdfs:domain [
+        a owl:Class ;
+        owl:unionOf ( :ThreatActor :Malware :Tool )
+    ] ;
+    rdfs:range [
+        a owl:Class ;
+        owl:unionOf ( :Malware :Tool :Technique )
+    ] ;
+    :researchRole "structural_feature" ;
+    rdfs:seeAlso <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html> ,
+                 <https://attack.mitre.org/> ;
+    skos:scopeNote "STIX relationship type uses. Domain/range here are the pairs actually stored in the current graph, not the full STIX uses matrix."@en .
+
+:usesSoftware
+    a owl:ObjectProperty ;
+    rdfs:label "uses software"@en ;
+    rdfs:comment """v1.1 typed parallel: a threat actor uses adversary
+software (malware or tool). Distinguishes actor-software usage from
+software-technique capability while preserving raw uses edges."""@en ;
+    rdfs:domain :ThreatActor ;
+    rdfs:range :AdversarySoftware ;
+    :researchRole "structural_feature" ;
+    rdfs:seeAlso :uses ;
+    skos:note "Typed parallel of uses, not a replacement. Not a rdfs:subPropertyOf uses, so the two stored relations stay distinguishable."@en .
+
+:implementsTechnique
+    a owl:ObjectProperty ;
+    rdfs:label "implements technique"@en ;
+    rdfs:comment """v1.1 typed parallel: malware or tool implements an ATT&CK
+technique. Improves heterogeneous export clarity while preserving raw uses
+edges."""@en ;
+    rdfs:domain :AdversarySoftware ;
+    rdfs:range :Technique ;
+    :researchRole "structural_feature" ;
+    rdfs:seeAlso :uses ;
+    skos:note "Typed parallel of uses, not a replacement. Not a rdfs:subPropertyOf uses, so the two stored relations stay distinguishable."@en .
+
+################################################################################
+# Object properties — mapping / evaluation (CVE2Graph scientific schema)
+# Keep gold, candidate, and accepted mappings as sibling properties.
+# Do not introduce a common super-property: a reasoner would collapse the
+# leakage firewall that the paper enforces at schema level.
+################################################################################
+
+:goldMapsTo
+    a owl:ObjectProperty ;
+    rdfs:label "gold maps to"@en ;
+    rdfs:comment """Official CAPEC-side ATT&CK taxonomy mapping used as
+benchmark ground truth. A label, not a feature. Must not be read as a ranking
+input except in explicitly named oracle or upper-bound ablations."""@en ;
+    rdfs:domain capec:Attack_Pattern ;
+    rdfs:range :Technique ;
+    :researchRole "label_not_feature" ;
+    rdfs:seeAlso :candidateMapsTo , :mapsTo ,
+                 <https://capec.mitre.org/> ,
+                 <https://attack.mitre.org/> ;
+    skos:scopeNote "Source: CAPEC v3.9 Taxonomy_Mapping entries whose taxonomy is ATT&CK-related."@en .
+
+:candidateMapsTo
+    a owl:ObjectProperty ;
+    rdfs:label "candidate maps to"@en ;
+    rdfs:comment """Model-generated CAPEC-to-ATT&CK candidate. Carries method,
+score, rank, and evidence. Not a trusted operational fact. This is a
+CVE2Graph evaluation term."""@en ;
+    rdfs:domain capec:Attack_Pattern ;
+    rdfs:range :Technique ;
+    :researchRole "model_output" ;
+    rdfs:seeAlso :goldMapsTo , :mapsTo .
+
+:mapsTo
+    a owl:ObjectProperty ;
+    rdfs:label "maps to"@en ;
+    rdfs:comment """Human-accepted CAPEC-to-ATT&CK mapping after review
+(operational promotion of a candidate). Empty in the current validated graph
+until curation promotes candidates. This is a CVE2Graph operational term."""@en ;
+    rdfs:domain capec:Attack_Pattern ;
+    rdfs:range :Technique ;
+    :researchRole "curated_operational" ;
+    rdfs:seeAlso :goldMapsTo , :candidateMapsTo .
+
+:inBenchmarkSplit
+    a owl:ObjectProperty ;
+    rdfs:label "in benchmark split"@en ;
+    rdfs:comment """CVE membership in an external benchmark dataset split.
+Stores membership metadata only; public gold ATT&CK labels stay in output
+artifacts and are not converted into operational graph edges."""@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :BenchmarkDataset ;
+    :researchRole "membership_metadata" .
+
+################################################################################
+# Data properties — identity and shared text
+################################################################################
+
+:id
+    a owl:DatatypeProperty ;
+    rdfs:label "id"@en ;
+    rdfs:comment "Primary identifier in the native KOS namespace (CVE-*, CWE-*, CAPEC-*, T*, TA*, G*, S*, dataset id, or internal mitigation id)."@en ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://www.cve.org/> ,
+                 <https://cwe.mitre.org/> ,
+                 <https://capec.mitre.org/> ,
+                 <https://attack.mitre.org/> .
+
+:name
+    a owl:DatatypeProperty ;
+    rdfs:label "name"@en ;
+    rdfs:comment "Human-readable name from the source record (CWE, CAPEC, ATT&CK, or dataset)."@en ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html> .
+
+:description
+    a owl:DatatypeProperty ;
+    rdfs:label "description"@en ;
+    rdfs:comment "Source prose description (NVD English description, CWE/CAPEC/ATT&CK text, or mitigation blurb)."@en ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html> .
+
+:source
+    a owl:DatatypeProperty ;
+    rdfs:label "source"@en ;
+    rdfs:comment "Feed or creation marker on a node or edge in the current schema."@en ;
+    rdfs:range :SourceMarkerDatatype .
+
+:createdFrom
+    a owl:DatatypeProperty ;
+    rdfs:label "created from"@en ;
+    rdfs:comment "Initial creation source of a vulnerability individual. NVD is the only creator of Vulnerability individuals."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :SourceMarkerDatatype .
+
+################################################################################
+# Data properties — vulnerability and enrichment
+################################################################################
+
+:publishedDate
+    a owl:DatatypeProperty ;
+    rdfs:label "published date"@en ;
+    rdfs:comment "NVD publication timestamp."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:dateTime ;
+    rdfs:seeAlso <https://nvd.nist.gov/vuln> .
+
+:lastModifiedDate
+    a owl:DatatypeProperty ;
+    rdfs:label "last modified date"@en ;
+    rdfs:comment "NVD last-modified timestamp."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:dateTime ;
+    rdfs:seeAlso <https://nvd.nist.gov/vuln> .
+
+:cvssV3Score
+    a owl:DatatypeProperty ;
+    rdfs:label "CVSS v3 score"@en ;
+    rdfs:comment "Numeric CVSS v3 base score."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :CvssV3ScoreDatatype ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:cvssVector
+    a owl:DatatypeProperty ;
+    rdfs:label "CVSS vector"@en ;
+    rdfs:comment "Full CVSS v3 vector string from which component metrics are parsed."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:severity
+    a owl:DatatypeProperty ;
+    rdfs:label "severity"@en ;
+    rdfs:comment "CVSS v3 qualitative severity label."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :CvssV3SeverityDatatype ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:cvssAv
+    a owl:DatatypeProperty ;
+    rdfs:label "CVSS attack vector"@en ;
+    rdfs:comment "Parsed CVSS v3 AV component."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :CvssAvDatatype ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:cvssAc
+    a owl:DatatypeProperty ;
+    rdfs:label "CVSS attack complexity"@en ;
+    rdfs:comment "Parsed CVSS v3 AC component."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :CvssAcDatatype ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:cvssPr
+    a owl:DatatypeProperty ;
+    rdfs:label "CVSS privileges required"@en ;
+    rdfs:comment "Parsed CVSS v3 PR component."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :CvssPrDatatype ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:cvssUi
+    a owl:DatatypeProperty ;
+    rdfs:label "CVSS user interaction"@en ;
+    rdfs:comment "Parsed CVSS v3 UI component."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :CvssUiDatatype ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:cvssScope
+    a owl:DatatypeProperty ;
+    rdfs:label "CVSS scope"@en ;
+    rdfs:comment "Parsed CVSS v3 S component."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :CvssScopeDatatype ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:cvssC
+    a owl:DatatypeProperty ;
+    rdfs:label "CVSS confidentiality"@en ;
+    rdfs:comment "Parsed CVSS v3 C component."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :CvssImpactDatatype ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:cvssI
+    a owl:DatatypeProperty ;
+    rdfs:label "CVSS integrity"@en ;
+    rdfs:comment "Parsed CVSS v3 I component."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :CvssImpactDatatype ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:cvssA
+    a owl:DatatypeProperty ;
+    rdfs:label "CVSS availability"@en ;
+    rdfs:comment "Parsed CVSS v3 A component."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :CvssImpactDatatype ;
+    rdfs:seeAlso <https://www.first.org/cvss/v3-1/specification-document> .
+
+:inKev
+    a owl:DatatypeProperty ;
+    rdfs:label "in KEV"@en ;
+    rdfs:comment "Whether the vulnerability appears in the CISA Known Exploited Vulnerabilities catalog."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:boolean ;
+    rdfs:seeAlso <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> .
+
+:kevVendorProject
+    a owl:DatatypeProperty ;
+    rdfs:label "KEV vendor project"@en ;
+    rdfs:comment "CISA KEV vendor/project field."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> .
+
+:kevProduct
+    a owl:DatatypeProperty ;
+    rdfs:label "KEV product"@en ;
+    rdfs:comment "CISA KEV product field."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> .
+
+:kevVulnerabilityName
+    a owl:DatatypeProperty ;
+    rdfs:label "KEV vulnerability name"@en ;
+    rdfs:comment "CISA KEV vulnerability name field."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> .
+
+:kevDateAdded
+    a owl:DatatypeProperty ;
+    rdfs:label "KEV date added"@en ;
+    rdfs:comment "Date the CVE was added to CISA KEV."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:dateTime ;
+    rdfs:seeAlso <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> .
+
+:kevDueDate
+    a owl:DatatypeProperty ;
+    rdfs:label "KEV due date"@en ;
+    rdfs:comment "CISA KEV remediation due date."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:dateTime ;
+    rdfs:seeAlso <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> .
+
+:knownRansomwareCampaignUse
+    a owl:DatatypeProperty ;
+    rdfs:label "known ransomware campaign use"@en ;
+    rdfs:comment "CISA KEV known ransomware campaign use flag."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :RansomwareCampaignUseDatatype ;
+    rdfs:seeAlso <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> .
+
+:epssScore
+    a owl:DatatypeProperty ;
+    rdfs:label "EPSS score"@en ;
+    rdfs:comment "FIRST Exploit Prediction Scoring System probability in [0.0, 1.0]."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :UnitIntervalDatatype ;
+    rdfs:seeAlso <https://www.first.org/epss/> .
+
+:epssPercentile
+    a owl:DatatypeProperty ;
+    rdfs:label "EPSS percentile"@en ;
+    rdfs:comment "FIRST EPSS percentile in [0.0, 1.0]."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :UnitIntervalDatatype ;
+    rdfs:seeAlso <https://www.first.org/epss/> .
+
+:hasExploitDb
+    a owl:DatatypeProperty ;
+    rdfs:label "has ExploitDB entry"@en ;
+    rdfs:comment "Whether at least one ExploitDB record is linked to the vulnerability."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:boolean ;
+    rdfs:seeAlso <https://www.exploit-db.com/> .
+
+:exploitdbIds
+    a owl:DatatypeProperty ;
+    rdfs:label "ExploitDB ids"@en ;
+    rdfs:comment "Repeatable ExploitDB identifiers associated with the vulnerability."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://www.exploit-db.com/> .
+
+:exploitdbUrls
+    a owl:DatatypeProperty ;
+    rdfs:label "ExploitDB URLs"@en ;
+    rdfs:comment "Repeatable ExploitDB URLs associated with the vulnerability."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:anyURI ;
+    rdfs:seeAlso <https://www.exploit-db.com/> .
+
+:exploitdbCount
+    a owl:DatatypeProperty ;
+    rdfs:label "ExploitDB count"@en ;
+    rdfs:comment "Number of distinct ExploitDB identifiers stored on the vulnerability."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range :NonNegativeIntegerDatatype ;
+    rdfs:seeAlso <https://www.exploit-db.com/> .
+
+:publicCve2attckOverlap
+    a owl:DatatypeProperty ;
+    rdfs:label "public CVE2ATT-CK overlap"@en ;
+    rdfs:comment "Whether the vulnerability was loaded for public CVE2ATT-CK overlap coverage."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:boolean ;
+    :researchRole "membership_metadata" .
+
+:publicCve2attckLoadedAt
+    a owl:DatatypeProperty ;
+    rdfs:label "public CVE2ATT-CK loaded at"@en ;
+    rdfs:comment "Timestamp when public-benchmark overlap metadata was last applied."@en ;
+    rdfs:domain :Vulnerability ;
+    rdfs:range xsd:dateTime ;
+    :researchRole "membership_metadata" .
+
+################################################################################
+# Data properties — CPE software
+################################################################################
+
+:cpeUri
+    a owl:DatatypeProperty ;
+    rdfs:label "CPE URI"@en ;
+    rdfs:comment "CPE 2.3 URI identifying the affected product/version. Identity key of Software."@en ;
+    rdfs:domain :Software ;
+    rdfs:range :Cpe23UriDatatype ;
+    rdfs:seeAlso <https://nvd.nist.gov/products/cpe> .
+
+:vendor
+    a owl:DatatypeProperty ;
+    rdfs:label "vendor"@en ;
+    rdfs:comment "Vendor component parsed from the CPE 2.3 URI."@en ;
+    rdfs:domain :Software ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://nvd.nist.gov/products/cpe> .
+
+:product
+    a owl:DatatypeProperty ;
+    rdfs:label "product"@en ;
+    rdfs:comment "Product component parsed from the CPE 2.3 URI."@en ;
+    rdfs:domain :Software ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://nvd.nist.gov/products/cpe> .
+
+:version
+    a owl:DatatypeProperty ;
+    rdfs:label "version"@en ;
+    rdfs:comment "Version component parsed from the CPE 2.3 URI."@en ;
+    rdfs:domain :Software ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://nvd.nist.gov/products/cpe> .
+
+:targetSw
+    a owl:DatatypeProperty ;
+    rdfs:label "target software"@en ;
+    rdfs:comment "CPE target_sw component."@en ;
+    rdfs:domain :Software ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://nvd.nist.gov/products/cpe> .
+
+:targetHw
+    a owl:DatatypeProperty ;
+    rdfs:label "target hardware"@en ;
+    rdfs:comment "CPE target_hw component."@en ;
+    rdfs:domain :Software ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://nvd.nist.gov/products/cpe> .
+
+################################################################################
+# Data properties — mitigation, weakness, attack pattern, tactic
+################################################################################
+
+:url
+    a owl:DatatypeProperty ;
+    rdfs:label "URL"@en ;
+    rdfs:comment "Reference URL of a mitigation/advisory record."@en ;
+    rdfs:domain :Mitigation ;
+    rdfs:range xsd:anyURI .
+
+:referenceType
+    a owl:DatatypeProperty ;
+    rdfs:label "reference type"@en ;
+    rdfs:comment "NVD reference/remediation type derived from reference tags."@en ;
+    rdfs:domain :Mitigation ;
+    rdfs:range :MitigationReferenceTypeDatatype .
+
+:abstractionLevel
+    a owl:DatatypeProperty ;
+    rdfs:label "abstraction level"@en ;
+    rdfs:comment "CWE Abstraction value when present on the weakness record."@en ;
+    rdfs:domain cwe:Weakness ;
+    rdfs:range :CweAbstractionDatatype ;
+    rdfs:seeAlso <https://cwe.mitre.org/> .
+
+:xMitrePlatforms
+    a owl:DatatypeProperty ;
+    rdfs:label "ATT&CK platforms"@en ;
+    rdfs:comment "Repeatable ATT&CK platform names. Present on AttackPattern individuals; typically unasserted or empty for CAPEC."@en ;
+    rdfs:domain :AttackPattern ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://attack.mitre.org/> .
+
+:killChainPhase
+    a owl:DatatypeProperty ;
+    rdfs:label "kill chain phase"@en ;
+    rdfs:comment "First ATT&CK kill-chain phase string, retained for compatibility. Prefer belongsToTactic for the typed relation."@en ;
+    rdfs:domain :AttackPattern ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://attack.mitre.org/tactics/> .
+
+:shortName
+    a owl:DatatypeProperty ;
+    rdfs:label "short name"@en ;
+    rdfs:comment "ATT&CK tactic phase shortname (x-mitre-shortname)."@en ;
+    rdfs:domain :Tactic ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://attack.mitre.org/tactics/> ,
+                 <https://github.com/mitre-attack/attack-stix-data> .
+
+################################################################################
+# Data properties — adversary
+################################################################################
+
+:aliases
+    a owl:DatatypeProperty ;
+    rdfs:label "aliases"@en ;
+    rdfs:comment "Repeatable ATT&CK alias strings (intrusion set, malware, or tool)."@en ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html> .
+
+:motivation
+    a owl:DatatypeProperty ;
+    rdfs:label "motivation"@en ;
+    rdfs:comment "Comma-joined primary/secondary ATT&CK motivation values on a threat actor."@en ;
+    rdfs:domain :ThreatActor ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://attack.mitre.org/groups/> .
+
+:countryOrigin
+    a owl:DatatypeProperty ;
+    rdfs:label "country origin"@en ;
+    rdfs:comment "Reserved country-of-origin field. Currently empty for ATT&CK-derived actors."@en ;
+    rdfs:domain :ThreatActor ;
+    rdfs:range xsd:string .
+
+:malwareTypes
+    a owl:DatatypeProperty ;
+    rdfs:label "malware types"@en ;
+    rdfs:comment "Repeatable STIX malware-type-ov values. The STIX vocabulary is open, so it is not closed here with owl:oneOf."@en ;
+    rdfs:domain :Malware ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html> .
+
+:toolTypes
+    a owl:DatatypeProperty ;
+    rdfs:label "tool types"@en ;
+    rdfs:comment "Repeatable STIX tool-type-ov values. The STIX vocabulary is open, so it is not closed here with owl:oneOf."@en ;
+    rdfs:domain :Tool ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html> .
+
+:platforms
+    a owl:DatatypeProperty ;
+    rdfs:label "platforms"@en ;
+    rdfs:comment "Repeatable ATT&CK platform names on malware or tool. The platform list evolves with ATT&CK releases and is not enumerated here."@en ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://attack.mitre.org/> .
+
+:isFamily
+    a owl:DatatypeProperty ;
+    rdfs:label "is family"@en ;
+    rdfs:comment "STIX malware is_family flag."@en ;
+    rdfs:domain :Malware ;
+    rdfs:range xsd:boolean ;
+    rdfs:seeAlso <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html#_s5l7katgbp09> .
+
+################################################################################
+# Data properties — benchmark dataset
+################################################################################
+
+:sourceUrl
+    a owl:DatatypeProperty ;
+    rdfs:label "source URL"@en ;
+    rdfs:comment "Upstream repository or source URL of a benchmark dataset."@en ;
+    rdfs:domain :BenchmarkDataset ;
+    rdfs:range xsd:anyURI .
+
+:task
+    a owl:DatatypeProperty ;
+    rdfs:label "task"@en ;
+    rdfs:comment "Human-readable benchmark task description."@en ;
+    rdfs:domain :BenchmarkDataset ;
+    rdfs:range xsd:string .
+
+:annotationPolicy
+    a owl:DatatypeProperty ;
+    rdfs:label "annotation policy"@en ;
+    rdfs:comment "Leakage-control note stored on the benchmark dataset (membership metadata only; external gold labels remain in artifacts)."@en ;
+    rdfs:domain :BenchmarkDataset ;
+    rdfs:range xsd:string ;
+    :researchRole "membership_metadata" .
+
+:updatedAt
+    a owl:DatatypeProperty ;
+    rdfs:label "updated at"@en ;
+    rdfs:comment "Last annotation timestamp on a benchmark dataset or membership edge."@en ;
+    rdfs:range xsd:dateTime .
+
+################################################################################
+# Data properties — edge / relation payloads
+################################################################################
+
+:isPrimary
+    a owl:DatatypeProperty ;
+    rdfs:label "is primary"@en ;
+    rdfs:comment "Whether NVD marked the weakness assignment as primary. Used on hasWeakness."@en ;
+    rdfs:range xsd:boolean .
+
+:vulnerableVersionStart
+    a owl:DatatypeProperty ;
+    rdfs:label "vulnerable version start"@en ;
+    rdfs:comment "Simplified vulnerable-range start string on affects. Precise version comparison is out of scope."@en ;
+    rdfs:range xsd:string .
+
+:vulnerableVersionEnd
+    a owl:DatatypeProperty ;
+    rdfs:label "vulnerable version end"@en ;
+    rdfs:comment "Simplified vulnerable-range end string on affects."@en ;
+    rdfs:range xsd:string .
+
+:requiresReboot
+    a owl:DatatypeProperty ;
+    rdfs:label "requires reboot"@en ;
+    rdfs:comment "Reserved remediation flag on remediates. Currently written as false."@en ;
+    rdfs:range xsd:boolean .
+
+:likelihood
+    a owl:DatatypeProperty ;
+    rdfs:label "likelihood"@en ;
+    rdfs:comment "Normalised likelihood on exploitedVia when present. Some CWE-side edges currently store a simple default."@en ;
+    rdfs:range :UnitIntervalDatatype .
+
+:taxonomyName
+    a owl:DatatypeProperty ;
+    rdfs:label "taxonomy name"@en ;
+    rdfs:comment "CAPEC Taxonomy_Name on a gold mapping, normalised as ATT&CK-related."@en ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://capec.mitre.org/> .
+
+:entryId
+    a owl:DatatypeProperty ;
+    rdfs:label "entry id"@en ;
+    rdfs:comment "Raw ATT&CK entry identifier as written by CAPEC on a gold mapping."@en ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://capec.mitre.org/> .
+
+:entryName
+    a owl:DatatypeProperty ;
+    rdfs:label "entry name"@en ;
+    rdfs:comment "Raw ATT&CK entry name as written by CAPEC on a gold mapping, when present."@en ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://capec.mitre.org/> .
+
+:method
+    a owl:DatatypeProperty ;
+    rdfs:label "method"@en ;
+    rdfs:comment "Ranking method that produced a candidateMapsTo edge. Open experiment vocabulary; not enumerated."@en ;
+    rdfs:range xsd:string ;
+    :researchRole "model_output" .
+
+:score
+    a owl:DatatypeProperty ;
+    rdfs:label "score"@en ;
+    rdfs:comment "Model or ranker score on a candidate mapping. Scale is method-dependent, so it is not unit-interval constrained."@en ;
+    rdfs:range xsd:double ;
+    :researchRole "model_output" .
+
+:rank
+    a owl:DatatypeProperty ;
+    rdfs:label "rank"@en ;
+    rdfs:comment "1-based rank of a candidate mapping in a method's list."@en ;
+    rdfs:range :PositiveIntegerDatatype ;
+    :researchRole "model_output" .
+
+:evidence
+    a owl:DatatypeProperty ;
+    rdfs:label "evidence"@en ;
+    rdfs:comment "Human-readable evidence or method explanation on a candidate mapping."@en ;
+    rdfs:range xsd:string ;
+    :researchRole "model_output" .
+
+:generatedAt
+    a owl:DatatypeProperty ;
+    rdfs:label "generated at"@en ;
+    rdfs:comment "Timestamp when a candidate mapping was generated."@en ;
+    rdfs:range xsd:dateTime ;
+    :researchRole "model_output" .
+
+:benchmarkHit
+    a owl:DatatypeProperty ;
+    rdfs:label "benchmark hit"@en ;
+    rdfs:comment "Whether a candidate mapping matches a gold label in the benchmark."@en ;
+    rdfs:range xsd:boolean ;
+    :researchRole "model_output" .
+
+:confidenceScore
+    a owl:DatatypeProperty ;
+    rdfs:label "confidence score"@en ;
+    rdfs:comment "STIX confidence normalised from 0-100 to [0.0, 1.0] on uses, usesTechnique, usesSoftware, and implementsTechnique when present."@en ;
+    rdfs:range :UnitIntervalDatatype ;
+    rdfs:seeAlso <https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html> .
+
+:lastObserved
+    a owl:DatatypeProperty ;
+    rdfs:label "last observed"@en ;
+    rdfs:comment """Timestamp stored as observation metadata on ATT&CK uses-family
+edges. In the current ETL this is the STIX modified timestamp, which is source
+metadata, not operational last-seen in the wild."""@en ;
+    rdfs:range xsd:dateTime ;
+    skos:note "Do not treat STIX modified as last_seen."@en .
+
+:derivedFromRelationship
+    a owl:DatatypeProperty ;
+    rdfs:label "derived from relationship"@en ;
+    rdfs:comment "Source relationship type copied onto v1.1 typed parallels (currently the string USES)."@en ;
+    rdfs:range xsd:string .
+
+:split
+    a owl:DatatypeProperty ;
+    rdfs:label "split"@en ;
+    rdfs:comment "Benchmark split name on inBenchmarkSplit (train or test on the public CVE2ATT-CK membership edges)."@en ;
+    rdfs:range :BenchmarkSplitDatatype ;
+    :researchRole "membership_metadata" .
+
+:rowCount
+    a owl:DatatypeProperty ;
+    rdfs:label "row count"@en ;
+    rdfs:comment "Number of public dataset rows for a CVE/split pair on inBenchmarkSplit."@en ;
+    rdfs:range :NonNegativeIntegerDatatype ;
+    :researchRole "membership_metadata" .
+
+:externalLabelCount
+    a owl:DatatypeProperty ;
+    rdfs:label "external label count"@en ;
+    rdfs:comment "Number of public ATT&CK labels on the membership row. Those labels are not stored as operational edges."@en ;
+    rdfs:range :NonNegativeIntegerDatatype ;
+    :researchRole "membership_metadata" .
+
+:hasExternalAttackLabel
+    a owl:DatatypeProperty ;
+    rdfs:label "has external attack label"@en ;
+    rdfs:comment "Whether the public benchmark row has at least one ATT&CK label."@en ;
+    rdfs:range xsd:boolean ;
+    :researchRole "membership_metadata" .
+
+################################################################################
+# Disjointness matching the current graph
+# Primary stored types are pairwise disjoint. CAPEC and Technique partition
+# AttackPattern. Grouping classes are disjoint from each other. PublicBenchmarkCVE
+# is a Vulnerability subclass, so it is not listed. AttackPattern is not
+# disjoint from CAPEC or Technique.
+################################################################################
+
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        :CyberTaxonomyEntity
+        :AdversaryEntity
+        :EvaluationArtifact
+    ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        :Vulnerability
+        :Software
+        :Mitigation
+        cwe:Weakness
+        :AttackPattern
+        :Tactic
+        :ThreatActor
+        :Malware
+        :Tool
+        :BenchmarkDataset
+    ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( capec:Attack_Pattern :Technique ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Software :Malware :Tool ) .
+
+# goldMapsTo, candidateMapsTo, and mapsTo are intentionally NOT
+# owl:propertyDisjointWith: the same CAPEC–technique pair may carry both a
+# gold label and a generated candidate (benchmark_hit).

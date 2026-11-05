@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-06-13T05:56:56.278599+00:00",
+  "task": "capec_to_attack_kfold_cv",
+  "k_folds": 5,
+  "seed": 42,
+  "evaluable_capec_count": 175,
+  "fold_sizes": [
+    36,
+    35,
+    35,
+    35,
+    34
+  ],
+  "fold_results": [
+    {
+      "fold": 1,
+      "val_size": 35,
+      "test_size": 36,
+      "best_method": "hierarchy_fusion_name_description_hybrid_lexical_embedding_80_family_20",
+      "best_embedding_weight": 0.8,
+      "best_family_weight": 0.2,
+      "val_hits_at_10": 0.828571,
+      "val_mrr": 0.451972,
+      "test_hits_at_10": 0.861111,
+      "test_mrr": 0.591022
+    },
+    {
+      "fold": 2,
+      "val_size": 35,
+      "test_size": 35,
+      "best_method": "hierarchy_fusion_name_description_hybrid_lexical_embedding_85_family_30",
+      "best_embedding_weight": 0.85,
+      "best_family_weight": 0.3,
+      "val_hits_at_10": 0.828571,
+      "val_mrr": 0.44972,
+      "test_hits_at_10": 0.8,
+      "test_mrr": 0.454378
+    },
+    {
+      "fold": 3,
+      "val_size": 35,
+      "test_size": 35,
+      "best_method": "hierarchy_fusion_name_description_hybrid_lexical_embedding_85_family_30",
+      "best_embedding_weight": 0.85,
+      "best_family_weight": 0.3,
+      "val_hits_at_10": 0.771429,
+      "val_mrr": 0.510064,
+      "test_hits_at_10": 0.828571,
+      "test_mrr": 0.44972
+    },
+    {
+      "fold": 4,
+      "val_size": 34,
+      "test_size": 35,
+      "best_method": "fusion_name_description_hybrid_lexical_embedding_60",
+      "best_embedding_weight": 0.6,
+      "best_family_weight": 0.0,
+      "val_hits_at_10": 0.735294,
+      "val_mrr": 0.504637,
+      "test_hits_at_10": 0.685714,
+      "test_mrr": 0.482205
+    },
+    {
+      "fold": 5,
+      "val_size": 36,
+      "test_size": 34,
+      "best_method": "hierarchy_fusion_name_description_hybrid_lexical_embedding_75_family_20",
+      "best_embedding_weight": 0.75,
+      "best_family_weight": 0.2,
+      "val_hits_at_10": 0.861111,
+      "val_mrr": 0.600783,
+      "test_hits_at_10": 0.705882,
+      "test_mrr": 0.478347
+    }
+  ],
+  "aggregate": {
+    "test_hits_at_10_mean": 0.776256,
+    "test_hits_at_10_std": 0.068777,
+    "test_mrr_mean": 0.491134,
+    "test_mrr_std": 0.05155
+  },
+  "locked_split_reference": {
+    "file": "outputs/rigorous_benchmark_test_results.json",
+    "test_hits_at_10": 0.857143,
+    "test_mrr": 0.541739
+  },
+  "paper_note": "5-fold CV mean Hits@10=0.776 (\u00b10.069) vs locked split Hits@10=0.857 on n=35."
+}
