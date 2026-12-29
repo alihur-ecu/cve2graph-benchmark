@@ -24,7 +24,14 @@ sha256sum -c SHA256SUMS
 This folder does not include:
 
 - `dumps/system.dump`. That file is the Neo4j system database (roles and passwords). Sign in with the password you set in `.env`.
-- The model weight file. The Phase 26 checkpoint is the Hugging Face model `alihur-ecu/cve-cwe-crossencoder` (https://huggingface.co/alihur-ecu/cve-cwe-crossencoder). The paper records `model.safetensors` SHA-256 `41b3c934d2e11ce3a82a1710d59b796e37e2e845b2bacd50146f2bbd43611f6f`. Commands that pass `--model outputs/phase26_crossencoder_model` expect the weights in that directory.
+- The model weight file. The Phase 26 checkpoint is the Hugging Face model `alihur-ecu/cve-cwe-crossencoder` (https://huggingface.co/alihur-ecu/cve-cwe-crossencoder). Download it into `outputs/phase26_crossencoder_model`:
+
+```bash
+huggingface-cli download alihur-ecu/cve-cwe-crossencoder \
+  --local-dir outputs/phase26_crossencoder_model
+```
+
+The paper records `model.safetensors` SHA-256 `41b3c934d2e11ce3a82a1710d59b796e37e2e845b2bacd50146f2bbd43611f6f`. Commands that pass `--model outputs/phase26_crossencoder_model` or `--model-dir outputs/phase26_crossencoder_model` expect the weights in that directory.
 - Raw NVD, CWE, CAPEC, ATT&CK, CISA KEV, EPSS, and ExploitDB files. Re-obtain them under the publishers' terms. `UPSTREAM_SHA256SUMS` lists the 23 May 2026 hash set. `manifests/HISTORICAL_UPSTREAM_HASHES.tsv` records the NVD 2008-2022 hashes. Those upstream files are absent here, so `sha256sum -c SHA256SUMS` does not check them.
 
 ## Database dump
@@ -114,11 +121,11 @@ Commands that pass `--data-dir experiments/data` read `experiments/data/cve_reco
 
 ## CVE2ATT&CK
 
-The comparison scripts are `experiments/load_public_cve2attack_overlap_nvd.py`, `experiments/evaluate_public_cve2attack_text_baseline.py`, and `experiments/evaluate_public_cve2attack_supervised_baseline.py`. Pinned summaries are `outputs/public_cve2attck_text_baseline.json`, `outputs/public_cve2attck_supervised_baseline.json`, and `outputs/public_cve2attck_chain_comparison.json`. The exact upstream commit was not recorded. That comparison is supplementary.
+The comparison scripts are `experiments/load_public_cve2attack_overlap_nvd.py`, `experiments/evaluate_public_cve2attack_text_baseline.py`, and `experiments/evaluate_public_cve2attack_supervised_baseline.py`. Pinned summaries are `outputs/public_cve2attck_text_baseline.json`, `outputs/public_cve2attck_supervised_baseline.json`, and `outputs/public_cve2attck_chain_comparison.json`. The comparison used commit `417e4c6f7071bc8542d03e6bc0b1a6a71f10c42f`.
 
 ## Pilot
 
-`research/pilot` has one reviewer's final labels (10 relevant, 34 not relevant, 6 unsure) in `research/pilot/final_labels.csv`, and `research/pilot/reviewer_instructions.md`.
+`research/pilot` has the external reviewer's labels (10 relevant, 34 not relevant, 6 unsure) and evidence spans in `research/pilot/final_labels.csv`, and the relevance rule in `research/pilot/reviewer_instructions.md`. The metadata-augmentation validation grid is `outputs/cve_cwe_text_augmented_val_grid.csv`.
 
 ## Reproduce the experiments
 
@@ -162,8 +169,13 @@ python experiments/run_cve_cwe_crossencoder.py \
 python experiments/analyze_phase25_errors.py --data-dir experiments/data
 
 # Step 6 - Task 2 fine-tuned cross-encoder
+# Reported scores use the released weights in outputs/phase26_crossencoder_model.
 python experiments/train_cve_cwe_crossencoder.py \
-    --data-dir experiments/data --epochs 3 --negatives 4
+    --skip-train --data-dir experiments/data \
+    --model-dir outputs/phase26_crossencoder_model
+# A fresh training run is optional. Bitwise identity with the archived checkpoint is not expected.
+# python experiments/train_cve_cwe_crossencoder.py \
+#     --data-dir experiments/data --epochs 3 --negatives 4
 
 # Step 7 - Task 3 proxy chain
 python experiments/run_cve_attack_chain_benchmark.py \
@@ -197,8 +209,8 @@ python scripts/plot_paper_figures.py --export-case-study
 python scripts/artifact_manifest.py
 
 # Step 11 - Public CVE2ATT&CK baselines
-# The exact upstream commit was not recorded. That comparison is supplementary.
-git clone --depth 1 https://github.com/readerbench/CVE2ATT-CK.git /tmp/CVE2ATT-CK
+git clone https://github.com/readerbench/CVE2ATT-CK.git /tmp/CVE2ATT-CK
+git -C /tmp/CVE2ATT-CK checkout 417e4c6f7071bc8542d03e6bc0b1a6a71f10c42f
 python experiments/load_public_cve2attack_overlap_nvd.py \
     --dataset-dir /tmp/CVE2ATT-CK
 python experiments/evaluate_public_cve2attack_text_baseline.py \
