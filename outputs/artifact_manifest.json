@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-07T09:06:46.349068+00:00",
+  "generated_at": "2026-12-29T13:51:11.055129+00:00",
   "repository_root": ".",
   "entries": [
     {
@@ -17,14 +17,14 @@
     {
       "path": "experiments/splits/threat_actor_attack_splits.json",
       "status": "present",
-      "bytes": 519906,
-      "sha256": "838a7b788f144943202e42ce218a3eba044a2e4be7dce037fa116c3c58c3cb62"
+      "bytes": 519877,
+      "sha256": "f7062df7bc09e640d43a1a8c7db0e129cd4932558dc378f12ab0a1013f3778bd"
     },
     {
       "path": "experiments/splits/threat_actor_attack_val_test_splits.json",
       "status": "present",
-      "bytes": 439039,
-      "sha256": "3377bbff1e9a526de95f1222b3df643718645c7c0ad7fe125cf5c1072ac29e51"
+      "bytes": 439010,
+      "sha256": "0d3e07d63ae26162670bb5a7e0a4a95b382252ca5d2e0941b1ad5b7a22f7c13b"
     },
     {
       "path": "outputs/rigorous_benchmark_test_results.json",
@@ -35,14 +35,14 @@
     {
       "path": "outputs/capec_attack_kfold_benchmark.json",
       "status": "present",
-      "bytes": 2485,
-      "sha256": "4b10d945aa068307c80605c8d1095db5c2f1af1fc337bbf4a0129eb23f388511"
+      "bytes": 2443,
+      "sha256": "c99efceafecbb63114f67fc49a34cea6c639ef6fe014653be4b36c7339b3e410"
     },
     {
       "path": "outputs/cve_cwe_benchmark_test_results.json",
       "status": "present",
-      "bytes": 8739120,
-      "sha256": "af619d6601ee5199afd587c12c9eaeb0fed779334a91eae4e9991a99dbc999ca"
+      "bytes": 8739091,
+      "sha256": "a529987fbc2c19688e453927e2b2003588a88f39de14c65a111af431c6875174"
     },
     {
       "path": "outputs/cve_cwe_crossencoder_test_results.json",
@@ -64,7 +64,7 @@
     },
     {
       "path": "outputs/phase26_crossencoder_model/model.safetensors",
-      "status": "present",
+      "status": "missing",
       "bytes": 90866412,
       "sha256": "41b3c934d2e11ce3a82a1710d59b796e37e2e845b2bacd50146f2bbd43611f6f"
     },
@@ -83,14 +83,14 @@
     {
       "path": "outputs/paper_metric_confidence.json",
       "status": "present",
-      "bytes": 8495,
-      "sha256": "f2aca05d9bc164aa0b826abad20f1fc81577979a7c083d7b9b017e51c464a95b"
+      "bytes": 8075,
+      "sha256": "88977a155521e263d6a65b3780be11afb816ede766f0f9c7cc3a42a7a3ff0497"
     },
     {
       "path": "outputs/phase27_bridge_width_grid.json",
       "status": "present",
-      "bytes": 5272,
-      "sha256": "941ecdacf9e79cb5ca0e6b432cea4b27287320ae3e6f1bca4473837c6adfa8ac"
+      "bytes": 5188,
+      "sha256": "e0f0c4bb0096ffab3c113055d22b9e574d58ad0af7301a3635add66d10015467"
     },
     {
       "path": "outputs/proxy_phase24_base/cve_attack_proxy_chain_benchmark.json",
@@ -125,8 +125,8 @@
     {
       "path": "outputs/proxy_label_sample_n50.json",
       "status": "present",
-      "bytes": 118028,
-      "sha256": "b3c10148409cd4ca4599af30126682a6abb831e3d2483d5d1b64c36b2247d767"
+      "bytes": 117986,
+      "sha256": "529f5d631d9bc6a625f33872b7c4bdd3d6c75bc03e7cf6d72d393ff332b6be75"
     },
     {
       "path": "outputs/threat_actor_benchmark.json",
@@ -137,20 +137,20 @@
     {
       "path": "outputs/threat_actor_topology_multipartite.json",
       "status": "present",
-      "bytes": 2186525,
-      "sha256": "608345fefdf4fc24d47a69af73d576d2831e39ecd51eeebb3211e3cbc1ed6f77"
+      "bytes": 2186467,
+      "sha256": "fb8951008fad06ea311c78cf0cf061f639df9e124bde1a6ff258e026042a76ee"
     },
     {
       "path": "outputs/threat_actor_fusion_validation.json",
       "status": "present",
-      "bytes": 645330,
-      "sha256": "137a1201fc3a8b69d5ab8a27c2d0477a37be90ced918351445dd2c778c914051"
+      "bytes": 645301,
+      "sha256": "d260fdbe0ed55c18887f876f397cbf732778887c3902fee476c29fef8004846c"
     },
     {
       "path": "outputs/phase29_kge_benchmark.json",
       "status": "present",
-      "bytes": 3336,
-      "sha256": "aca4706293484685b898ceff195bc7753450f85bfe551b108b432c9936a47ac6"
+      "bytes": 3294,
+      "sha256": "f1eb53dac54566ece16d1767afc9e17263388f7b1f89d92d31e21318b9641923"
     },
     {
       "path": "outputs/public_cve2attck_supervised_baseline.json",
