@@ -1,14 +1,23 @@
 # CVE2Graph
 
-This folder is the package for the CVE2Graph paper: code, locked splits, pinned outputs, the ontology, and the Neo4j dump. Run the commands below from this directory. The code licence is `LICENSE`.
+This folder is the package for the CVE2Graph paper: code, locked splits, pinned outputs, and the ontology. The Neo4j dump is the `v1.0.0` release asset. Download it and place it at `dumps/neo4j.dump` before the checksum check. Run the commands below from this directory. The code licence is `LICENSE`.
 
 ## Check the files
+
+Download the dump from the `v1.0.0` release and save it as `dumps/neo4j.dump`:
+
+```bash
+curl -L -o dumps/neo4j.dump \
+  https://github.com/alihur-ecu/cve2graph-benchmark/releases/download/v1.0.0/neo4j.dump
+```
+
+Then check the files:
 
 ```bash
 sha256sum -c SHA256SUMS
 ```
 
-`SHA256SUMS` lists this tree, including `README.md`, `dumps/neo4j.dump`, and `dumps/NOTICE`.
+`SHA256SUMS` lists this tree, including `README.md`, `dumps/neo4j.dump`, and `dumps/NOTICE`. The dump is not in the git tree.
 
 ## Not included
 
@@ -20,7 +29,7 @@ This folder does not include:
 
 ## Database dump
 
-`dumps/neo4j.dump` is the user database. SHA-256:
+`dumps/neo4j.dump` is the user database. Download it from https://github.com/alihur-ecu/cve2graph-benchmark/releases/tag/v1.0.0 and place it in `dumps/`. SHA-256:
 
 ```text
 a3abda0e7f245bc6794a4720e53f3fca2e9465932a26711634d5b5092332f677
