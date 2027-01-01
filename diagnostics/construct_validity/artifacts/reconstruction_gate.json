@@ -1,0 +1,15 @@
+{
+  "locked_test_n": 2000,
+  "rankable_cwe": 2000,
+  "reach_capec": 1565,
+  "reach_live_attack": 623,
+  "archived_funnel": {
+    "cwe": 2000,
+    "capec": 1565,
+    "attack": 623
+  },
+  "gold_size_matches": 623,
+  "gold_size_n": 623,
+  "gold_size_mismatches": [],
+  "passed": true
+}

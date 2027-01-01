@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using these metadata."
+title: "CVE2Graph: code, locked splits, saved outputs and diagnostics"
+type: software
+version: 1.1.0
+authors:
+  - given-names: Ali
+    family-names: Hur
+    email: m.alihur@ecu.edu.au
+    affiliation: "Edith Cowan University"
+    orcid: "https://orcid.org/0000-0001-9537-2648"
+  - given-names: Leslie F.
+    family-names: Sikos
+    affiliation: "Edith Cowan University"
+  - given-names: Hafiz Farooq
+    family-names: Ahmad
+    affiliation: "King Faisal University"
+license: MIT
+repository-code: "https://github.com/alihur-ecu/cve2graph-benchmark"

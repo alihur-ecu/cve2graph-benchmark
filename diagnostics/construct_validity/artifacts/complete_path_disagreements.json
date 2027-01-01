@@ -1,0 +1,1690 @@
+[
+  {
+    "cve_id": "CVE-2023-0386",
+    "cwes": [
+      "CWE-282"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009",
+      "T1574.005",
+      "T1574.010"
+    ],
+    "ctid_union_aligned": [
+      "T1055.012",
+      "T1543",
+      "T1548.001",
+      "T1685"
+    ],
+    "exploitation": [
+      "T1055.012",
+      "T1548.001"
+    ],
+    "primary_impact": [
+      "T1543"
+    ],
+    "secondary_impact": [
+      "T1685"
+    ]
+  },
+  {
+    "cve_id": "CVE-2023-20269",
+    "cwes": [
+      "CWE-288",
+      "CWE-863"
+    ],
+    "path": [
+      "T1083",
+      "T1211",
+      "T1542.002",
+      "T1556"
+    ],
+    "ctid_union_aligned": [
+      "T1078",
+      "T1133"
+    ],
+    "exploitation": [
+      "T1133"
+    ],
+    "primary_impact": [
+      "T1078"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-20867",
+    "cwes": [
+      "CWE-287"
+    ],
+    "path": [
+      "T1040",
+      "T1134",
+      "T1185",
+      "T1505.003",
+      "T1548",
+      "T1550.001",
+      "T1557",
+      "T1563"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1078",
+      "T1105"
+    ],
+    "exploitation": [
+      "T1078"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1105"
+    ]
+  },
+  {
+    "cve_id": "CVE-2023-22515",
+    "cwes": [
+      "CWE-20"
+    ],
+    "path": [
+      "T1027",
+      "T1036.001",
+      "T1539",
+      "T1553.002",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1059.007",
+      "T1078",
+      "T1136",
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1059.007",
+      "T1136"
+    ],
+    "secondary_impact": [
+      "T1059",
+      "T1078"
+    ]
+  },
+  {
+    "cve_id": "CVE-2023-22527",
+    "cwes": [
+      "CWE-74"
+    ],
+    "path": [
+      "T1027",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1221",
+      "T1496"
+    ],
+    "exploitation": [
+      "T1221"
+    ],
+    "primary_impact": [
+      "T1496"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-22952",
+    "cwes": [
+      "CWE-20",
+      "CWE-94"
+    ],
+    "path": [
+      "T1027",
+      "T1027.006",
+      "T1027.009",
+      "T1036.001",
+      "T1539",
+      "T1553.002",
+      "T1564.009",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1021.001",
+      "T1059",
+      "T1070.004",
+      "T1078",
+      "T1083",
+      "T1190",
+      "T1482",
+      "T1505.003",
+      "T1530",
+      "T1685"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1021.001",
+      "T1070.004",
+      "T1078",
+      "T1083",
+      "T1482",
+      "T1505.003",
+      "T1530",
+      "T1685"
+    ]
+  },
+  {
+    "cve_id": "CVE-2023-26360",
+    "cwes": [
+      "CWE-284"
+    ],
+    "path": [
+      "T1014",
+      "T1027.009",
+      "T1037",
+      "T1080",
+      "T1505.005",
+      "T1542.003",
+      "T1543",
+      "T1543.001",
+      "T1543.003",
+      "T1543.004",
+      "T1546.001",
+      "T1546.004",
+      "T1546.008",
+      "T1546.016",
+      "T1547",
+      "T1547.006",
+      "T1553.004",
+      "T1556.006",
+      "T1574.011"
+    ],
+    "ctid_union_aligned": [
+      "T1003.001",
+      "T1036.005",
+      "T1046",
+      "T1059.007",
+      "T1071.001",
+      "T1105",
+      "T1190",
+      "T1484.001",
+      "T1505.003"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1059.007"
+    ],
+    "secondary_impact": [
+      "T1003.001",
+      "T1036.005",
+      "T1046",
+      "T1071.001",
+      "T1105",
+      "T1484.001",
+      "T1505.003"
+    ]
+  },
+  {
+    "cve_id": "CVE-2023-27350",
+    "cwes": [
+      "CWE-284"
+    ],
+    "path": [
+      "T1014",
+      "T1027.009",
+      "T1037",
+      "T1080",
+      "T1505.005",
+      "T1542.003",
+      "T1543",
+      "T1543.001",
+      "T1543.003",
+      "T1543.004",
+      "T1546.001",
+      "T1546.004",
+      "T1546.008",
+      "T1546.016",
+      "T1547",
+      "T1547.006",
+      "T1553.004",
+      "T1556.006",
+      "T1574.011"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1105",
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1105"
+    ]
+  },
+  {
+    "cve_id": "CVE-2023-27524",
+    "cwes": [
+      "CWE-1188"
+    ],
+    "path": [
+      "T1211",
+      "T1542.002",
+      "T1556"
+    ],
+    "ctid_union_aligned": [
+      "T1078",
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1078"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-2868",
+    "cwes": [
+      "CWE-20",
+      "CWE-77"
+    ],
+    "path": [
+      "T1027",
+      "T1036.001",
+      "T1539",
+      "T1553.002",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1041",
+      "T1059",
+      "T1105",
+      "T1566.001"
+    ],
+    "exploitation": [
+      "T1566.001"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1041",
+      "T1105"
+    ]
+  },
+  {
+    "cve_id": "CVE-2023-29298",
+    "cwes": [
+      "CWE-284"
+    ],
+    "path": [
+      "T1014",
+      "T1027.009",
+      "T1037",
+      "T1080",
+      "T1505.005",
+      "T1542.003",
+      "T1543",
+      "T1543.001",
+      "T1543.003",
+      "T1543.004",
+      "T1546.001",
+      "T1546.004",
+      "T1546.008",
+      "T1546.016",
+      "T1547",
+      "T1547.006",
+      "T1553.004",
+      "T1556.006",
+      "T1574.011"
+    ],
+    "ctid_union_aligned": [
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-29492",
+    "cwes": [
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-33246",
+    "cwes": [
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1190",
+      "T1608.001"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1608.001"
+    ]
+  },
+  {
+    "cve_id": "CVE-2023-35078",
+    "cwes": [
+      "CWE-287"
+    ],
+    "path": [
+      "T1040",
+      "T1134",
+      "T1185",
+      "T1505.003",
+      "T1548",
+      "T1550.001",
+      "T1557",
+      "T1563"
+    ],
+    "ctid_union_aligned": [
+      "T1136",
+      "T1190",
+      "T1213"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1136",
+      "T1213"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-3519",
+    "cwes": [
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1087.002",
+      "T1105",
+      "T1190",
+      "T1574"
+    ],
+    "exploitation": [
+      "T1190",
+      "T1574"
+    ],
+    "primary_impact": [
+      "T1105"
+    ],
+    "secondary_impact": [
+      "T1087.002"
+    ]
+  },
+  {
+    "cve_id": "CVE-2023-38205",
+    "cwes": [
+      "CWE-284"
+    ],
+    "path": [
+      "T1014",
+      "T1027.009",
+      "T1037",
+      "T1080",
+      "T1505.005",
+      "T1542.003",
+      "T1543",
+      "T1543.001",
+      "T1543.003",
+      "T1543.004",
+      "T1546.001",
+      "T1546.004",
+      "T1546.008",
+      "T1546.016",
+      "T1547",
+      "T1547.006",
+      "T1553.004",
+      "T1556.006",
+      "T1574.011"
+    ],
+    "ctid_union_aligned": [
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-38831",
+    "cwes": [
+      "CWE-345",
+      "CWE-351"
+    ],
+    "path": [
+      "T1211",
+      "T1491",
+      "T1542.002",
+      "T1556",
+      "T1557.002",
+      "T1584.002"
+    ],
+    "ctid_union_aligned": [
+      "T1005",
+      "T1041",
+      "T1053",
+      "T1059.004",
+      "T1105",
+      "T1112",
+      "T1204",
+      "T1486"
+    ],
+    "exploitation": [
+      "T1204"
+    ],
+    "primary_impact": [
+      "T1059.004"
+    ],
+    "secondary_impact": [
+      "T1005",
+      "T1041",
+      "T1053",
+      "T1105",
+      "T1112",
+      "T1486"
+    ]
+  },
+  {
+    "cve_id": "CVE-2023-41179",
+    "cwes": [
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1078"
+    ],
+    "exploitation": [
+      "T1078"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-42793",
+    "cwes": [
+      "CWE-288",
+      "CWE-306"
+    ],
+    "path": [
+      "T1083",
+      "T1211",
+      "T1542.002",
+      "T1556"
+    ],
+    "ctid_union_aligned": [
+      "T1059.003",
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1059.003"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-49103",
+    "cwes": [
+      "CWE-200"
+    ],
+    "path": [
+      "T1007",
+      "T1016",
+      "T1018",
+      "T1033",
+      "T1036.005",
+      "T1046",
+      "T1049",
+      "T1057",
+      "T1069",
+      "T1082",
+      "T1083",
+      "T1087",
+      "T1111",
+      "T1120",
+      "T1124",
+      "T1134.001",
+      "T1135",
+      "T1217",
+      "T1550.004",
+      "T1574.006",
+      "T1574.007",
+      "T1590",
+      "T1592",
+      "T1595",
+      "T1615"
+    ],
+    "ctid_union_aligned": [
+      "T1005",
+      "T1190",
+      "T1552"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1005",
+      "T1552"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-6548",
+    "cwes": [
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1055"
+    ],
+    "exploitation": [
+      "T1055"
+    ],
+    "primary_impact": [],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2023-7101",
+    "cwes": [
+      "CWE-94",
+      "CWE-95"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1105",
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1105"
+    ]
+  },
+  {
+    "cve_id": "CVE-2024-20359",
+    "cwes": [
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1037",
+      "T1059",
+      "T1078"
+    ],
+    "exploitation": [
+      "T1078"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1037"
+    ]
+  },
+  {
+    "cve_id": "CVE-2024-20439",
+    "cwes": [
+      "CWE-798",
+      "CWE-912"
+    ],
+    "path": [
+      "T1078.001",
+      "T1552.001"
+    ],
+    "ctid_union_aligned": [
+      "T1106",
+      "T1552"
+    ],
+    "exploitation": [
+      "T1552"
+    ],
+    "primary_impact": [
+      "T1106"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-21413",
+    "cwes": [
+      "CWE-20"
+    ],
+    "path": [
+      "T1027",
+      "T1036.001",
+      "T1539",
+      "T1553.002",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1566.002"
+    ],
+    "exploitation": [
+      "T1566.002"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-23692",
+    "cwes": [
+      "CWE-1336",
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1005",
+      "T1082",
+      "T1105",
+      "T1221",
+      "T1496"
+    ],
+    "exploitation": [
+      "T1221"
+    ],
+    "primary_impact": [
+      "T1082"
+    ],
+    "secondary_impact": [
+      "T1005",
+      "T1105",
+      "T1496"
+    ]
+  },
+  {
+    "cve_id": "CVE-2024-24919",
+    "cwes": [
+      "CWE-200"
+    ],
+    "path": [
+      "T1007",
+      "T1016",
+      "T1018",
+      "T1033",
+      "T1036.005",
+      "T1046",
+      "T1049",
+      "T1057",
+      "T1069",
+      "T1082",
+      "T1083",
+      "T1087",
+      "T1111",
+      "T1120",
+      "T1124",
+      "T1134.001",
+      "T1135",
+      "T1217",
+      "T1550.004",
+      "T1574.006",
+      "T1574.007",
+      "T1590",
+      "T1592",
+      "T1595",
+      "T1615"
+    ],
+    "ctid_union_aligned": [
+      "T1003.003",
+      "T1003.008",
+      "T1005",
+      "T1059.004",
+      "T1202"
+    ],
+    "exploitation": [
+      "T1202"
+    ],
+    "primary_impact": [
+      "T1005"
+    ],
+    "secondary_impact": [
+      "T1003.003",
+      "T1003.008",
+      "T1059.004"
+    ]
+  },
+  {
+    "cve_id": "CVE-2024-26169",
+    "cwes": [
+      "CWE-269"
+    ],
+    "path": [
+      "T1548"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1112",
+      "T1203"
+    ],
+    "exploitation": [
+      "T1112",
+      "T1203"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-27198",
+    "cwes": [
+      "CWE-288"
+    ],
+    "path": [
+      "T1083",
+      "T1211",
+      "T1542.002",
+      "T1556"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-37085",
+    "cwes": [
+      "CWE-287",
+      "CWE-305"
+    ],
+    "path": [
+      "T1040",
+      "T1134",
+      "T1185",
+      "T1505.003",
+      "T1548",
+      "T1550.001",
+      "T1557",
+      "T1563"
+    ],
+    "ctid_union_aligned": [
+      "T1068",
+      "T1078",
+      "T1608.001"
+    ],
+    "exploitation": [
+      "T1078"
+    ],
+    "primary_impact": [
+      "T1068"
+    ],
+    "secondary_impact": [
+      "T1608.001"
+    ]
+  },
+  {
+    "cve_id": "CVE-2024-38112",
+    "cwes": [
+      "CWE-451"
+    ],
+    "path": [
+      "T1534",
+      "T1566",
+      "T1566.001",
+      "T1566.002",
+      "T1566.003",
+      "T1598",
+      "T1598.001",
+      "T1598.002",
+      "T1598.003"
+    ],
+    "ctid_union_aligned": [
+      "T1189",
+      "T1204.001"
+    ],
+    "exploitation": [
+      "T1189",
+      "T1204.001"
+    ],
+    "primary_impact": [],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-4358",
+    "cwes": [
+      "CWE-290"
+    ],
+    "path": [
+      "T1036.001",
+      "T1134",
+      "T1134.001",
+      "T1528",
+      "T1539",
+      "T1550.004",
+      "T1553.002",
+      "T1557"
+    ],
+    "ctid_union_aligned": [
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-45195",
+    "cwes": [
+      "CWE-425"
+    ],
+    "path": [
+      "T1083",
+      "T1565.002"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1133",
+      "T1203",
+      "T1498.001"
+    ],
+    "exploitation": [
+      "T1133",
+      "T1203"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1498.001"
+    ]
+  },
+  {
+    "cve_id": "CVE-2024-49035",
+    "cwes": [
+      "CWE-269"
+    ],
+    "path": [
+      "T1548"
+    ],
+    "ctid_union_aligned": [
+      "T1068",
+      "T1195",
+      "T1530"
+    ],
+    "exploitation": [
+      "T1068"
+    ],
+    "primary_impact": [
+      "T1195",
+      "T1530"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-5217",
+    "cwes": [
+      "CWE-184",
+      "CWE-697"
+    ],
+    "path": [
+      "T1027"
+    ],
+    "ctid_union_aligned": [
+      "T1005",
+      "T1059"
+    ],
+    "exploitation": [
+      "T1059"
+    ],
+    "primary_impact": [
+      "T1005"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-53704",
+    "cwes": [
+      "CWE-287"
+    ],
+    "path": [
+      "T1040",
+      "T1134",
+      "T1185",
+      "T1505.003",
+      "T1548",
+      "T1550.001",
+      "T1557",
+      "T1563"
+    ],
+    "ctid_union_aligned": [
+      "T1021.001",
+      "T1078.004",
+      "T1083",
+      "T1199",
+      "T1212"
+    ],
+    "exploitation": [
+      "T1199",
+      "T1212"
+    ],
+    "primary_impact": [
+      "T1078.004",
+      "T1083"
+    ],
+    "secondary_impact": [
+      "T1021.001"
+    ]
+  },
+  {
+    "cve_id": "CVE-2024-54085",
+    "cwes": [
+      "CWE-290"
+    ],
+    "path": [
+      "T1036.001",
+      "T1134",
+      "T1134.001",
+      "T1528",
+      "T1539",
+      "T1550.004",
+      "T1553.002",
+      "T1557"
+    ],
+    "ctid_union_aligned": [
+      "T1068",
+      "T1210",
+      "T1495",
+      "T1499",
+      "T1608.001"
+    ],
+    "exploitation": [
+      "T1068"
+    ],
+    "primary_impact": [
+      "T1210",
+      "T1495",
+      "T1499",
+      "T1608.001"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-55591",
+    "cwes": [
+      "CWE-288"
+    ],
+    "path": [
+      "T1083",
+      "T1211",
+      "T1542.002",
+      "T1556"
+    ],
+    "ctid_union_aligned": [
+      "T1021",
+      "T1068",
+      "T1078",
+      "T1555"
+    ],
+    "exploitation": [
+      "T1068"
+    ],
+    "primary_impact": [
+      "T1078",
+      "T1555"
+    ],
+    "secondary_impact": [
+      "T1021"
+    ]
+  },
+  {
+    "cve_id": "CVE-2024-56145",
+    "cwes": [
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1055",
+      "T1059"
+    ],
+    "exploitation": [
+      "T1055"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-57968",
+    "cwes": [
+      "CWE-434"
+    ],
+    "path": [
+      "T1574.010"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1078"
+    ],
+    "exploitation": [
+      "T1078"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2024-58136",
+    "cwes": [
+      "CWE-424"
+    ],
+    "path": [
+      "T1083"
+    ],
+    "ctid_union_aligned": [
+      "T1055",
+      "T1059"
+    ],
+    "exploitation": [
+      "T1055"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-0111",
+    "cwes": [
+      "CWE-610",
+      "CWE-73"
+    ],
+    "path": [
+      "T1027",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1005",
+      "T1068"
+    ],
+    "exploitation": [
+      "T1068"
+    ],
+    "primary_impact": [
+      "T1005"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-0411",
+    "cwes": [
+      "CWE-693"
+    ],
+    "path": [
+      "T1040",
+      "T1083",
+      "T1565.002",
+      "T1574.005",
+      "T1574.010",
+      "T1611"
+    ],
+    "ctid_union_aligned": [
+      "T1553.005",
+      "T1566.001",
+      "T1588.001"
+    ],
+    "exploitation": [
+      "T1553.005",
+      "T1566.001"
+    ],
+    "primary_impact": [
+      "T1588.001"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-1976",
+    "cwes": [
+      "CWE-78",
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1068"
+    ],
+    "exploitation": [
+      "T1068"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-20281",
+    "cwes": [
+      "CWE-74"
+    ],
+    "path": [
+      "T1027",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1106"
+    ],
+    "exploitation": [
+      "T1106"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-20337",
+    "cwes": [
+      "CWE-74"
+    ],
+    "path": [
+      "T1027",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1106"
+    ],
+    "exploitation": [
+      "T1106"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-21391",
+    "cwes": [
+      "CWE-59"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1547.009",
+      "T1564.009",
+      "T1574.005",
+      "T1574.010"
+    ],
+    "ctid_union_aligned": [
+      "T1068",
+      "T1485",
+      "T1490"
+    ],
+    "exploitation": [
+      "T1068"
+    ],
+    "primary_impact": [
+      "T1485",
+      "T1490"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-24054",
+    "cwes": [
+      "CWE-73"
+    ],
+    "path": [
+      "T1027",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1555",
+      "T1566"
+    ],
+    "exploitation": [
+      "T1566"
+    ],
+    "primary_impact": [
+      "T1555"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-30406",
+    "cwes": [
+      "CWE-321",
+      "CWE-798"
+    ],
+    "path": [
+      "T1078.001",
+      "T1552.001"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1203"
+    ],
+    "exploitation": [
+      "T1203"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-31201",
+    "cwes": [
+      "CWE-1220"
+    ],
+    "path": [
+      "T1574.010"
+    ],
+    "ctid_union_aligned": [
+      "T1001",
+      "T1059",
+      "T1105",
+      "T1106",
+      "T1203",
+      "T1557",
+      "T1685"
+    ],
+    "exploitation": [
+      "T1203"
+    ],
+    "primary_impact": [
+      "T1105"
+    ],
+    "secondary_impact": [
+      "T1001",
+      "T1059",
+      "T1106",
+      "T1557",
+      "T1685"
+    ]
+  },
+  {
+    "cve_id": "CVE-2025-31324",
+    "cwes": [
+      "CWE-434"
+    ],
+    "path": [
+      "T1574.010"
+    ],
+    "ctid_union_aligned": [
+      "T1055",
+      "T1059",
+      "T1505.003",
+      "T1602"
+    ],
+    "exploitation": [
+      "T1055",
+      "T1505.003"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1602"
+    ]
+  },
+  {
+    "cve_id": "CVE-2025-3248",
+    "cwes": [
+      "CWE-306",
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1203"
+    ],
+    "exploitation": [
+      "T1203"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-32706",
+    "cwes": [
+      "CWE-20"
+    ],
+    "path": [
+      "T1027",
+      "T1036.001",
+      "T1539",
+      "T1553.002",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1003.001",
+      "T1059",
+      "T1068",
+      "T1543",
+      "T1608.001"
+    ],
+    "exploitation": [
+      "T1059",
+      "T1068"
+    ],
+    "primary_impact": [
+      "T1003.001",
+      "T1543",
+      "T1608.001"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-33053",
+    "cwes": [
+      "CWE-73"
+    ],
+    "path": [
+      "T1027",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1041",
+      "T1056.001",
+      "T1059",
+      "T1543",
+      "T1566.001"
+    ],
+    "exploitation": [
+      "T1566.001"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1041",
+      "T1056.001",
+      "T1543"
+    ]
+  },
+  {
+    "cve_id": "CVE-2025-35939",
+    "cwes": [
+      "CWE-472"
+    ],
+    "path": [
+      "T1539"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1190",
+      "T1505.003"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1505.003"
+    ],
+    "secondary_impact": [
+      "T1059"
+    ]
+  },
+  {
+    "cve_id": "CVE-2025-4427",
+    "cwes": [
+      "CWE-288"
+    ],
+    "path": [
+      "T1083",
+      "T1211",
+      "T1542.002",
+      "T1556"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1190",
+      "T1203",
+      "T1505.003"
+    ],
+    "exploitation": [
+      "T1190",
+      "T1203"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1505.003"
+    ]
+  },
+  {
+    "cve_id": "CVE-2025-4428",
+    "cwes": [
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1059",
+      "T1190",
+      "T1543"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1059"
+    ],
+    "secondary_impact": [
+      "T1543"
+    ]
+  },
+  {
+    "cve_id": "CVE-2025-48927",
+    "cwes": [
+      "CWE-1188"
+    ],
+    "path": [
+      "T1211",
+      "T1542.002",
+      "T1556"
+    ],
+    "ctid_union_aligned": [
+      "T1005",
+      "T1212",
+      "T1555"
+    ],
+    "exploitation": [
+      "T1212"
+    ],
+    "primary_impact": [
+      "T1005",
+      "T1555"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-49704",
+    "cwes": [
+      "CWE-94"
+    ],
+    "path": [
+      "T1027.006",
+      "T1027.009",
+      "T1564.009"
+    ],
+    "ctid_union_aligned": [
+      "T1059.003",
+      "T1190"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1059.003"
+    ],
+    "secondary_impact": []
+  },
+  {
+    "cve_id": "CVE-2025-49706",
+    "cwes": [
+      "CWE-287"
+    ],
+    "path": [
+      "T1040",
+      "T1134",
+      "T1185",
+      "T1505.003",
+      "T1548",
+      "T1550.001",
+      "T1557",
+      "T1563"
+    ],
+    "ctid_union_aligned": [
+      "T1059.003",
+      "T1190",
+      "T1505"
+    ],
+    "exploitation": [
+      "T1190"
+    ],
+    "primary_impact": [
+      "T1505"
+    ],
+    "secondary_impact": [
+      "T1059.003"
+    ]
+  },
+  {
+    "cve_id": "CVE-2025-6558",
+    "cwes": [
+      "CWE-20"
+    ],
+    "path": [
+      "T1027",
+      "T1036.001",
+      "T1539",
+      "T1553.002",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "ctid_union_aligned": [
+      "T1189",
+      "T1203",
+      "T1497"
+    ],
+    "exploitation": [
+      "T1189",
+      "T1203"
+    ],
+    "primary_impact": [
+      "T1497"
+    ],
+    "secondary_impact": []
+  }
+]

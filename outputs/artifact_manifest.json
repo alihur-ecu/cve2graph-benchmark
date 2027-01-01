@@ -181,6 +181,24 @@
       "status": "present",
       "bytes": 2845,
       "sha256": "69a3d036382326a1cce06ef408ed08084a98a7d36d809675dd4e5f1d45560987"
+    },
+    {
+      "path": "outputs/cve_cwe_hierarchy_rerank_test_results.json",
+      "status": "present",
+      "bytes": 290064,
+      "sha256": "7ecc24aeab7f1354fbe02e5a2795a77a459fd113acb86b690ed8f0b9fad8ebe3"
+    },
+    {
+      "path": "diagnostics/construct_validity/artifacts/diagnostic_report.json",
+      "status": "present",
+      "bytes": 82539,
+      "sha256": "f7adefc07dddcc2cf975466902ed07d22d1831c755317d0664af0f1ce3cb40b5"
+    },
+    {
+      "path": "reproducibility/dump_count_verification.json",
+      "status": "present",
+      "bytes": 1890,
+      "sha256": "08d773a8e30b506690c2ba53b1fbf09e2c1a5b8a5aadfed1b56bccc0d5e2df71"
     }
   ]
 }

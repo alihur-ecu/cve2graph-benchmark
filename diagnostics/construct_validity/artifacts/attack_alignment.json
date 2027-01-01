@@ -1,0 +1,1275 @@
+{
+  "rule": "Follow snapshot enterprise STIX revoked-by relationships to live 19.1 successors. Preserve unresolved IDs. Do not invent replacements.",
+  "ctid_ids_replaced": {
+    "T1070.001": [
+      "T1685.005"
+    ],
+    "T1562": [
+      "T1685"
+    ],
+    "T1562.001": [
+      "T1685"
+    ]
+  },
+  "ctid_ids_unresolved": [],
+  "alignment_table": [
+    {
+      "native_id": "T1001",
+      "aligned_ids": [
+        "T1001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1003",
+      "aligned_ids": [
+        "T1003"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1003.001",
+      "aligned_ids": [
+        "T1003.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1003.003",
+      "aligned_ids": [
+        "T1003.003"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1003.008",
+      "aligned_ids": [
+        "T1003.008"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1005",
+      "aligned_ids": [
+        "T1005"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1007",
+      "aligned_ids": [
+        "T1007"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1011",
+      "aligned_ids": [
+        "T1011"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1016",
+      "aligned_ids": [
+        "T1016"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1018",
+      "aligned_ids": [
+        "T1018"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1021",
+      "aligned_ids": [
+        "T1021"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1021.001",
+      "aligned_ids": [
+        "T1021.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1021.004",
+      "aligned_ids": [
+        "T1021.004"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1027",
+      "aligned_ids": [
+        "T1027"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1033",
+      "aligned_ids": [
+        "T1033"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1036",
+      "aligned_ids": [
+        "T1036"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1036.005",
+      "aligned_ids": [
+        "T1036.005"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1037",
+      "aligned_ids": [
+        "T1037"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1040",
+      "aligned_ids": [
+        "T1040"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1041",
+      "aligned_ids": [
+        "T1041"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1046",
+      "aligned_ids": [
+        "T1046"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1047",
+      "aligned_ids": [
+        "T1047"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1048",
+      "aligned_ids": [
+        "T1048"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1048.003",
+      "aligned_ids": [
+        "T1048.003"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1049",
+      "aligned_ids": [
+        "T1049"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1053",
+      "aligned_ids": [
+        "T1053"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1053.005",
+      "aligned_ids": [
+        "T1053.005"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1055",
+      "aligned_ids": [
+        "T1055"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1055.001",
+      "aligned_ids": [
+        "T1055.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1055.012",
+      "aligned_ids": [
+        "T1055.012"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1056",
+      "aligned_ids": [
+        "T1056"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1056.001",
+      "aligned_ids": [
+        "T1056.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1059",
+      "aligned_ids": [
+        "T1059"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1059.001",
+      "aligned_ids": [
+        "T1059.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1059.003",
+      "aligned_ids": [
+        "T1059.003"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1059.004",
+      "aligned_ids": [
+        "T1059.004"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1059.007",
+      "aligned_ids": [
+        "T1059.007"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1068",
+      "aligned_ids": [
+        "T1068"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1069",
+      "aligned_ids": [
+        "T1069"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1070",
+      "aligned_ids": [
+        "T1070"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1070.001",
+      "aligned_ids": [
+        "T1685.005"
+      ],
+      "status": "revoked_replaced",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1070.004",
+      "aligned_ids": [
+        "T1070.004"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1071",
+      "aligned_ids": [
+        "T1071"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1071.001",
+      "aligned_ids": [
+        "T1071.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1071.002",
+      "aligned_ids": [
+        "T1071.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1078",
+      "aligned_ids": [
+        "T1078"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1078.003",
+      "aligned_ids": [
+        "T1078.003"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1078.004",
+      "aligned_ids": [
+        "T1078.004"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1082",
+      "aligned_ids": [
+        "T1082"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1083",
+      "aligned_ids": [
+        "T1083"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1087",
+      "aligned_ids": [
+        "T1087"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1087.001",
+      "aligned_ids": [
+        "T1087.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1087.002",
+      "aligned_ids": [
+        "T1087.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1090",
+      "aligned_ids": [
+        "T1090"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1090.001",
+      "aligned_ids": [
+        "T1090.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1091",
+      "aligned_ids": [
+        "T1091"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1098",
+      "aligned_ids": [
+        "T1098"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1098.004",
+      "aligned_ids": [
+        "T1098.004"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1105",
+      "aligned_ids": [
+        "T1105"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1106",
+      "aligned_ids": [
+        "T1106"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1110",
+      "aligned_ids": [
+        "T1110"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1112",
+      "aligned_ids": [
+        "T1112"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1114",
+      "aligned_ids": [
+        "T1114"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1114.002",
+      "aligned_ids": [
+        "T1114.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1119",
+      "aligned_ids": [
+        "T1119"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1133",
+      "aligned_ids": [
+        "T1133"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1134.001",
+      "aligned_ids": [
+        "T1134.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1136",
+      "aligned_ids": [
+        "T1136"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1136.001",
+      "aligned_ids": [
+        "T1136.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1140",
+      "aligned_ids": [
+        "T1140"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1185",
+      "aligned_ids": [
+        "T1185"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1189",
+      "aligned_ids": [
+        "T1189"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1190",
+      "aligned_ids": [
+        "T1190"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1195",
+      "aligned_ids": [
+        "T1195"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1195.002",
+      "aligned_ids": [
+        "T1195.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1199",
+      "aligned_ids": [
+        "T1199"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1202",
+      "aligned_ids": [
+        "T1202"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1203",
+      "aligned_ids": [
+        "T1203"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1204",
+      "aligned_ids": [
+        "T1204"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1204.001",
+      "aligned_ids": [
+        "T1204.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1204.002",
+      "aligned_ids": [
+        "T1204.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1210",
+      "aligned_ids": [
+        "T1210"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1211",
+      "aligned_ids": [
+        "T1211"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1212",
+      "aligned_ids": [
+        "T1212"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1213",
+      "aligned_ids": [
+        "T1213"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1217",
+      "aligned_ids": [
+        "T1217"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1218",
+      "aligned_ids": [
+        "T1218"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1219",
+      "aligned_ids": [
+        "T1219"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1221",
+      "aligned_ids": [
+        "T1221"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1222",
+      "aligned_ids": [
+        "T1222"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1482",
+      "aligned_ids": [
+        "T1482"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1484.001",
+      "aligned_ids": [
+        "T1484.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1485",
+      "aligned_ids": [
+        "T1485"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1486",
+      "aligned_ids": [
+        "T1486"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1489",
+      "aligned_ids": [
+        "T1489"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1490",
+      "aligned_ids": [
+        "T1490"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1491.002",
+      "aligned_ids": [
+        "T1491.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1495",
+      "aligned_ids": [
+        "T1495"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1496",
+      "aligned_ids": [
+        "T1496"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1497",
+      "aligned_ids": [
+        "T1497"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1498",
+      "aligned_ids": [
+        "T1498"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1498.001",
+      "aligned_ids": [
+        "T1498.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1499",
+      "aligned_ids": [
+        "T1499"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1499.002",
+      "aligned_ids": [
+        "T1499.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1499.004",
+      "aligned_ids": [
+        "T1499.004"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1505",
+      "aligned_ids": [
+        "T1505"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1505.003",
+      "aligned_ids": [
+        "T1505.003"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1528",
+      "aligned_ids": [
+        "T1528"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1530",
+      "aligned_ids": [
+        "T1530"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1531",
+      "aligned_ids": [
+        "T1531"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1542.005",
+      "aligned_ids": [
+        "T1542.005"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1543",
+      "aligned_ids": [
+        "T1543"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1547",
+      "aligned_ids": [
+        "T1547"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1547.001",
+      "aligned_ids": [
+        "T1547.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1547.009",
+      "aligned_ids": [
+        "T1547.009"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1548",
+      "aligned_ids": [
+        "T1548"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1548.001",
+      "aligned_ids": [
+        "T1548.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1548.002",
+      "aligned_ids": [
+        "T1548.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1550.002",
+      "aligned_ids": [
+        "T1550.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1552",
+      "aligned_ids": [
+        "T1552"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1552.001",
+      "aligned_ids": [
+        "T1552.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1552.004",
+      "aligned_ids": [
+        "T1552.004"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1553.005",
+      "aligned_ids": [
+        "T1553.005"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1555",
+      "aligned_ids": [
+        "T1555"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1556",
+      "aligned_ids": [
+        "T1556"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1557",
+      "aligned_ids": [
+        "T1557"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1557.001",
+      "aligned_ids": [
+        "T1557.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1558",
+      "aligned_ids": [
+        "T1558"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1560.001",
+      "aligned_ids": [
+        "T1560.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1562",
+      "aligned_ids": [
+        "T1685"
+      ],
+      "status": "revoked_replaced",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1562.001",
+      "aligned_ids": [
+        "T1685"
+      ],
+      "status": "revoked_replaced",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1565",
+      "aligned_ids": [
+        "T1565"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1565.001",
+      "aligned_ids": [
+        "T1565.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1566",
+      "aligned_ids": [
+        "T1566"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1566.001",
+      "aligned_ids": [
+        "T1566.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1566.002",
+      "aligned_ids": [
+        "T1566.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1567",
+      "aligned_ids": [
+        "T1567"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1569.002",
+      "aligned_ids": [
+        "T1569.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1570",
+      "aligned_ids": [
+        "T1570"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1571",
+      "aligned_ids": [
+        "T1571"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1573.001",
+      "aligned_ids": [
+        "T1573.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1574",
+      "aligned_ids": [
+        "T1574"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1584.005",
+      "aligned_ids": [
+        "T1584.005"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1588",
+      "aligned_ids": [
+        "T1588"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1588.001",
+      "aligned_ids": [
+        "T1588.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1588.006",
+      "aligned_ids": [
+        "T1588.006"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1592",
+      "aligned_ids": [
+        "T1592"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1595",
+      "aligned_ids": [
+        "T1595"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1598.002",
+      "aligned_ids": [
+        "T1598.002"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1601",
+      "aligned_ids": [
+        "T1601"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1602",
+      "aligned_ids": [
+        "T1602"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1608.001",
+      "aligned_ids": [
+        "T1608.001"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1611",
+      "aligned_ids": [
+        "T1611"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1622",
+      "aligned_ids": [
+        "T1622"
+      ],
+      "status": "live",
+      "unresolved": false
+    },
+    {
+      "native_id": "T1653",
+      "aligned_ids": [
+        "T1653"
+      ],
+      "status": "live",
+      "unresolved": false
+    }
+  ],
+  "complete_path_union_overlap_native": {
+    "n": 66,
+    "k": 5,
+    "rate": 0.075758,
+    "low": 0.032792,
+    "high": 0.165392,
+    "method": "wilson_95"
+  },
+  "complete_path_union_overlap_aligned": {
+    "n": 66,
+    "k": 5,
+    "rate": 0.075758,
+    "low": 0.032792,
+    "high": 0.165392,
+    "method": "wilson_95"
+  },
+  "complete_path_cves_with_changed_union_labels": 3,
+  "complete_path_cves_with_changed_overlap_status": 0
+}

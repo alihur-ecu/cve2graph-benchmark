@@ -1,0 +1,19 @@
+CTID mapping files in this directory
+
+ctid_kev_attack_16.1.json and ctid_attack_to_cve.csv are MITRE Center for
+Threat-Informed Defense mapping products.
+
+mappings-explorer: Apache License 2.0. © 2024 MITRE. Approved for public
+release. Document number CT0104.
+https://github.com/center-for-threat-informed-defense/mappings-explorer
+
+attack_to_cve: Apache License 2.0. Copyright 2021 MITRE Engenuity.
+Approved for public release. Document number CT0018. The project README
+states that it makes use of ATT&CK and points to the ATT&CK Terms of Use.
+https://github.com/center-for-threat-informed-defense/attack_to_cve
+
+A copy of the Apache License 2.0 is in ../../../licenses/Apache-2.0.txt.
+
+ATT&CK: "© 2026 The MITRE Corporation. This work is reproduced and
+distributed with the permission of The MITRE Corporation."
+https://attack.mitre.org/resources/legal-and-branding/terms-of-use/

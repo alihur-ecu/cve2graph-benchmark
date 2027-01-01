@@ -1,0 +1,63 @@
+{
+  "gate_passed": true,
+  "primary_n": 201,
+  "missing_cwe": [
+    "CVE-2025-2783",
+    "CVE-2025-3928",
+    "CVE-2025-43200"
+  ],
+  "complete_path": 66,
+  "coverage_primary": {
+    "n": 201,
+    "k": 66,
+    "rate": 0.328358,
+    "low": 0.267186,
+    "high": 0.395968,
+    "method": "wilson_95"
+  },
+  "conditional_union_aligned_exact": {
+    "n": 66,
+    "k": 5,
+    "rate": 0.075758,
+    "low": 0.032792,
+    "high": 0.165392,
+    "method": "wilson_95"
+  },
+  "conditional_exploitation_aligned_exact": {
+    "n": 66,
+    "k": 1,
+    "rate": 0.015152,
+    "low": 0.00268,
+    "high": 0.080959,
+    "method": "wilson_95"
+  },
+  "conditional_primary_aligned_exact": {
+    "n": 60,
+    "k": 3,
+    "rate": 0.05,
+    "low": 0.01715,
+    "high": 0.137005,
+    "method": "wilson_95"
+  },
+  "conditional_secondary_aligned_exact": {
+    "n": 28,
+    "k": 1,
+    "rate": 0.035714,
+    "low": 0.006333,
+    "high": 0.177122,
+    "method": "wilson_95"
+  },
+  "t1190_in_capec_gold": false,
+  "alignment_replacements": {
+    "T1070.001": [
+      "T1685.005"
+    ],
+    "T1562": [
+      "T1685"
+    ],
+    "T1562.001": [
+      "T1685"
+    ]
+  },
+  "unresolved": []
+}

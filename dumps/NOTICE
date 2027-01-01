@@ -1,11 +1,25 @@
 CVE2Graph database snapshot
 
-This database is a derived snapshot for the CVE2Graph benchmark. Keep this file with neo4j.dump.
+This database is a derived snapshot for the CVE2Graph benchmark. Keep this
+file with neo4j.dump.
+
+The dump is a Neo4j serialization of the evaluated graph. DUMP_MANIFEST.json
+records 149,115 Vulnerability nodes and the related weakness, CAPEC,
+technique, and threat-actor counts. An isolated restore of this dump found
+EPSS and Exploit-DB stored only as Vulnerability properties. The dump does
+not contain the raw EPSS CSV, the Exploit-DB catalogue, exploit titles,
+authors, descriptions, or exploit code.
 
 
 CVE, CWE, CAPEC, and MITRE ATT&CK
 
-This snapshot copies names and English descriptions from CVE, CWE, CAPEC, and MITRE ATT&CK. Any copy must keep MITRE's copyright designation and the CVE, CWE, CAPEC, and ATT&CK terms of use. ATT&CK is a MITRE trademark.
+This snapshot copies names and English descriptions from CVE, CWE, CAPEC,
+and MITRE ATT&CK. Any copy must keep MITRE's copyright designation and the
+CVE, CWE, CAPEC, and ATT&CK terms of use. The licence wording is in the
+NOTICE file at the top of the repository. ATT&CK copies must include:
+
+"© 2026 The MITRE Corporation. This work is reproduced and distributed
+with the permission of The MITRE Corporation."
 
 https://www.cve.org/Legal/TermsOfUse
 https://cwe.mitre.org/about/termsofuse.html
@@ -15,25 +29,47 @@ https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
 
 NVD
 
-This product uses data from the NVD API but is not endorsed or certified by the NVD. CVSS and CPE come from NVD.
+This product uses data from the NVD but is not endorsed or certified by
+the NVD. CVSS and CPE come from NVD.
 
 
 CISA KEV
 
-CISA KEV fields are from the KEV catalogue, distributed under CC0 1.0. No CISA logo or DHS seal is included.
+CISA KEV fields are from the KEV catalogue, distributed under CC0 1.0.
+No CISA logo or DHS seal is included.
 
 https://www.cisa.gov/sites/default/files/licenses/kev/license.txt
 
 
 EPSS
 
-EPSS scores should be attributed to FIRST / Empirical Security.
+EPSS scores and percentiles on Vulnerability nodes should be attributed to
+FIRST / Empirical Security. FIRST states that EPSS scores are published
+freely and that attribution is requested when EPSS data is used in
+publications or products.
+
+Stored fields: `epss_score`, `epss_percentile` on 57,979 Vulnerability
+nodes. No EPSS date or model-version property is stored.
 
 https://www.first.org/epss
+https://www.first.org/epss/faq
 
 
 Exploit-DB
 
-Exploit-DB contributes identifiers and URLs only. Exploit code and write-ups were not copied. The Exploit-DB catalogue is GPL-2.0.
+Exploit-DB contributes identifiers, a boolean flag, a count, and a small
+number of upstream source URLs. Exploit titles, write-ups, and exploit
+code were not copied.
+
+Stored fields: `has_exploit_db` on all 149,115 Vulnerability nodes;
+`exploitdb_ids`, `exploitdb_urls`, and `exploitdb_count` on 380 nodes.
+The 380 nodes store 392 Exploit-DB identifiers. Thirteen nodes store one
+upstream `source_url` each; none of those URLs is on exploit-db.com.
+The remaining 367 Exploit-DB nodes have empty URL lists.
+
+The GitLab catalogue is GPL-2.0. The exploit-db.com terms prohibit
+copying the service without express written permission. This dump does
+not redistribute that catalogue.
 
 https://gitlab.com/exploit-database/exploitdb
+https://www.exploit-db.com/terms

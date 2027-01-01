@@ -1,0 +1,2945 @@
+{
+  "generated_at": "2026-12-30T07:14:59.025472+00:00",
+  "study_status": "follow-up pattern analysis after the pre-specified scoring run",
+  "gate_passed": true,
+  "source_catalogs": {
+    "cwe_version": "4.20",
+    "cwe_date": "2026-04-30",
+    "capec_version": "3.9",
+    "capec_date": "2023-01-24",
+    "capec_name": "VIEW LIST: CAPEC-1000: Mechanisms of Attack",
+    "enterprise_attack_version": "19.1",
+    "kev_catalog_version": "2026.05.22",
+    "kev_count": 1602,
+    "kev_2023_plus": 562,
+    "ctid_kev_in_snapshot_kev": 419,
+    "kev_2023_plus_without_ctid": 358
+  },
+  "missing_cwe_accounting": [
+    {
+      "cve_id": "CVE-2025-2783",
+      "in_snapshot_nvd": true,
+      "nvd_vuln_status": "Analyzed",
+      "nvd_weakness_values": [
+        "NVD-CWE-noinfo"
+      ],
+      "numeric_snapshot_cwe": [],
+      "circl_cwes": [
+        "Incorrect handle provided in unspecified circumstances",
+        "CWE-noinfo Not enough information"
+      ],
+      "circl_numeric_cwes": [],
+      "in_locked_eligible": false,
+      "ctid_union": [
+        "T1203",
+        "T1497",
+        "T1548"
+      ],
+      "reason": "Present in snapshot NVD, but the only weakness value is NVD-CWE-noinfo. No numeric CWE is available for path reconstruction."
+    },
+    {
+      "cve_id": "CVE-2025-3928",
+      "in_snapshot_nvd": true,
+      "nvd_vuln_status": "Analyzed",
+      "nvd_weakness_values": [
+        "NVD-CWE-noinfo"
+      ],
+      "numeric_snapshot_cwe": [],
+      "circl_cwes": [
+        "CWE-noinfo Not enough information"
+      ],
+      "circl_numeric_cwes": [],
+      "in_locked_eligible": false,
+      "ctid_union": [
+        "T1059",
+        "T1505.003"
+      ],
+      "reason": "Present in snapshot NVD, but the only weakness value is NVD-CWE-noinfo. No numeric CWE is available for path reconstruction."
+    },
+    {
+      "cve_id": "CVE-2025-43200",
+      "in_snapshot_nvd": true,
+      "nvd_vuln_status": "Analyzed",
+      "nvd_weakness_values": [
+        "NVD-CWE-noinfo"
+      ],
+      "numeric_snapshot_cwe": [],
+      "circl_cwes": [
+        "A logic issue existed when processing a maliciously crafted photo or video shared via an iCloud Link. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals.",
+        "CWE-noinfo Not enough information"
+      ],
+      "circl_numeric_cwes": [],
+      "in_locked_eligible": false,
+      "ctid_union": [
+        "T1005",
+        "T1105",
+        "T1203"
+      ],
+      "reason": "Present in snapshot NVD, but the only weakness value is NVD-CWE-noinfo. No numeric CWE is available for path reconstruction."
+    }
+  ],
+  "coverage_attrition_primary": {
+    "n": 201,
+    "no_capec_bridge": {
+      "n": 201,
+      "k": 42,
+      "rate": 0.208955,
+      "low": 0.158471,
+      "high": 0.270356,
+      "method": "wilson_95"
+    },
+    "capec_without_live_enterprise_path": {
+      "n": 201,
+      "k": 93,
+      "rate": 0.462687,
+      "low": 0.395102,
+      "high": 0.53167,
+      "method": "wilson_95"
+    },
+    "complete_enterprise_path": {
+      "n": 201,
+      "k": 66,
+      "rate": 0.328358,
+      "low": 0.267186,
+      "high": 0.395968,
+      "method": "wilson_95"
+    },
+    "capec_no_path_reasons": {
+      "capec_without_attack_taxonomy_mapping": 93
+    },
+    "top_cwes_without_capec": [
+      [
+        "CWE-787",
+        15
+      ],
+      [
+        "CWE-416",
+        10
+      ],
+      [
+        "CWE-863",
+        4
+      ],
+      [
+        "CWE-843",
+        4
+      ],
+      [
+        "CWE-121",
+        4
+      ],
+      [
+        "CWE-420",
+        2
+      ],
+      [
+        "CWE-591",
+        1
+      ],
+      [
+        "CWE-835",
+        1
+      ]
+    ]
+  },
+  "capec_attack_inventory": {
+    "capec_gold_ids": 189,
+    "capec_gold_ids_live_enterprise": 179,
+    "capec_gold_ids_not_live_enterprise": [
+      "T1513",
+      "T1562.001",
+      "T1562.002",
+      "T1562.003",
+      "T1562.004",
+      "T1562.006",
+      "T1562.007",
+      "T1562.008",
+      "T1562.009",
+      "T1574.002"
+    ],
+    "primary_cves_with_revoked_or_nonlive_capec_mapping": 19,
+    "t1190_in_capec_xml": false
+  },
+  "cwe_class_coverage": [
+    {
+      "cwe_id": "CWE-787",
+      "n_primary_cves": 19,
+      "reach_capec": 4,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 19,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.168179,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-78",
+      "n_primary_cves": 16,
+      "reach_capec": 16,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 16,
+        "k": 1,
+        "rate": 0.0625,
+        "low": 0.011119,
+        "high": 0.283287,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-94",
+      "n_primary_cves": 14,
+      "reach_capec": 14,
+      "complete_path": 14,
+      "complete_path_rate": {
+        "n": 14,
+        "k": 14,
+        "rate": 1.0,
+        "low": 0.784689,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-502",
+      "n_primary_cves": 13,
+      "reach_capec": 13,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 13,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.228095,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-22",
+      "n_primary_cves": 10,
+      "reach_capec": 10,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 10,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.277533,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-416",
+      "n_primary_cves": 10,
+      "reach_capec": 0,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 10,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.277533,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-306",
+      "n_primary_cves": 9,
+      "reach_capec": 9,
+      "complete_path": 2,
+      "complete_path_rate": {
+        "n": 9,
+        "k": 2,
+        "rate": 0.222222,
+        "low": 0.063225,
+        "high": 0.547411,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-122",
+      "n_primary_cves": 7,
+      "reach_capec": 7,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 7,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.35433,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-20",
+      "n_primary_cves": 7,
+      "reach_capec": 7,
+      "complete_path": 7,
+      "complete_path_rate": {
+        "n": 7,
+        "k": 7,
+        "rate": 1.0,
+        "low": 0.64567,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-77",
+      "n_primary_cves": 7,
+      "reach_capec": 7,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 7,
+        "k": 1,
+        "rate": 0.142857,
+        "low": 0.02568,
+        "high": 0.513128,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-287",
+      "n_primary_cves": 6,
+      "reach_capec": 6,
+      "complete_path": 6,
+      "complete_path_rate": {
+        "n": 6,
+        "k": 6,
+        "rate": 1.0,
+        "low": 0.609666,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-79",
+      "n_primary_cves": 6,
+      "reach_capec": 6,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 6,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.390334,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-125",
+      "n_primary_cves": 5,
+      "reach_capec": 5,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 5,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.434482,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-288",
+      "n_primary_cves": 5,
+      "reach_capec": 5,
+      "complete_path": 5,
+      "complete_path_rate": {
+        "n": 5,
+        "k": 5,
+        "rate": 1.0,
+        "low": 0.565518,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-863",
+      "n_primary_cves": 5,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 5,
+        "k": 1,
+        "rate": 0.2,
+        "low": 0.036224,
+        "high": 0.624465,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-119",
+      "n_primary_cves": 4,
+      "reach_capec": 4,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 4,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.489891,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-121",
+      "n_primary_cves": 4,
+      "reach_capec": 0,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 4,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.489891,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-284",
+      "n_primary_cves": 4,
+      "reach_capec": 4,
+      "complete_path": 4,
+      "complete_path_rate": {
+        "n": 4,
+        "k": 4,
+        "rate": 1.0,
+        "low": 0.510109,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-36",
+      "n_primary_cves": 4,
+      "reach_capec": 4,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 4,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.489891,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-843",
+      "n_primary_cves": 4,
+      "reach_capec": 0,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 4,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.489891,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-89",
+      "n_primary_cves": 4,
+      "reach_capec": 4,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 4,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.489891,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-190",
+      "n_primary_cves": 3,
+      "reach_capec": 3,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 3,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.561497,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-73",
+      "n_primary_cves": 3,
+      "reach_capec": 3,
+      "complete_path": 3,
+      "complete_path_rate": {
+        "n": 3,
+        "k": 3,
+        "rate": 1.0,
+        "low": 0.438503,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-74",
+      "n_primary_cves": 3,
+      "reach_capec": 3,
+      "complete_path": 3,
+      "complete_path_rate": {
+        "n": 3,
+        "k": 3,
+        "rate": 1.0,
+        "low": 0.438503,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-1188",
+      "n_primary_cves": 2,
+      "reach_capec": 2,
+      "complete_path": 2,
+      "complete_path_rate": {
+        "n": 2,
+        "k": 2,
+        "rate": 1.0,
+        "low": 0.34238,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-200",
+      "n_primary_cves": 2,
+      "reach_capec": 2,
+      "complete_path": 2,
+      "complete_path_rate": {
+        "n": 2,
+        "k": 2,
+        "rate": 1.0,
+        "low": 0.34238,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-269",
+      "n_primary_cves": 2,
+      "reach_capec": 2,
+      "complete_path": 2,
+      "complete_path_rate": {
+        "n": 2,
+        "k": 2,
+        "rate": 1.0,
+        "low": 0.34238,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-290",
+      "n_primary_cves": 2,
+      "reach_capec": 2,
+      "complete_path": 2,
+      "complete_path_rate": {
+        "n": 2,
+        "k": 2,
+        "rate": 1.0,
+        "low": 0.34238,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-305",
+      "n_primary_cves": 2,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 2,
+        "k": 1,
+        "rate": 0.5,
+        "low": 0.094531,
+        "high": 0.905469,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-420",
+      "n_primary_cves": 2,
+      "reach_capec": 0,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 2,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.65762,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-434",
+      "n_primary_cves": 2,
+      "reach_capec": 2,
+      "complete_path": 2,
+      "complete_path_rate": {
+        "n": 2,
+        "k": 2,
+        "rate": 1.0,
+        "low": 0.34238,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-473",
+      "n_primary_cves": 2,
+      "reach_capec": 2,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 2,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.65762,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-798",
+      "n_primary_cves": 2,
+      "reach_capec": 2,
+      "complete_path": 2,
+      "complete_path_rate": {
+        "n": 2,
+        "k": 2,
+        "rate": 1.0,
+        "low": 0.34238,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-908",
+      "n_primary_cves": 2,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 2,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.65762,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-116",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-1220",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-123",
+      "n_primary_cves": 1,
+      "reach_capec": 0,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-1287",
+      "n_primary_cves": 1,
+      "reach_capec": 0,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-1336",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-158",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-184",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-209",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-282",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-294",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-321",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-345",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-351",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-352",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-362",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-367",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-400",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-424",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-425",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-444",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-451",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-457",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-472",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-506",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-528",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-552",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-59",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-591",
+      "n_primary_cves": 1,
+      "reach_capec": 0,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-610",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-611",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-653",
+      "n_primary_cves": 1,
+      "reach_capec": 0,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-693",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-697",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-835",
+      "n_primary_cves": 1,
+      "reach_capec": 0,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-88",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-912",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-918",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 0,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.793451,
+        "method": "wilson_95"
+      }
+    },
+    {
+      "cwe_id": "CWE-95",
+      "n_primary_cves": 1,
+      "reach_capec": 1,
+      "complete_path": 1,
+      "complete_path_rate": {
+        "n": 1,
+        "k": 1,
+        "rate": 1.0,
+        "low": 0.206549,
+        "high": 1.0,
+        "method": "wilson_95"
+      }
+    }
+  ],
+  "parent_only_union_hits": [
+    {
+      "cve_id": "CVE-2023-26360",
+      "parent_overlap": [
+        "T1505"
+      ],
+      "path": [
+        "T1014",
+        "T1027.009",
+        "T1037",
+        "T1080",
+        "T1505.005",
+        "T1542.003",
+        "T1543",
+        "T1543.001",
+        "T1543.003",
+        "T1543.004",
+        "T1546.001",
+        "T1546.004",
+        "T1546.008",
+        "T1546.016",
+        "T1547",
+        "T1547.006",
+        "T1553.004",
+        "T1556.006",
+        "T1574.011"
+      ],
+      "ctid_union_aligned": [
+        "T1003.001",
+        "T1036.005",
+        "T1046",
+        "T1059.007",
+        "T1071.001",
+        "T1105",
+        "T1190",
+        "T1484.001",
+        "T1505.003"
+      ],
+      "exploitation_parent_overlap": []
+    },
+    {
+      "cve_id": "CVE-2024-20439",
+      "parent_overlap": [
+        "T1552"
+      ],
+      "path": [
+        "T1078.001",
+        "T1552.001"
+      ],
+      "ctid_union_aligned": [
+        "T1106",
+        "T1552"
+      ],
+      "exploitation_parent_overlap": [
+        "T1552"
+      ]
+    },
+    {
+      "cve_id": "CVE-2025-49706",
+      "parent_overlap": [
+        "T1505"
+      ],
+      "path": [
+        "T1040",
+        "T1134",
+        "T1185",
+        "T1505.003",
+        "T1548",
+        "T1550.001",
+        "T1557",
+        "T1563"
+      ],
+      "ctid_union_aligned": [
+        "T1059.003",
+        "T1190",
+        "T1505"
+      ],
+      "exploitation_parent_overlap": []
+    }
+  ],
+  "alignment_changed_complete_path_cves": [
+    {
+      "cve_id": "CVE-2023-0386",
+      "native_union": [
+        "T1055.012",
+        "T1543",
+        "T1548.001",
+        "T1562"
+      ],
+      "aligned_union": [
+        "T1055.012",
+        "T1543",
+        "T1548.001",
+        "T1685"
+      ],
+      "native_overlap": [],
+      "aligned_overlap": []
+    },
+    {
+      "cve_id": "CVE-2023-22952",
+      "native_union": [
+        "T1021.001",
+        "T1059",
+        "T1070.004",
+        "T1078",
+        "T1083",
+        "T1190",
+        "T1482",
+        "T1505.003",
+        "T1530",
+        "T1562.001"
+      ],
+      "aligned_union": [
+        "T1021.001",
+        "T1059",
+        "T1070.004",
+        "T1078",
+        "T1083",
+        "T1190",
+        "T1482",
+        "T1505.003",
+        "T1530",
+        "T1685"
+      ],
+      "native_overlap": [],
+      "aligned_overlap": []
+    },
+    {
+      "cve_id": "CVE-2025-31201",
+      "native_union": [
+        "T1001",
+        "T1059",
+        "T1105",
+        "T1106",
+        "T1203",
+        "T1557",
+        "T1562"
+      ],
+      "aligned_union": [
+        "T1001",
+        "T1059",
+        "T1105",
+        "T1106",
+        "T1203",
+        "T1557",
+        "T1685"
+      ],
+      "native_overlap": [],
+      "aligned_overlap": []
+    }
+  ],
+  "complete_path_agreements_by_mapping_type": [
+    {
+      "cve_id": "CVE-2023-23397",
+      "cwes": [
+        "CWE-20",
+        "CWE-294"
+      ],
+      "path": [
+        "T1021",
+        "T1021.002",
+        "T1027",
+        "T1036.001",
+        "T1114.002",
+        "T1133",
+        "T1134.001",
+        "T1539",
+        "T1550.002",
+        "T1550.003",
+        "T1550.004",
+        "T1553.002",
+        "T1557",
+        "T1558",
+        "T1558.003",
+        "T1574.006",
+        "T1574.007"
+      ],
+      "overlap_union": [
+        "T1550.002"
+      ],
+      "overlap_exploitation": [],
+      "overlap_primary_impact": [
+        "T1550.002"
+      ],
+      "overlap_secondary_impact": []
+    },
+    {
+      "cve_id": "CVE-2023-44487",
+      "cwes": [
+        "CWE-400"
+      ],
+      "path": [
+        "T1499"
+      ],
+      "overlap_union": [
+        "T1499"
+      ],
+      "overlap_exploitation": [],
+      "overlap_primary_impact": [
+        "T1499"
+      ],
+      "overlap_secondary_impact": []
+    },
+    {
+      "cve_id": "CVE-2023-46805",
+      "cwes": [
+        "CWE-287"
+      ],
+      "path": [
+        "T1040",
+        "T1134",
+        "T1185",
+        "T1505.003",
+        "T1548",
+        "T1550.001",
+        "T1557",
+        "T1563"
+      ],
+      "overlap_union": [
+        "T1505.003"
+      ],
+      "overlap_exploitation": [],
+      "overlap_primary_impact": [],
+      "overlap_secondary_impact": [
+        "T1505.003"
+      ]
+    },
+    {
+      "cve_id": "CVE-2024-4978",
+      "cwes": [
+        "CWE-506"
+      ],
+      "path": [
+        "T1001.002",
+        "T1027.003",
+        "T1027.004",
+        "T1027.009",
+        "T1195.001",
+        "T1195.002",
+        "T1218.001",
+        "T1221"
+      ],
+      "overlap_union": [
+        "T1195.002"
+      ],
+      "overlap_exploitation": [
+        "T1195.002"
+      ],
+      "overlap_primary_impact": [],
+      "overlap_secondary_impact": []
+    },
+    {
+      "cve_id": "CVE-2025-48928",
+      "cwes": [
+        "CWE-528",
+        "CWE-552"
+      ],
+      "path": [
+        "T1003",
+        "T1039",
+        "T1119",
+        "T1213",
+        "T1530",
+        "T1552.001",
+        "T1552.003",
+        "T1552.004",
+        "T1552.006",
+        "T1555",
+        "T1602"
+      ],
+      "overlap_union": [
+        "T1555"
+      ],
+      "overlap_exploitation": [],
+      "overlap_primary_impact": [
+        "T1555"
+      ],
+      "overlap_secondary_impact": []
+    }
+  ],
+  "secondary_locked_eligible": {
+    "n": 59,
+    "complete_path": {
+      "n": 59,
+      "k": 20,
+      "rate": 0.338983,
+      "low": 0.231377,
+      "high": 0.466275,
+      "method": "wilson_95"
+    },
+    "unconditional_union_aligned_exact": {
+      "n": 59,
+      "any_overlap": {
+        "n": 59,
+        "k": 2,
+        "rate": 0.033898,
+        "low": 0.009346,
+        "high": 0.115436,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 59,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.061129,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 59,
+        "mean": 0.009367,
+        "low": 0.0,
+        "high": 0.027208,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 59,
+        "mean": 0.017946,
+        "low": 0.0,
+        "high": 0.052841,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 59,
+        "mean": 0.014124,
+        "low": 0.0,
+        "high": 0.036723,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 3.067797,
+      "mean_gold_size": 3.355932,
+      "mean_inter_size": 0.033898
+    },
+    "conditional_union_aligned_exact": {
+      "n": 20,
+      "any_overlap": {
+        "n": 20,
+        "k": 2,
+        "rate": 0.1,
+        "low": 0.027866,
+        "high": 0.301034,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 20,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.161125,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 20,
+        "mean": 0.027632,
+        "low": 0.0,
+        "high": 0.080263,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 20,
+        "mean": 0.052941,
+        "low": 0.0,
+        "high": 0.155882,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 20,
+        "mean": 0.041667,
+        "low": 0.0,
+        "high": 0.108333,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 9.05,
+      "mean_gold_size": 3.65,
+      "mean_inter_size": 0.1
+    },
+    "conditional_union_aligned_parent": {
+      "n": 20,
+      "any_overlap": {
+        "n": 20,
+        "k": 3,
+        "rate": 0.15,
+        "low": 0.052369,
+        "high": 0.360419,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 20,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.161125,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 20,
+        "mean": 0.031071,
+        "low": 0.0,
+        "high": 0.084643,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 20,
+        "mean": 0.058333,
+        "low": 0.0,
+        "high": 0.1625,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 20,
+        "mean": 0.047222,
+        "low": 0.0,
+        "high": 0.111111,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 6.75,
+      "mean_gold_size": 3.6,
+      "mean_inter_size": 0.15
+    },
+    "conditional_exploitation_aligned_exact": {
+      "n": 20,
+      "any_overlap": {
+        "n": 20,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.161125,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 20,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.161125,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 20,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 20,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 20,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 9.05,
+      "mean_gold_size": 1.1,
+      "mean_inter_size": 0.0
+    },
+    "conditional_primary_aligned_exact": {
+      "n": 17,
+      "any_overlap": {
+        "n": 17,
+        "k": 2,
+        "rate": 0.117647,
+        "low": 0.03288,
+        "high": 0.343364,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 17,
+        "k": 1,
+        "rate": 0.058824,
+        "low": 0.01046,
+        "high": 0.26982,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 17,
+        "mean": 0.062284,
+        "low": 0.0,
+        "high": 0.183391,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 17,
+        "mean": 0.062284,
+        "low": 0.0,
+        "high": 0.183391,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 17,
+        "mean": 0.117647,
+        "low": 0.0,
+        "high": 0.294118,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 8.235294,
+      "mean_gold_size": 1.176471,
+      "mean_inter_size": 0.117647
+    },
+    "conditional_secondary_aligned_exact": {
+      "n": 11,
+      "any_overlap": {
+        "n": 11,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.258833,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 11,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.258833,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 11,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 11,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 11,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 8.727273,
+      "mean_gold_size": 2.818182,
+      "mean_inter_size": 0.0
+    }
+  },
+  "secondary_locked_test": {
+    "n": 14,
+    "complete_path": {
+      "n": 14,
+      "k": 5,
+      "rate": 0.357143,
+      "low": 0.163447,
+      "high": 0.612356,
+      "method": "wilson_95"
+    },
+    "unconditional_union_aligned_exact": {
+      "n": 14,
+      "any_overlap": {
+        "n": 14,
+        "k": 2,
+        "rate": 0.142857,
+        "low": 0.040094,
+        "high": 0.399414,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 14,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.215311,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 14,
+        "mean": 0.039474,
+        "low": 0.0,
+        "high": 0.114662,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 14,
+        "mean": 0.07563,
+        "low": 0.0,
+        "high": 0.222689,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 14,
+        "mean": 0.059524,
+        "low": 0.0,
+        "high": 0.154762,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 3.5,
+      "mean_gold_size": 2.857143,
+      "mean_inter_size": 0.142857
+    },
+    "conditional_union_aligned_exact": {
+      "n": 5,
+      "any_overlap": {
+        "n": 5,
+        "k": 2,
+        "rate": 0.4,
+        "low": 0.117621,
+        "high": 0.769276,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 5,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.434482,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 5,
+        "mean": 0.110526,
+        "low": 0.0,
+        "high": 0.310526,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 5,
+        "mean": 0.211765,
+        "low": 0.0,
+        "high": 0.611765,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 5,
+        "mean": 0.166667,
+        "low": 0.0,
+        "high": 0.366667,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 9.8,
+      "mean_gold_size": 2.6,
+      "mean_inter_size": 0.4
+    },
+    "conditional_union_aligned_parent": {
+      "n": 5,
+      "any_overlap": {
+        "n": 5,
+        "k": 2,
+        "rate": 0.4,
+        "low": 0.117621,
+        "high": 0.769276,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 5,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.434482,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 5,
+        "mean": 0.114286,
+        "low": 0.0,
+        "high": 0.314286,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 5,
+        "mean": 0.216667,
+        "low": 0.0,
+        "high": 0.616667,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 5,
+        "mean": 0.166667,
+        "low": 0.0,
+        "high": 0.366667,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 8.4,
+      "mean_gold_size": 2.6,
+      "mean_inter_size": 0.4
+    },
+    "conditional_exploitation_aligned_exact": {
+      "n": 5,
+      "any_overlap": {
+        "n": 5,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.434482,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 5,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.434482,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 5,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 5,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 5,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 9.8,
+      "mean_gold_size": 1.0,
+      "mean_inter_size": 0.0
+    },
+    "conditional_primary_aligned_exact": {
+      "n": 5,
+      "any_overlap": {
+        "n": 5,
+        "k": 2,
+        "rate": 0.4,
+        "low": 0.117621,
+        "high": 0.769276,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 5,
+        "k": 1,
+        "rate": 0.2,
+        "low": 0.036224,
+        "high": 0.624465,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 5,
+        "mean": 0.211765,
+        "low": 0.0,
+        "high": 0.611765,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 5,
+        "mean": 0.211765,
+        "low": 0.0,
+        "high": 0.611765,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 5,
+        "mean": 0.4,
+        "low": 0.0,
+        "high": 0.8,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 9.8,
+      "mean_gold_size": 1.2,
+      "mean_inter_size": 0.4
+    },
+    "conditional_secondary_aligned_exact": {
+      "n": 2,
+      "any_overlap": {
+        "n": 2,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.65762,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 2,
+        "k": 0,
+        "rate": 0.0,
+        "low": 0.0,
+        "high": 0.65762,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 2,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "precision": {
+        "n": 2,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "recall": {
+        "n": 2,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      },
+      "mean_pred_size": 10.0,
+      "mean_gold_size": 1.0,
+      "mean_inter_size": 0.0
+    }
+  },
+  "locked_cwe_agreement_on_eligible_overlap": {
+    "n": 59,
+    "agree": 59,
+    "disagree": []
+  },
+  "circl_sensitivity": {
+    "note": "CIRCL is a dependent CTID republication remapped to ATT&CK 19.1. CIRCL CWE strings are a sensitivity check only.",
+    "circl_techniques_exact_match_aligned_ctid": {
+      "n": 201,
+      "k": 201,
+      "rate": 1.0,
+      "low": 0.981247,
+      "high": 1.0,
+      "method": "wilson_95"
+    },
+    "circl_cwe_agree_snapshot_nvd": {
+      "n": 201,
+      "k": 176,
+      "rate": 0.875622,
+      "low": 0.822839,
+      "high": 0.914316,
+      "method": "wilson_95"
+    },
+    "circl_cwe_differences": [
+      {
+        "cve_id": "CVE-2023-20269",
+        "snapshot_cwes": [
+          "CWE-288",
+          "CWE-863"
+        ],
+        "circl_cwes": [
+          "CWE-288"
+        ]
+      },
+      {
+        "cve_id": "CVE-2023-22952",
+        "snapshot_cwes": [
+          "CWE-20",
+          "CWE-94"
+        ],
+        "circl_cwes": [
+          "CWE-94"
+        ]
+      },
+      {
+        "cve_id": "CVE-2023-23397",
+        "snapshot_cwes": [
+          "CWE-20",
+          "CWE-294"
+        ],
+        "circl_cwes": [
+          "CWE-20"
+        ]
+      },
+      {
+        "cve_id": "CVE-2023-27997",
+        "snapshot_cwes": [
+          "CWE-122",
+          "CWE-787"
+        ],
+        "circl_cwes": [
+          "CWE-122"
+        ]
+      },
+      {
+        "cve_id": "CVE-2023-28252",
+        "snapshot_cwes": [
+          "CWE-122",
+          "CWE-787"
+        ],
+        "circl_cwes": [
+          "CWE-122"
+        ]
+      },
+      {
+        "cve_id": "CVE-2023-2868",
+        "snapshot_cwes": [
+          "CWE-20",
+          "CWE-77"
+        ],
+        "circl_cwes": [
+          "CWE-20"
+        ]
+      },
+      {
+        "cve_id": "CVE-2023-38831",
+        "snapshot_cwes": [
+          "CWE-345",
+          "CWE-351"
+        ],
+        "circl_cwes": [
+          "CWE-351"
+        ]
+      },
+      {
+        "cve_id": "CVE-2023-42793",
+        "snapshot_cwes": [
+          "CWE-288",
+          "CWE-306"
+        ],
+        "circl_cwes": [
+          "CWE-288"
+        ]
+      },
+      {
+        "cve_id": "CVE-2023-46805",
+        "snapshot_cwes": [
+          "CWE-287"
+        ],
+        "circl_cwes": []
+      },
+      {
+        "cve_id": "CVE-2023-7101",
+        "snapshot_cwes": [
+          "CWE-94",
+          "CWE-95"
+        ],
+        "circl_cwes": [
+          "CWE-95"
+        ]
+      },
+      {
+        "cve_id": "CVE-2024-20439",
+        "snapshot_cwes": [
+          "CWE-798",
+          "CWE-912"
+        ],
+        "circl_cwes": [
+          "CWE-912"
+        ]
+      },
+      {
+        "cve_id": "CVE-2024-23692",
+        "snapshot_cwes": [
+          "CWE-1336",
+          "CWE-94"
+        ],
+        "circl_cwes": [
+          "CWE-1336"
+        ]
+      },
+      {
+        "cve_id": "CVE-2024-30051",
+        "snapshot_cwes": [
+          "CWE-122",
+          "CWE-787"
+        ],
+        "circl_cwes": [
+          "CWE-122"
+        ]
+      },
+      {
+        "cve_id": "CVE-2024-37085",
+        "snapshot_cwes": [
+          "CWE-287",
+          "CWE-305"
+        ],
+        "circl_cwes": [
+          "CWE-305"
+        ]
+      },
+      {
+        "cve_id": "CVE-2024-5217",
+        "snapshot_cwes": [
+          "CWE-184",
+          "CWE-697"
+        ],
+        "circl_cwes": [
+          "CWE-184"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-0111",
+        "snapshot_cwes": [
+          "CWE-610",
+          "CWE-73"
+        ],
+        "circl_cwes": [
+          "CWE-73"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-0282",
+        "snapshot_cwes": [
+          "CWE-121",
+          "CWE-787"
+        ],
+        "circl_cwes": [
+          "CWE-121"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-1976",
+        "snapshot_cwes": [
+          "CWE-78",
+          "CWE-94"
+        ],
+        "circl_cwes": [
+          "CWE-94"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-22225",
+        "snapshot_cwes": [
+          "CWE-123",
+          "CWE-787"
+        ],
+        "circl_cwes": [
+          "CWE-123"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-22457",
+        "snapshot_cwes": [
+          "CWE-121",
+          "CWE-787"
+        ],
+        "circl_cwes": [
+          "CWE-121"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-30406",
+        "snapshot_cwes": [
+          "CWE-321",
+          "CWE-798"
+        ],
+        "circl_cwes": [
+          "CWE-321"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-3248",
+        "snapshot_cwes": [
+          "CWE-306",
+          "CWE-94"
+        ],
+        "circl_cwes": [
+          "CWE-306"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-32756",
+        "snapshot_cwes": [
+          "CWE-121",
+          "CWE-787"
+        ],
+        "circl_cwes": [
+          "CWE-121"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-48928",
+        "snapshot_cwes": [
+          "CWE-528",
+          "CWE-552"
+        ],
+        "circl_cwes": [
+          "CWE-528"
+        ]
+      },
+      {
+        "cve_id": "CVE-2025-5777",
+        "snapshot_cwes": [
+          "CWE-125",
+          "CWE-457",
+          "CWE-908"
+        ],
+        "circl_cwes": [
+          "CWE-125",
+          "CWE-457"
+        ]
+      }
+    ],
+    "paths_from_circl_cwe": {
+      "complete_path": {
+        "n": 201,
+        "k": 57,
+        "rate": 0.283582,
+        "low": 0.225782,
+        "high": 0.349499,
+        "method": "wilson_95"
+      },
+      "unconditional_union_overlap": {
+        "n": 201,
+        "k": 2,
+        "rate": 0.00995,
+        "low": 0.002733,
+        "high": 0.035548,
+        "method": "wilson_95"
+      },
+      "conditional_union_overlap": {
+        "n": 57,
+        "k": 2,
+        "rate": 0.035088,
+        "low": 0.009676,
+        "high": 0.119208,
+        "method": "wilson_95"
+      },
+      "conditional_exploitation_overlap": {
+        "n": 57,
+        "k": 1,
+        "rate": 0.017544,
+        "low": 0.003104,
+        "high": 0.092907,
+        "method": "wilson_95"
+      },
+      "complete_path_status_changes": [
+        {
+          "cve_id": "CVE-2023-38831",
+          "snapshot_cwes": [
+            "CWE-345",
+            "CWE-351"
+          ],
+          "circl_cwes": [
+            "CWE-351"
+          ],
+          "snapshot_complete_path": true,
+          "circl_cwe_complete_path": false
+        },
+        {
+          "cve_id": "CVE-2023-46805",
+          "snapshot_cwes": [
+            "CWE-287"
+          ],
+          "circl_cwes": [],
+          "snapshot_complete_path": true,
+          "circl_cwe_complete_path": false
+        },
+        {
+          "cve_id": "CVE-2024-20439",
+          "snapshot_cwes": [
+            "CWE-798",
+            "CWE-912"
+          ],
+          "circl_cwes": [
+            "CWE-912"
+          ],
+          "snapshot_complete_path": true,
+          "circl_cwe_complete_path": false
+        },
+        {
+          "cve_id": "CVE-2024-23692",
+          "snapshot_cwes": [
+            "CWE-1336",
+            "CWE-94"
+          ],
+          "circl_cwes": [
+            "CWE-1336"
+          ],
+          "snapshot_complete_path": true,
+          "circl_cwe_complete_path": false
+        },
+        {
+          "cve_id": "CVE-2024-37085",
+          "snapshot_cwes": [
+            "CWE-287",
+            "CWE-305"
+          ],
+          "circl_cwes": [
+            "CWE-305"
+          ],
+          "snapshot_complete_path": true,
+          "circl_cwe_complete_path": false
+        },
+        {
+          "cve_id": "CVE-2024-5217",
+          "snapshot_cwes": [
+            "CWE-184",
+            "CWE-697"
+          ],
+          "circl_cwes": [
+            "CWE-184"
+          ],
+          "snapshot_complete_path": true,
+          "circl_cwe_complete_path": false
+        },
+        {
+          "cve_id": "CVE-2025-30406",
+          "snapshot_cwes": [
+            "CWE-321",
+            "CWE-798"
+          ],
+          "circl_cwes": [
+            "CWE-321"
+          ],
+          "snapshot_complete_path": true,
+          "circl_cwe_complete_path": false
+        },
+        {
+          "cve_id": "CVE-2025-3248",
+          "snapshot_cwes": [
+            "CWE-306",
+            "CWE-94"
+          ],
+          "circl_cwes": [
+            "CWE-306"
+          ],
+          "snapshot_complete_path": true,
+          "circl_cwe_complete_path": false
+        },
+        {
+          "cve_id": "CVE-2025-48928",
+          "snapshot_cwes": [
+            "CWE-528",
+            "CWE-552"
+          ],
+          "circl_cwes": [
+            "CWE-528"
+          ],
+          "snapshot_complete_path": true,
+          "circl_cwe_complete_path": false
+        }
+      ]
+    },
+    "path_vs_techniques_derived": {
+      "primary_cves_with_derived_labels": 195,
+      "complete_paths_overlapping_derived": 63,
+      "complete_paths": 66
+    }
+  },
+  "inventory_summary": {
+    "exploitation_technique": {
+      "n_techniques": 34,
+      "absent_from_capec_gold": 20,
+      "present_in_capec_gold": 14,
+      "absent_rate": {
+        "n": 34,
+        "k": 20,
+        "rate": 0.588235,
+        "low": 0.422216,
+        "high": 0.73634,
+        "method": "wilson_95"
+      },
+      "top_absent": [
+        {
+          "technique_id": "T1190",
+          "n_primary_cves": 68,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1068",
+          "n_primary_cves": 35,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1203",
+          "n_primary_cves": 21,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1189",
+          "n_primary_cves": 10,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1059",
+          "n_primary_cves": 8,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1204.002",
+          "n_primary_cves": 5,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1204.001",
+          "n_primary_cves": 4,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1574",
+          "n_primary_cves": 4,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1106",
+          "n_primary_cves": 3,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1212",
+          "n_primary_cves": 3,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1202",
+          "n_primary_cves": 2,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1204",
+          "n_primary_cves": 2,
+          "n_primary_cves_reaching_technique_in_path": 0
+        }
+      ]
+    },
+    "primary_impact": {
+      "n_techniques": 53,
+      "absent_from_capec_gold": 30,
+      "present_in_capec_gold": 23,
+      "absent_rate": {
+        "n": 53,
+        "k": 30,
+        "rate": 0.566038,
+        "low": 0.432654,
+        "high": 0.690496,
+        "method": "wilson_95"
+      },
+      "top_absent": [
+        {
+          "technique_id": "T1059",
+          "n_primary_cves": 78,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1068",
+          "n_primary_cves": 7,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1059.004",
+          "n_primary_cves": 6,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1105",
+          "n_primary_cves": 6,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1136",
+          "n_primary_cves": 5,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1059.007",
+          "n_primary_cves": 4,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1203",
+          "n_primary_cves": 4,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1496",
+          "n_primary_cves": 4,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1574",
+          "n_primary_cves": 4,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1608.001",
+          "n_primary_cves": 4,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1059.003",
+          "n_primary_cves": 3,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1003.001",
+          "n_primary_cves": 2,
+          "n_primary_cves_reaching_technique_in_path": 0
+        }
+      ]
+    },
+    "secondary_impact": {
+      "n_techniques": 69,
+      "absent_from_capec_gold": 41,
+      "present_in_capec_gold": 28,
+      "absent_rate": {
+        "n": 69,
+        "k": 41,
+        "rate": 0.594203,
+        "low": 0.476359,
+        "high": 0.702111,
+        "method": "wilson_95"
+      },
+      "top_absent": [
+        {
+          "technique_id": "T1105",
+          "n_primary_cves": 11,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1041",
+          "n_primary_cves": 9,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1059",
+          "n_primary_cves": 8,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1486",
+          "n_primary_cves": 5,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1608.001",
+          "n_primary_cves": 5,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1071.001",
+          "n_primary_cves": 4,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1496",
+          "n_primary_cves": 4,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1685",
+          "n_primary_cves": 4,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1498",
+          "n_primary_cves": 3,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1001",
+          "n_primary_cves": 2,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1003.001",
+          "n_primary_cves": 2,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1011",
+          "n_primary_cves": 2,
+          "n_primary_cves_reaching_technique_in_path": 0
+        }
+      ]
+    },
+    "union": {
+      "n_techniques": 112,
+      "absent_from_capec_gold": 63,
+      "present_in_capec_gold": 49,
+      "absent_rate": {
+        "n": 112,
+        "k": 63,
+        "rate": 0.5625,
+        "low": 0.470066,
+        "high": 0.650788,
+        "method": "wilson_95"
+      },
+      "top_absent": [
+        {
+          "technique_id": "T1059",
+          "n_primary_cves": 94,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1190",
+          "n_primary_cves": 70,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1068",
+          "n_primary_cves": 43,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1203",
+          "n_primary_cves": 26,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1105",
+          "n_primary_cves": 17,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1189",
+          "n_primary_cves": 10,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1041",
+          "n_primary_cves": 9,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1608.001",
+          "n_primary_cves": 9,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1496",
+          "n_primary_cves": 8,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1574",
+          "n_primary_cves": 8,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1059.004",
+          "n_primary_cves": 7,
+          "n_primary_cves_reaching_technique_in_path": 0
+        },
+        {
+          "technique_id": "T1136",
+          "n_primary_cves": 7,
+          "n_primary_cves_reaching_technique_in_path": 0
+        }
+      ]
+    }
+  },
+  "path_technique_profile": {
+    "distinct_path_techniques_on_complete_paths": 107,
+    "path_techniques_also_in_primary_ctid_union": [
+      "T1003",
+      "T1018",
+      "T1021",
+      "T1033",
+      "T1036.005",
+      "T1037",
+      "T1046",
+      "T1082",
+      "T1083",
+      "T1087",
+      "T1133",
+      "T1134.001",
+      "T1185",
+      "T1195.002",
+      "T1213",
+      "T1221",
+      "T1499",
+      "T1505.003",
+      "T1528",
+      "T1530",
+      "T1543",
+      "T1547",
+      "T1547.009",
+      "T1548",
+      "T1550.002",
+      "T1552.001",
+      "T1552.004",
+      "T1555",
+      "T1557",
+      "T1558",
+      "T1566",
+      "T1566.001",
+      "T1566.002",
+      "T1595",
+      "T1602",
+      "T1611"
+    ],
+    "top_path_techniques": [
+      [
+        "T1027.009",
+        21
+      ],
+      [
+        "T1027.006",
+        16
+      ],
+      [
+        "T1564.009",
+        16
+      ],
+      [
+        "T1574.006",
+        15
+      ],
+      [
+        "T1574.007",
+        15
+      ],
+      [
+        "T1027",
+        14
+      ],
+      [
+        "T1083",
+        10
+      ],
+      [
+        "T1539",
+        10
+      ],
+      [
+        "T1557",
+        9
+      ],
+      [
+        "T1036.001",
+        9
+      ],
+      [
+        "T1553.002",
+        9
+      ],
+      [
+        "T1211",
+        8
+      ],
+      [
+        "T1542.002",
+        8
+      ],
+      [
+        "T1556",
+        8
+      ],
+      [
+        "T1134",
+        8
+      ]
+    ],
+    "complete_path_exploitation_label_counts": [
+      [
+        "T1190",
+        23
+      ],
+      [
+        "T1203",
+        8
+      ],
+      [
+        "T1068",
+        7
+      ],
+      [
+        "T1078",
+        5
+      ],
+      [
+        "T1055",
+        4
+      ],
+      [
+        "T1566.001",
+        3
+      ],
+      [
+        "T1212",
+        3
+      ],
+      [
+        "T1133",
+        2
+      ],
+      [
+        "T1221",
+        2
+      ],
+      [
+        "T1189",
+        2
+      ],
+      [
+        "T1059",
+        2
+      ],
+      [
+        "T1106",
+        2
+      ]
+    ],
+    "complete_paths_with_t1190_exploitation_label": 23
+  },
+  "prediction_scope": {
+    "phase27_rankings_archived": false,
+    "phase27_reconstruction_attempted": false,
+    "reason": "Phase 27 ranking reconstruction in the archived experiment scripts loads Neo4j. The graph store was not restored. Saved Phase 26 top-10 lists remain the only prediction case series."
+  }
+}

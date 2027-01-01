@@ -1,0 +1,13 @@
+3722c803c22e2df643938064df9c82e8dbf7a655ce7d6990a02a3d93e6282f47  ./ics-attack.json
+416d79bcbba75979be40baf3c663cfde72385191f2f0cc32aff711dd38423314  ./mobile-attack.json
+726f5e9943e3e08071158a0bc5a947cb1a0c45d291bcd9bdbaa6398a5425ef76  ./proxy_phase26/cve_attack_proxy_chain_per_cve.csv
+b442d0ed8a1d61b0ba0935395746d3c753ac53911fc28d5e5a1c83c5ccb88d2c  ./proxy_phase26/cve_attack_proxy_chain_top10.csv
+8094b71c29a475fe3bae438ee56c3f7c7b0a9619a48929d38d344c14a8890c62  ./snapshot_2026-05-23/capec_latest.xml.zip
+3976f599e5e5200219a3108bb896d06e2a88fbb293369e1883cb423a5e9d7d50  ./snapshot_2026-05-23/cwec_latest.xml.zip
+49528ba4cb96e9f3c228f44db4fb49fd83fee11d275ff97b7c113cb47aaeba4a  ./snapshot_2026-05-23/enterprise-attack.json
+67b895521e08553c59c1bc3e5aa7bd5a0cbd8130e75179984e4f7c67dfc4449c  ./snapshot_2026-05-23/known_exploited_vulnerabilities.json
+d4254f14a1a891052522bed6041ba3eff375a04a817ff567055bd10739f49e1a  ./snapshot_2026-05-23/manifest.json
+a6cc906dda292d6c88f681386d11aad1b5cd1e7e6c85ba6e8901e2ffa1cbf707  ./snapshot_2026-05-23/nvd/nvdcve-2.0-2023.json.gz
+e1676474a81b4a83339c80d077031ef16afc64e2bf2689d3f8ec12dbf24c0c67  ./snapshot_2026-05-23/nvd/nvdcve-2.0-2024.json.gz
+373d3d2ce747a217defe922f25cc3f041bda5844722e0eeed1d96d4949bae028  ./snapshot_2026-05-23/nvd/nvdcve-2.0-2025.json.gz
+24c0c6878a574fa77b2c3cfd0075f14be447aa0952abf739d0c591b353383b8f  ./snapshot_2026-05-23/nvd/nvdcve-2.0-2026.json.gz

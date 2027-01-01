@@ -1,0 +1,108 @@
+{
+  "status": "post hoc diagnostic; written after the locked results were known; no locked artifact changed",
+  "task2_population_check": {
+    "rule": "published in 2023; first listed CVSS v3 base score >= 7.0; at least one CWE with a description",
+    "eligible_cves": 10083,
+    "matches_locked_split_exactly": true,
+    "with_a_primary_type_cwe_label": 6379
+  },
+  "label_frequency_reference": {
+    "definition": "one fixed list per task: label counts in the training partition, ties by identifier, full candidate universe",
+    "task1_training_capecs": {
+      "n": 35,
+      "hits_at_10": 0.142857,
+      "mrr": 0.113472
+    },
+    "task2_training_cves": {
+      "n": 2000,
+      "hits_at_10": 0.511,
+      "mrr": 0.24697
+    },
+    "task3_training_path_labels": {
+      "n": 623,
+      "hits_at_10": 0.683788,
+      "mrr": 0.348587
+    },
+    "task3_validation_path_labels_sensitivity": {
+      "n": 623,
+      "hits_at_10": 0.683788,
+      "mrr": 0.381138
+    },
+    "task4_locked_popularity_baseline": {
+      "hits_at_10": 0.227174,
+      "mrr": 0.104093
+    }
+  },
+  "task3_label_concentration": {
+    "training_cves_with_path": 1931,
+    "distinct_test_label_sets": 68,
+    "ten_commonest_sets_cves": 396,
+    "ten_commonest_sets_share": 0.635634,
+    "test_cves_whose_label_set_occurs_in_train": 609,
+    "test_cves_whose_label_set_occurs_in_train_or_val": 610,
+    "mean_label_set_size": 6.08
+  },
+  "task3_reference_versus_k3": {
+    "both_hit": 128,
+    "reference_only": 298,
+    "k3_only": 61,
+    "neither": 136
+  },
+  "task3_k3_regenerated": {
+    "n": 623,
+    "hits_at_10": 0.303371,
+    "mrr": 0.136511,
+    "avg_candidates": 98.799,
+    "cve_level_95_locked_convention": [
+      0.268018,
+      0.337079
+    ],
+    "label_set_level_95": [
+      0.224358,
+      0.387426
+    ]
+  },
+  "task3_paired_hits_at_10": {
+    "fine_tuned_minus_fusion_stage_a_at_k20": {
+      "difference": -0.006421,
+      "cve_level_95": [
+        -0.038523,
+        0.024077
+      ],
+      "label_set_level_95": [
+        -0.050692,
+        0.040816
+      ]
+    },
+    "k3_minus_k20_fine_tuned_stage_a": {
+      "difference": 0.036918,
+      "cve_level_95": [
+        0.008026,
+        0.065811
+      ],
+      "label_set_level_95": [
+        -0.017606,
+        0.085461
+      ]
+    }
+  },
+  "task2_hits_at_10_by_label_frequency": {
+    "gold_includes_top10_training_cwe": {
+      "n": 1022,
+      "bi_encoder_fusion": 0.606654,
+      "zero_shot_cross_encoder": 0.64775,
+      "fine_tuned_cross_encoder": 0.827789
+    },
+    "all_other_test_cves": {
+      "n": 978,
+      "bi_encoder_fusion": 0.501022,
+      "zero_shot_cross_encoder": 0.51227,
+      "fine_tuned_cross_encoder": 0.600204
+    }
+  },
+  "bootstrap": {
+    "locked_seed": 20260524,
+    "label_set_resamples": 10000,
+    "label_set_seed": 20260524
+  }
+}

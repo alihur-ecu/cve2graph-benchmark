@@ -1,0 +1,127 @@
+CVE2Graph third-party notices
+
+Keep this file with any copy of this repository.
+
+The project code licence is LICENSE (MIT). Third-party catalogue
+content remains under the source terms below. The MIT licence does not
+replace those terms.
+
+
+CVE, CWE, CAPEC, and MITRE ATT&CK
+
+Copyright (c) 1999-2026 / 2006-2026 / 2007-2026 / 2015-2026, The MITRE
+Corporation. CVE, CWE, CAPEC, and ATT&CK are trademarks of The MITRE
+Corporation.
+
+CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive,
+no-charge, royalty-free, irrevocable copyright license to reproduce,
+prepare derivative works of, publicly display, publicly perform,
+sublicense, and distribute Common Vulnerabilities and Exposures (CVE).
+Any copy you make for such purposes is authorized provided that you
+reproduce MITRE's copyright designation and this license in any such copy.
+https://www.cve.org/Legal/TermsOfUse
+
+CWE: CWE is free to use by any organization or individual for any research,
+development, and/or commercial purposes, per these CWE Terms of Use.
+Accordingly, The MITRE Corporation hereby grants you a non-exclusive,
+royalty-free license to use CWE for research, development, and commercial
+purposes. Any copy you make for such purposes is authorized on the condition
+that you reproduce MITRE's copyright designation and this license in any such
+copy. CWE is a trademark of The MITRE Corporation.
+https://cwe.mitre.org/about/termsofuse.html
+
+CAPEC: The MITRE Corporation hereby grants you a non-exclusive,
+royalty-free license to use CAPEC for research, development, and
+commercial purposes. Any copy you make for such purposes is authorized
+provided that you reproduce MITRE's copyright designation and this
+license in any such copy.
+https://capec.mitre.org/about/termsofuse.html
+
+ATT&CK: The MITRE Corporation hereby grants you a non-exclusive,
+royalty-free license to use ATT&CK for research, development, and
+commercial purposes. Any copy you make for such purposes is authorized
+provided that you reproduce MITRE's copyright designation and this
+license in any such copy.
+
+"© 2026 The MITRE Corporation. This work is reproduced and distributed
+with the permission of The MITRE Corporation."
+
+CAPEC and ATT&CK documents and the information in them are provided on an
+"AS IS" basis. The full disclaimers are on the pages linked here.
+
+Do not imply MITRE endorsement. Do not use ATT&CK in product, service,
+trademark, logo, or company names.
+https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+https://attack.mitre.org/resources/legal-and-branding/
+
+
+NVD
+
+This product uses data from the NVD but is not endorsed or certified by
+the NVD. NIST publications are in the public domain in the United States
+under 17 U.S.C. §105. If NVD content is modified, it may not be
+attributed as NVD.
+https://nvd.nist.gov/developers/start-here
+https://nvd.nist.gov/developers/terms-of-use
+https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications
+
+
+CISA KEV
+
+CISA KEV fields are from the KEV catalogue, distributed under CC0 1.0.
+No CISA logo or DHS seal is included. Use of the information is not an
+endorsement by CISA or DHS.
+https://www.cisa.gov/sites/default/files/licenses/kev/license.txt
+
+
+CTID mappings
+
+The CTID KEV mappings and the earlier attack_to_cve CSV are MITRE Center
+for Threat-Informed Defense mapping products, published under Apache-2.0.
+Redistribution must include a copy of the Apache License 2.0, retain
+copyright and attribution notices, and remain subject to MITRE ATT&CK
+terms.
+https://github.com/center-for-threat-informed-defense/mappings-explorer
+https://github.com/center-for-threat-informed-defense/attack_to_cve
+http://www.apache.org/licenses/LICENSE-2.0
+A copy of the licence is in licenses/Apache-2.0.txt.
+
+
+EPSS
+
+The dump stores EPSS as `epss_score` and `epss_percentile` on 57,979
+Vulnerability nodes. Attribute those scores to FIRST / Empirical Security.
+FIRST states that EPSS scores are published freely and that attribution
+is requested when EPSS data is used in publications or products.
+https://www.first.org/epss
+https://www.first.org/epss/faq
+
+
+Exploit-DB
+
+This repository does not redistribute the Exploit-DB catalogue. The dump
+stores `has_exploit_db`, `exploitdb_ids`, `exploitdb_urls`, and
+`exploitdb_count`. Exploit titles, write-ups, and exploit code are not
+copied. The GitLab catalogue is GPL-2.0. The exploit-db.com terms
+prohibit copying the service without express written permission.
+https://gitlab.com/exploit-database/exploitdb
+https://www.exploit-db.com/terms
+
+
+CIRCL
+
+The CIRCL vulnerability-attack-techniques file is not redistributed. Some saved
+diagnostic outputs hold counts that the authors computed from it, and the CWE
+values it gives for three CVEs. CIRCL publishes the dataset under CC BY 4.0.
+https://huggingface.co/datasets/CIRCL/vulnerability-attack-techniques
+https://creativecommons.org/licenses/by/4.0/
+
+
+CVE2ATT-CK
+
+The CVE2ATT-CK files are not redistributed, because their repository had no
+licence file at the commit used. Saved outputs hold only ranks and counts that
+the authors computed from them.
+https://github.com/readerbench/CVE2ATT-CK
+
+RETRIEVAL.md explains how to obtain both.

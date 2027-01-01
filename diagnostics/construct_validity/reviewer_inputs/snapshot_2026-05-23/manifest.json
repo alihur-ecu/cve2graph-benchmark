@@ -1,0 +1,75 @@
+{
+  "downloaded_at": "2026-05-23T02:15:23.074614+00:00",
+  "items": [
+    {
+      "name": "nvd-2023",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2023.json.gz",
+      "path": "data/nvd/nvdcve-2.0-2023.json.gz",
+      "status": "skipped",
+      "bytes": 17118647
+    },
+    {
+      "name": "nvd-2024",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.gz",
+      "path": "data/nvd/nvdcve-2.0-2024.json.gz",
+      "status": "skipped",
+      "bytes": 20024393
+    },
+    {
+      "name": "nvd-2025",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2025.json.gz",
+      "path": "data/nvd/nvdcve-2.0-2025.json.gz",
+      "status": "skipped",
+      "bytes": 19182393
+    },
+    {
+      "name": "nvd-2026",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2026.json.gz",
+      "path": "data/nvd/nvdcve-2.0-2026.json.gz",
+      "status": "skipped",
+      "bytes": 9047939
+    },
+    {
+      "name": "cisa-kev",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "path": "data/known_exploited_vulnerabilities.json",
+      "status": "skipped",
+      "bytes": 170820
+    },
+    {
+      "name": "epss",
+      "url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
+      "path": "data/epss_scores-current.csv.gz",
+      "status": "skipped",
+      "bytes": 2232858
+    },
+    {
+      "name": "exploitdb",
+      "url": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/files_exploits.csv",
+      "path": "data/files_exploits.csv",
+      "status": "skipped",
+      "bytes": 10162468
+    },
+    {
+      "name": "cwe",
+      "url": "https://cwe.mitre.org/data/xml/cwec_latest.xml.zip",
+      "path": "data/cwec_latest.xml.zip",
+      "status": "skipped",
+      "bytes": 2021351
+    },
+    {
+      "name": "capec",
+      "url": "https://capec.mitre.org/data/xml/views/1000.xml.zip",
+      "path": "data/capec_latest.xml.zip",
+      "status": "downloaded",
+      "bytes": 560660
+    },
+    {
+      "name": "attack",
+      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json",
+      "path": "data/enterprise-attack.json",
+      "status": "downloaded",
+      "bytes": 8969220
+    }
+  ]
+}

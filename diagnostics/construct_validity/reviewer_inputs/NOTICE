@@ -1,0 +1,84 @@
+CVE2Graph construct-validity diagnostic inputs
+
+These files are the hashed 23-24 May 2026 inputs needed to re-run
+diagnostics/construct_validity/run_diagnostic.py and analyze_patterns.py,
+together with the CTID files that remain in ../inputs/.
+They are not a reconstruction of the historical 2008-2022 NVD graph.
+Keep this NOTICE with any copy.
+
+This repository does not redistribute CIRCL or CVE2ATT-CK files.
+See RETRIEVAL.md. The core public diagnostic does not
+require those files.
+
+CTID remains a curated comparator, not operational ground truth.
+Path recovery, curated-label agreement, and operational correctness
+are distinct evaluation objects.
+
+
+CVE, CWE, CAPEC, and MITRE ATT&CK
+
+Copyright (c) 1999-2026 / 2006-2026 / 2007-2026 / 2015-2026, The MITRE
+Corporation. CWE, CAPEC, CVE, and ATT&CK are trademarks of The MITRE
+Corporation. The full licence wording is in the NOTICE file at the top of
+the repository. Keep both files with any copy.
+
+CWE is free to use for research, development, and commercial purposes.
+Any copy is authorized on the condition that MITRE's copyright
+designation and the CWE Terms of Use are reproduced.
+https://cwe.mitre.org/about/termsofuse.html
+
+CAPEC is free to use for research, development, and commercial purposes.
+Any copy is authorized provided that MITRE's copyright designation and
+the CAPEC license are reproduced.
+https://capec.mitre.org/about/termsofuse.html
+
+MITRE hereby grants a perpetual, worldwide, non-exclusive, no-charge,
+royalty-free, irrevocable copyright license to reproduce, prepare
+derivative works of, publicly display, publicly perform, sublicense, and
+distribute CVE. Any copy is authorized provided that MITRE's copyright
+designation and the CVE Terms of Use are reproduced.
+https://www.cve.org/Legal/TermsOfUse
+
+ATT&CK is free to use for research, development, and commercial purposes.
+Any copy is authorized provided that MITRE's copyright designation and
+this license are reproduced:
+"© 2026 The MITRE Corporation. This work is reproduced and distributed
+with the permission of The MITRE Corporation."
+https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+
+
+NVD
+
+This product uses data from the NVD but is not endorsed or certified by
+the NVD. The redistributed files are unmodified 23 May 2026 captures of
+the NVD CVE 2.0 yearly feeds for 2023 through 2026. If NVD content is
+modified, it may not be attributed as NVD.
+https://nvd.nist.gov/vuln/data-feeds
+https://nvd.nist.gov/developers/terms-of-use
+https://nvd.nist.gov/developers/start-here
+
+
+CISA KEV
+
+CISA KEV fields are from the KEV catalogue, distributed under CC0 1.0.
+No CISA logo or DHS seal is included.
+https://www.cisa.gov/sites/default/files/licenses/kev/license.txt
+
+
+CTID mappings
+
+The CTID KEV mappings and the earlier attack_to_cve CSV are MITRE Center
+for Threat-Informed Defense mapping products, published under Apache-2.0.
+Redistribution must include the Apache License 2.0 and retain notices.
+They remain subject to MITRE ATT&CK terms.
+https://github.com/center-for-threat-informed-defense/mappings-explorer
+https://github.com/center-for-threat-informed-defense/attack_to_cve
+http://www.apache.org/licenses/LICENSE-2.0
+
+
+Phase 26 proxy CSVs
+
+outputs/proxy_phase26/cve_attack_proxy_chain_per_cve.csv and
+cve_attack_proxy_chain_top10.csv are CVE2Graph evaluation artifacts.
+They are used only for the reconstruction gate and the locked-test case
+series. They are not a new ranking experiment.

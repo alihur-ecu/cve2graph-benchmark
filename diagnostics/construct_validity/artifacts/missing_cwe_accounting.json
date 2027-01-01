@@ -1,0 +1,63 @@
+[
+  {
+    "cve_id": "CVE-2025-2783",
+    "in_snapshot_nvd": true,
+    "nvd_vuln_status": "Analyzed",
+    "nvd_weakness_values": [
+      "NVD-CWE-noinfo"
+    ],
+    "numeric_snapshot_cwe": [],
+    "circl_cwes": [
+      "Incorrect handle provided in unspecified circumstances",
+      "CWE-noinfo Not enough information"
+    ],
+    "circl_numeric_cwes": [],
+    "in_locked_eligible": false,
+    "ctid_union": [
+      "T1203",
+      "T1497",
+      "T1548"
+    ],
+    "reason": "Present in snapshot NVD, but the only weakness value is NVD-CWE-noinfo. No numeric CWE is available for path reconstruction."
+  },
+  {
+    "cve_id": "CVE-2025-3928",
+    "in_snapshot_nvd": true,
+    "nvd_vuln_status": "Analyzed",
+    "nvd_weakness_values": [
+      "NVD-CWE-noinfo"
+    ],
+    "numeric_snapshot_cwe": [],
+    "circl_cwes": [
+      "CWE-noinfo Not enough information"
+    ],
+    "circl_numeric_cwes": [],
+    "in_locked_eligible": false,
+    "ctid_union": [
+      "T1059",
+      "T1505.003"
+    ],
+    "reason": "Present in snapshot NVD, but the only weakness value is NVD-CWE-noinfo. No numeric CWE is available for path reconstruction."
+  },
+  {
+    "cve_id": "CVE-2025-43200",
+    "in_snapshot_nvd": true,
+    "nvd_vuln_status": "Analyzed",
+    "nvd_weakness_values": [
+      "NVD-CWE-noinfo"
+    ],
+    "numeric_snapshot_cwe": [],
+    "circl_cwes": [
+      "A logic issue existed when processing a maliciously crafted photo or video shared via an iCloud Link. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals.",
+      "CWE-noinfo Not enough information"
+    ],
+    "circl_numeric_cwes": [],
+    "in_locked_eligible": false,
+    "ctid_union": [
+      "T1005",
+      "T1105",
+      "T1203"
+    ],
+    "reason": "Present in snapshot NVD, but the only weakness value is NVD-CWE-noinfo. No numeric CWE is available for path reconstruction."
+  }
+]

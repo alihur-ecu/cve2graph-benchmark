@@ -1,0 +1,3503 @@
+{
+  "generated_at": "2026-12-30T07:11:25.092314+00:00",
+  "study_status": "pre-specified follow-up diagnostic informed by earlier exploratory findings",
+  "claim_scope": "Construct comparison among source-published paths and curated CTID labels. CTID agreement is not operational correctness.",
+  "reconstruction_gate": {
+    "locked_test_n": 2000,
+    "rankable_cwe": 2000,
+    "reach_capec": 1565,
+    "reach_live_attack": 623,
+    "archived_funnel": {
+      "cwe": 2000,
+      "capec": 1565,
+      "attack": 623
+    },
+    "gold_size_matches": 623,
+    "gold_size_n": 623,
+    "gold_size_mismatches": [],
+    "passed": true
+  },
+  "source_versions": {
+    "cwe_xml": "snapshot cwec_latest.xml.zip / CWE 4.20",
+    "capec_xml": "snapshot capec_latest.xml.zip",
+    "enterprise_attack_collection": {
+      "name": "Enterprise ATT&CK",
+      "version": "19.1"
+    },
+    "mobile_attack_collection_version": "19.1",
+    "ics_attack_collection_version": "19.1",
+    "ctid_kev": {
+      "attack_version": "16.1",
+      "mapping_framework_version": "07/28/2025",
+      "creation_date": "07/28/2025",
+      "last_update": "08/28/2025",
+      "n_objects": 1183,
+      "n_cves": 419,
+      "mapping_type_counts": {
+        "exploitation_technique": 460,
+        "primary_impact": 407,
+        "secondary_impact": 316
+      },
+      "objects_with_comments": 1178
+    },
+    "nvd": "snapshot 2023-2026",
+    "circl_attack_version_declared": "19.1",
+    "cve2attck_commit": "417e4c6f7071bc8542d03e6bc0b1a6a71f10c42f"
+  },
+  "hashes": {
+    "snapshot_cwe_zip": "3976f599e5e5200219a3108bb896d06e2a88fbb293369e1883cb423a5e9d7d50",
+    "snapshot_capec_zip": "8094b71c29a475fe3bae438ee56c3f7c7b0a9619a48929d38d344c14a8890c62",
+    "snapshot_enterprise_attack": "49528ba4cb96e9f3c228f44db4fb49fd83fee11d275ff97b7c113cb47aaeba4a",
+    "snapshot_nvd_2023": "a6cc906dda292d6c88f681386d11aad1b5cd1e7e6c85ba6e8901e2ffa1cbf707",
+    "snapshot_nvd_2024": "e1676474a81b4a83339c80d077031ef16afc64e2bf2689d3f8ec12dbf24c0c67",
+    "snapshot_nvd_2025": "373d3d2ce747a217defe922f25cc3f041bda5844722e0eeed1d96d4949bae028",
+    "snapshot_nvd_2026": "24c0c6878a574fa77b2c3cfd0075f14be447aa0952abf739d0c591b353383b8f",
+    "locked_splits": "a1e04943d876817b3d8b224d5cfdcd3d3870c23cfba1a078c4f3a979695061b9",
+    "phase26_gold_counts": "726f5e9943e3e08071158a0bc5a947cb1a0c45d291bcd9bdbaa6398a5425ef76",
+    "phase26_top10": "b442d0ed8a1d61b0ba0935395746d3c753ac53911fc28d5e5a1c83c5ccb88d2c",
+    "ctid_kev": "b57b3d382809d9159fdda6701d21f0e67a2d655444d89301caab2c39ad54bdc7",
+    "circl": "6c8055021b4bd858e5c26ed8e1600465863d733874aa4e084035643f080800f9",
+    "ctid_original_csv": "b1daf3ed8918838e55f0f424f67fdb343882622c06d7c1c67e8a92624b19eea9",
+    "mobile_attack": "416d79bcbba75979be40baf3c663cfde72385191f2f0cc32aff711dd38423314",
+    "ics_attack": "3722c803c22e2df643938064df9c82e8dbf7a655ce7d6990a02a3d93e6282f47"
+  },
+  "populations": {
+    "ctid_kev_all": 419,
+    "ctid_kev_2023_plus": 204,
+    "primary_evaluable_with_snapshot_cwe": 201,
+    "excluded_missing_snapshot_cwe": [
+      {
+        "cve_id": "CVE-2025-2783",
+        "year": 2025,
+        "in_locked_eligible": false,
+        "locked_split": null,
+        "ctid_union": [
+          "T1203",
+          "T1497",
+          "T1548"
+        ],
+        "snapshot_nvd_cwes": [],
+        "locked_gold_cwes": [],
+        "reason": "No snapshot NVD CWE assignment; excluded from the primary evaluable population."
+      },
+      {
+        "cve_id": "CVE-2025-3928",
+        "year": 2025,
+        "in_locked_eligible": false,
+        "locked_split": null,
+        "ctid_union": [
+          "T1059",
+          "T1505.003"
+        ],
+        "snapshot_nvd_cwes": [],
+        "locked_gold_cwes": [],
+        "reason": "No snapshot NVD CWE assignment; excluded from the primary evaluable population."
+      },
+      {
+        "cve_id": "CVE-2025-43200",
+        "year": 2025,
+        "in_locked_eligible": false,
+        "locked_split": null,
+        "ctid_union": [
+          "T1005",
+          "T1105",
+          "T1203"
+        ],
+        "snapshot_nvd_cwes": [],
+        "locked_gold_cwes": [],
+        "reason": "No snapshot NVD CWE assignment; excluded from the primary evaluable population."
+      }
+    ],
+    "complete_path_in_primary": 66,
+    "locked_eligible_overlap": 59,
+    "locked_test_overlap": 14
+  },
+  "attack_alignment": {
+    "rule": "Follow snapshot enterprise STIX revoked-by relationships to live 19.1 successors. Preserve unresolved IDs. Do not invent replacements.",
+    "ctid_ids_replaced": {
+      "T1070.001": [
+        "T1685.005"
+      ],
+      "T1562": [
+        "T1685"
+      ],
+      "T1562.001": [
+        "T1685"
+      ]
+    },
+    "ctid_ids_unresolved": [],
+    "alignment_table": [
+      {
+        "native_id": "T1001",
+        "aligned_ids": [
+          "T1001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1003",
+        "aligned_ids": [
+          "T1003"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1003.001",
+        "aligned_ids": [
+          "T1003.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1003.003",
+        "aligned_ids": [
+          "T1003.003"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1003.008",
+        "aligned_ids": [
+          "T1003.008"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1005",
+        "aligned_ids": [
+          "T1005"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1007",
+        "aligned_ids": [
+          "T1007"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1011",
+        "aligned_ids": [
+          "T1011"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1016",
+        "aligned_ids": [
+          "T1016"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1018",
+        "aligned_ids": [
+          "T1018"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1021",
+        "aligned_ids": [
+          "T1021"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1021.001",
+        "aligned_ids": [
+          "T1021.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1021.004",
+        "aligned_ids": [
+          "T1021.004"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1027",
+        "aligned_ids": [
+          "T1027"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1033",
+        "aligned_ids": [
+          "T1033"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1036",
+        "aligned_ids": [
+          "T1036"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1036.005",
+        "aligned_ids": [
+          "T1036.005"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1037",
+        "aligned_ids": [
+          "T1037"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1040",
+        "aligned_ids": [
+          "T1040"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1041",
+        "aligned_ids": [
+          "T1041"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1046",
+        "aligned_ids": [
+          "T1046"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1047",
+        "aligned_ids": [
+          "T1047"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1048",
+        "aligned_ids": [
+          "T1048"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1048.003",
+        "aligned_ids": [
+          "T1048.003"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1049",
+        "aligned_ids": [
+          "T1049"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1053",
+        "aligned_ids": [
+          "T1053"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1053.005",
+        "aligned_ids": [
+          "T1053.005"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1055",
+        "aligned_ids": [
+          "T1055"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1055.001",
+        "aligned_ids": [
+          "T1055.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1055.012",
+        "aligned_ids": [
+          "T1055.012"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1056",
+        "aligned_ids": [
+          "T1056"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1056.001",
+        "aligned_ids": [
+          "T1056.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1059",
+        "aligned_ids": [
+          "T1059"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1059.001",
+        "aligned_ids": [
+          "T1059.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1059.003",
+        "aligned_ids": [
+          "T1059.003"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1059.004",
+        "aligned_ids": [
+          "T1059.004"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1059.007",
+        "aligned_ids": [
+          "T1059.007"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1068",
+        "aligned_ids": [
+          "T1068"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1069",
+        "aligned_ids": [
+          "T1069"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1070",
+        "aligned_ids": [
+          "T1070"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1070.001",
+        "aligned_ids": [
+          "T1685.005"
+        ],
+        "status": "revoked_replaced",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1070.004",
+        "aligned_ids": [
+          "T1070.004"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1071",
+        "aligned_ids": [
+          "T1071"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1071.001",
+        "aligned_ids": [
+          "T1071.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1071.002",
+        "aligned_ids": [
+          "T1071.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1078",
+        "aligned_ids": [
+          "T1078"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1078.003",
+        "aligned_ids": [
+          "T1078.003"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1078.004",
+        "aligned_ids": [
+          "T1078.004"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1082",
+        "aligned_ids": [
+          "T1082"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1083",
+        "aligned_ids": [
+          "T1083"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1087",
+        "aligned_ids": [
+          "T1087"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1087.001",
+        "aligned_ids": [
+          "T1087.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1087.002",
+        "aligned_ids": [
+          "T1087.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1090",
+        "aligned_ids": [
+          "T1090"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1090.001",
+        "aligned_ids": [
+          "T1090.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1091",
+        "aligned_ids": [
+          "T1091"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1098",
+        "aligned_ids": [
+          "T1098"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1098.004",
+        "aligned_ids": [
+          "T1098.004"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1105",
+        "aligned_ids": [
+          "T1105"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1106",
+        "aligned_ids": [
+          "T1106"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1110",
+        "aligned_ids": [
+          "T1110"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1112",
+        "aligned_ids": [
+          "T1112"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1114",
+        "aligned_ids": [
+          "T1114"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1114.002",
+        "aligned_ids": [
+          "T1114.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1119",
+        "aligned_ids": [
+          "T1119"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1133",
+        "aligned_ids": [
+          "T1133"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1134.001",
+        "aligned_ids": [
+          "T1134.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1136",
+        "aligned_ids": [
+          "T1136"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1136.001",
+        "aligned_ids": [
+          "T1136.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1140",
+        "aligned_ids": [
+          "T1140"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1185",
+        "aligned_ids": [
+          "T1185"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1189",
+        "aligned_ids": [
+          "T1189"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1190",
+        "aligned_ids": [
+          "T1190"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1195",
+        "aligned_ids": [
+          "T1195"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1195.002",
+        "aligned_ids": [
+          "T1195.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1199",
+        "aligned_ids": [
+          "T1199"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1202",
+        "aligned_ids": [
+          "T1202"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1203",
+        "aligned_ids": [
+          "T1203"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1204",
+        "aligned_ids": [
+          "T1204"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1204.001",
+        "aligned_ids": [
+          "T1204.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1204.002",
+        "aligned_ids": [
+          "T1204.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1210",
+        "aligned_ids": [
+          "T1210"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1211",
+        "aligned_ids": [
+          "T1211"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1212",
+        "aligned_ids": [
+          "T1212"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1213",
+        "aligned_ids": [
+          "T1213"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1217",
+        "aligned_ids": [
+          "T1217"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1218",
+        "aligned_ids": [
+          "T1218"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1219",
+        "aligned_ids": [
+          "T1219"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1221",
+        "aligned_ids": [
+          "T1221"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1222",
+        "aligned_ids": [
+          "T1222"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1482",
+        "aligned_ids": [
+          "T1482"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1484.001",
+        "aligned_ids": [
+          "T1484.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1485",
+        "aligned_ids": [
+          "T1485"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1486",
+        "aligned_ids": [
+          "T1486"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1489",
+        "aligned_ids": [
+          "T1489"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1490",
+        "aligned_ids": [
+          "T1490"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1491.002",
+        "aligned_ids": [
+          "T1491.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1495",
+        "aligned_ids": [
+          "T1495"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1496",
+        "aligned_ids": [
+          "T1496"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1497",
+        "aligned_ids": [
+          "T1497"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1498",
+        "aligned_ids": [
+          "T1498"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1498.001",
+        "aligned_ids": [
+          "T1498.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1499",
+        "aligned_ids": [
+          "T1499"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1499.002",
+        "aligned_ids": [
+          "T1499.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1499.004",
+        "aligned_ids": [
+          "T1499.004"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1505",
+        "aligned_ids": [
+          "T1505"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1505.003",
+        "aligned_ids": [
+          "T1505.003"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1528",
+        "aligned_ids": [
+          "T1528"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1530",
+        "aligned_ids": [
+          "T1530"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1531",
+        "aligned_ids": [
+          "T1531"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1542.005",
+        "aligned_ids": [
+          "T1542.005"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1543",
+        "aligned_ids": [
+          "T1543"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1547",
+        "aligned_ids": [
+          "T1547"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1547.001",
+        "aligned_ids": [
+          "T1547.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1547.009",
+        "aligned_ids": [
+          "T1547.009"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1548",
+        "aligned_ids": [
+          "T1548"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1548.001",
+        "aligned_ids": [
+          "T1548.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1548.002",
+        "aligned_ids": [
+          "T1548.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1550.002",
+        "aligned_ids": [
+          "T1550.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1552",
+        "aligned_ids": [
+          "T1552"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1552.001",
+        "aligned_ids": [
+          "T1552.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1552.004",
+        "aligned_ids": [
+          "T1552.004"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1553.005",
+        "aligned_ids": [
+          "T1553.005"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1555",
+        "aligned_ids": [
+          "T1555"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1556",
+        "aligned_ids": [
+          "T1556"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1557",
+        "aligned_ids": [
+          "T1557"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1557.001",
+        "aligned_ids": [
+          "T1557.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1558",
+        "aligned_ids": [
+          "T1558"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1560.001",
+        "aligned_ids": [
+          "T1560.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1562",
+        "aligned_ids": [
+          "T1685"
+        ],
+        "status": "revoked_replaced",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1562.001",
+        "aligned_ids": [
+          "T1685"
+        ],
+        "status": "revoked_replaced",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1565",
+        "aligned_ids": [
+          "T1565"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1565.001",
+        "aligned_ids": [
+          "T1565.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1566",
+        "aligned_ids": [
+          "T1566"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1566.001",
+        "aligned_ids": [
+          "T1566.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1566.002",
+        "aligned_ids": [
+          "T1566.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1567",
+        "aligned_ids": [
+          "T1567"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1569.002",
+        "aligned_ids": [
+          "T1569.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1570",
+        "aligned_ids": [
+          "T1570"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1571",
+        "aligned_ids": [
+          "T1571"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1573.001",
+        "aligned_ids": [
+          "T1573.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1574",
+        "aligned_ids": [
+          "T1574"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1584.005",
+        "aligned_ids": [
+          "T1584.005"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1588",
+        "aligned_ids": [
+          "T1588"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1588.001",
+        "aligned_ids": [
+          "T1588.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1588.006",
+        "aligned_ids": [
+          "T1588.006"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1592",
+        "aligned_ids": [
+          "T1592"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1595",
+        "aligned_ids": [
+          "T1595"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1598.002",
+        "aligned_ids": [
+          "T1598.002"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1601",
+        "aligned_ids": [
+          "T1601"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1602",
+        "aligned_ids": [
+          "T1602"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1608.001",
+        "aligned_ids": [
+          "T1608.001"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1611",
+        "aligned_ids": [
+          "T1611"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1622",
+        "aligned_ids": [
+          "T1622"
+        ],
+        "status": "live",
+        "unresolved": false
+      },
+      {
+        "native_id": "T1653",
+        "aligned_ids": [
+          "T1653"
+        ],
+        "status": "live",
+        "unresolved": false
+      }
+    ],
+    "complete_path_union_overlap_native": {
+      "n": 66,
+      "k": 5,
+      "rate": 0.075758,
+      "low": 0.032792,
+      "high": 0.165392,
+      "method": "wilson_95"
+    },
+    "complete_path_union_overlap_aligned": {
+      "n": 66,
+      "k": 5,
+      "rate": 0.075758,
+      "low": 0.032792,
+      "high": 0.165392,
+      "method": "wilson_95"
+    },
+    "complete_path_cves_with_changed_union_labels": 3,
+    "complete_path_cves_with_changed_overlap_status": 0
+  },
+  "coverage": {
+    "ctid_kev_2023_all": {
+      "n": 204,
+      "with_snapshot_cwe": 201,
+      "reach_capec": 159,
+      "complete_enterprise_path": 66,
+      "coverage_complete_path": {
+        "n": 204,
+        "k": 66,
+        "rate": 0.323529,
+        "low": 0.263107,
+        "high": 0.390476,
+        "method": "wilson_95"
+      },
+      "coverage_cwe": {
+        "n": 204,
+        "k": 201,
+        "rate": 0.985294,
+        "low": 0.957663,
+        "high": 0.994986,
+        "method": "wilson_95"
+      },
+      "coverage_capec": {
+        "n": 204,
+        "k": 159,
+        "rate": 0.779412,
+        "low": 0.71764,
+        "high": 0.830855,
+        "method": "wilson_95"
+      }
+    },
+    "primary_evaluable_201": {
+      "n": 201,
+      "with_snapshot_cwe": 201,
+      "reach_capec": 159,
+      "complete_enterprise_path": 66,
+      "coverage_complete_path": {
+        "n": 201,
+        "k": 66,
+        "rate": 0.328358,
+        "low": 0.267186,
+        "high": 0.395968,
+        "method": "wilson_95"
+      },
+      "coverage_cwe": {
+        "n": 201,
+        "k": 201,
+        "rate": 1.0,
+        "low": 0.981247,
+        "high": 1.0,
+        "method": "wilson_95"
+      },
+      "coverage_capec": {
+        "n": 201,
+        "k": 159,
+        "rate": 0.791045,
+        "low": 0.729644,
+        "high": 0.841529,
+        "method": "wilson_95"
+      }
+    },
+    "missing_cwe_cves": [
+      {
+        "cve_id": "CVE-2025-2783",
+        "year": 2025,
+        "in_locked_eligible": false,
+        "locked_split": null,
+        "ctid_union": [
+          "T1203",
+          "T1497",
+          "T1548"
+        ],
+        "snapshot_nvd_cwes": [],
+        "locked_gold_cwes": [],
+        "reason": "No snapshot NVD CWE assignment; excluded from the primary evaluable population."
+      },
+      {
+        "cve_id": "CVE-2025-3928",
+        "year": 2025,
+        "in_locked_eligible": false,
+        "locked_split": null,
+        "ctid_union": [
+          "T1059",
+          "T1505.003"
+        ],
+        "snapshot_nvd_cwes": [],
+        "locked_gold_cwes": [],
+        "reason": "No snapshot NVD CWE assignment; excluded from the primary evaluable population."
+      },
+      {
+        "cve_id": "CVE-2025-43200",
+        "year": 2025,
+        "in_locked_eligible": false,
+        "locked_split": null,
+        "ctid_union": [
+          "T1005",
+          "T1105",
+          "T1203"
+        ],
+        "snapshot_nvd_cwes": [],
+        "locked_gold_cwes": [],
+        "reason": "No snapshot NVD CWE assignment; excluded from the primary evaluable population."
+      }
+    ]
+  },
+  "agreement": {
+    "exploitation_technique": {
+      "native_exact": {
+        "unconditional": {
+          "n": 198,
+          "any_overlap": {
+            "n": 198,
+            "k": 1,
+            "rate": 0.005051,
+            "low": 0.000892,
+            "high": 0.028049,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 198,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.019032,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 198,
+            "mean": 0.000631,
+            "low": 0.0,
+            "high": 0.001894,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 198,
+            "mean": 0.000631,
+            "low": 0.0,
+            "high": 0.001894,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 198,
+            "mean": 0.005051,
+            "low": 0.0,
+            "high": 0.015152,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 1.994949,
+          "mean_gold_size": 1.181818,
+          "mean_inter_size": 0.005051
+        },
+        "conditional_complete_path": {
+          "n": 66,
+          "any_overlap": {
+            "n": 66,
+            "k": 1,
+            "rate": 0.015152,
+            "low": 0.00268,
+            "high": 0.080959,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 66,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.055003,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 66,
+            "mean": 0.001894,
+            "low": 0.0,
+            "high": 0.005682,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 66,
+            "mean": 0.001894,
+            "low": 0.0,
+            "high": 0.005682,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 66,
+            "mean": 0.015152,
+            "low": 0.0,
+            "high": 0.045455,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 5.984848,
+          "mean_gold_size": 1.166667,
+          "mean_inter_size": 0.015152
+        }
+      },
+      "version_aligned_exact": {
+        "unconditional": {
+          "n": 198,
+          "any_overlap": {
+            "n": 198,
+            "k": 1,
+            "rate": 0.005051,
+            "low": 0.000892,
+            "high": 0.028049,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 198,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.019032,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 198,
+            "mean": 0.000631,
+            "low": 0.0,
+            "high": 0.001894,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 198,
+            "mean": 0.000631,
+            "low": 0.0,
+            "high": 0.001894,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 198,
+            "mean": 0.005051,
+            "low": 0.0,
+            "high": 0.015152,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 1.994949,
+          "mean_gold_size": 1.181818,
+          "mean_inter_size": 0.005051
+        },
+        "conditional_complete_path": {
+          "n": 66,
+          "any_overlap": {
+            "n": 66,
+            "k": 1,
+            "rate": 0.015152,
+            "low": 0.00268,
+            "high": 0.080959,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 66,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.055003,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 66,
+            "mean": 0.001894,
+            "low": 0.0,
+            "high": 0.005682,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 66,
+            "mean": 0.001894,
+            "low": 0.0,
+            "high": 0.005682,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 66,
+            "mean": 0.015152,
+            "low": 0.0,
+            "high": 0.045455,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 5.984848,
+          "mean_gold_size": 1.166667,
+          "mean_inter_size": 0.015152
+        }
+      },
+      "version_aligned_parent": {
+        "unconditional": {
+          "n": 198,
+          "any_overlap": {
+            "n": 198,
+            "k": 2,
+            "rate": 0.010101,
+            "low": 0.002774,
+            "high": 0.036075,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 198,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.019032,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 198,
+            "mean": 0.003535,
+            "low": 0.0,
+            "high": 0.010101,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 198,
+            "mean": 0.003535,
+            "low": 0.0,
+            "high": 0.010101,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 198,
+            "mean": 0.010101,
+            "low": 0.0,
+            "high": 0.025253,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 1.585859,
+          "mean_gold_size": 1.181818,
+          "mean_inter_size": 0.010101
+        },
+        "conditional_complete_path": {
+          "n": 66,
+          "any_overlap": {
+            "n": 66,
+            "k": 2,
+            "rate": 0.030303,
+            "low": 0.00835,
+            "high": 0.103925,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 66,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.055003,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 66,
+            "mean": 0.010606,
+            "low": 0.0,
+            "high": 0.028788,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 66,
+            "mean": 0.010606,
+            "low": 0.0,
+            "high": 0.028788,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 66,
+            "mean": 0.030303,
+            "low": 0.0,
+            "high": 0.075758,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 4.757576,
+          "mean_gold_size": 1.166667,
+          "mean_inter_size": 0.030303
+        }
+      }
+    },
+    "primary_impact": {
+      "native_exact": {
+        "unconditional": {
+          "n": 189,
+          "any_overlap": {
+            "n": 189,
+            "k": 3,
+            "rate": 0.015873,
+            "low": 0.005413,
+            "high": 0.045621,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 189,
+            "k": 1,
+            "rate": 0.005291,
+            "low": 0.000935,
+            "high": 0.029357,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 189,
+            "mean": 0.006043,
+            "low": 0.0,
+            "high": 0.017066,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 189,
+            "mean": 0.006083,
+            "low": 0.0,
+            "high": 0.017146,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 189,
+            "mean": 0.013228,
+            "low": 0.0,
+            "high": 0.029101,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 1.767196,
+          "mean_gold_size": 1.179894,
+          "mean_inter_size": 0.015873
+        },
+        "conditional_complete_path": {
+          "n": 60,
+          "any_overlap": {
+            "n": 60,
+            "k": 3,
+            "rate": 0.05,
+            "low": 0.01715,
+            "high": 0.137005,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 60,
+            "k": 1,
+            "rate": 0.016667,
+            "low": 0.002948,
+            "high": 0.088551,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 60,
+            "mean": 0.019036,
+            "low": 0.0,
+            "high": 0.054739,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 60,
+            "mean": 0.019162,
+            "low": 0.0,
+            "high": 0.054991,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 60,
+            "mean": 0.041667,
+            "low": 0.0,
+            "high": 0.1,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 5.566667,
+          "mean_gold_size": 1.233333,
+          "mean_inter_size": 0.05
+        }
+      },
+      "version_aligned_exact": {
+        "unconditional": {
+          "n": 189,
+          "any_overlap": {
+            "n": 189,
+            "k": 3,
+            "rate": 0.015873,
+            "low": 0.005413,
+            "high": 0.045621,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 189,
+            "k": 1,
+            "rate": 0.005291,
+            "low": 0.000935,
+            "high": 0.029357,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 189,
+            "mean": 0.006043,
+            "low": 0.0,
+            "high": 0.017066,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 189,
+            "mean": 0.006083,
+            "low": 0.0,
+            "high": 0.017146,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 189,
+            "mean": 0.013228,
+            "low": 0.0,
+            "high": 0.029101,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 1.767196,
+          "mean_gold_size": 1.179894,
+          "mean_inter_size": 0.015873
+        },
+        "conditional_complete_path": {
+          "n": 60,
+          "any_overlap": {
+            "n": 60,
+            "k": 3,
+            "rate": 0.05,
+            "low": 0.01715,
+            "high": 0.137005,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 60,
+            "k": 1,
+            "rate": 0.016667,
+            "low": 0.002948,
+            "high": 0.088551,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 60,
+            "mean": 0.019036,
+            "low": 0.0,
+            "high": 0.054739,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 60,
+            "mean": 0.019162,
+            "low": 0.0,
+            "high": 0.054991,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 60,
+            "mean": 0.041667,
+            "low": 0.0,
+            "high": 0.1,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 5.566667,
+          "mean_gold_size": 1.233333,
+          "mean_inter_size": 0.05
+        }
+      },
+      "version_aligned_parent": {
+        "unconditional": {
+          "n": 189,
+          "any_overlap": {
+            "n": 189,
+            "k": 4,
+            "rate": 0.021164,
+            "low": 0.00826,
+            "high": 0.053145,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 189,
+            "k": 1,
+            "rate": 0.005291,
+            "low": 0.000935,
+            "high": 0.029357,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 189,
+            "mean": 0.006981,
+            "low": 0.000441,
+            "high": 0.018592,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 189,
+            "mean": 0.007055,
+            "low": 0.000441,
+            "high": 0.018739,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 189,
+            "mean": 0.018519,
+            "low": 0.002646,
+            "high": 0.039683,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 1.460317,
+          "mean_gold_size": 1.174603,
+          "mean_inter_size": 0.021164
+        },
+        "conditional_complete_path": {
+          "n": 60,
+          "any_overlap": {
+            "n": 60,
+            "k": 4,
+            "rate": 0.066667,
+            "low": 0.026229,
+            "high": 0.159254,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 60,
+            "k": 1,
+            "rate": 0.016667,
+            "low": 0.002948,
+            "high": 0.088551,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 60,
+            "mean": 0.021991,
+            "low": 0.001389,
+            "high": 0.059491,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 60,
+            "mean": 0.022222,
+            "low": 0.001389,
+            "high": 0.059722,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 60,
+            "mean": 0.058333,
+            "low": 0.008333,
+            "high": 0.125,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 4.6,
+          "mean_gold_size": 1.233333,
+          "mean_inter_size": 0.066667
+        }
+      }
+    },
+    "secondary_impact": {
+      "native_exact": {
+        "unconditional": {
+          "n": 78,
+          "any_overlap": {
+            "n": 78,
+            "k": 1,
+            "rate": 0.012821,
+            "low": 0.002267,
+            "high": 0.069109,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 78,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.046938,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 78,
+            "mean": 0.001425,
+            "low": 0.0,
+            "high": 0.004274,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 78,
+            "mean": 0.001603,
+            "low": 0.0,
+            "high": 0.004808,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 78,
+            "mean": 0.00641,
+            "low": 0.0,
+            "high": 0.019231,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 2.487179,
+          "mean_gold_size": 2.012821,
+          "mean_inter_size": 0.012821
+        },
+        "conditional_complete_path": {
+          "n": 28,
+          "any_overlap": {
+            "n": 28,
+            "k": 1,
+            "rate": 0.035714,
+            "low": 0.006333,
+            "high": 0.177122,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 28,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.120643,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 28,
+            "mean": 0.003968,
+            "low": 0.0,
+            "high": 0.011905,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 28,
+            "mean": 0.004464,
+            "low": 0.0,
+            "high": 0.013393,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 28,
+            "mean": 0.017857,
+            "low": 0.0,
+            "high": 0.053571,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 6.928571,
+          "mean_gold_size": 2.142857,
+          "mean_inter_size": 0.035714
+        }
+      },
+      "version_aligned_exact": {
+        "unconditional": {
+          "n": 78,
+          "any_overlap": {
+            "n": 78,
+            "k": 1,
+            "rate": 0.012821,
+            "low": 0.002267,
+            "high": 0.069109,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 78,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.046938,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 78,
+            "mean": 0.001425,
+            "low": 0.0,
+            "high": 0.004274,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 78,
+            "mean": 0.001603,
+            "low": 0.0,
+            "high": 0.004808,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 78,
+            "mean": 0.00641,
+            "low": 0.0,
+            "high": 0.019231,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 2.487179,
+          "mean_gold_size": 2.012821,
+          "mean_inter_size": 0.012821
+        },
+        "conditional_complete_path": {
+          "n": 28,
+          "any_overlap": {
+            "n": 28,
+            "k": 1,
+            "rate": 0.035714,
+            "low": 0.006333,
+            "high": 0.177122,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 28,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.120643,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 28,
+            "mean": 0.003968,
+            "low": 0.0,
+            "high": 0.011905,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 28,
+            "mean": 0.004464,
+            "low": 0.0,
+            "high": 0.013393,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 28,
+            "mean": 0.017857,
+            "low": 0.0,
+            "high": 0.053571,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 6.928571,
+          "mean_gold_size": 2.142857,
+          "mean_inter_size": 0.035714
+        }
+      },
+      "version_aligned_parent": {
+        "unconditional": {
+          "n": 78,
+          "any_overlap": {
+            "n": 78,
+            "k": 2,
+            "rate": 0.025641,
+            "low": 0.00706,
+            "high": 0.088753,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 78,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.046938,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 78,
+            "mean": 0.002137,
+            "low": 0.0,
+            "high": 0.005698,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 78,
+            "mean": 0.002671,
+            "low": 0.0,
+            "high": 0.006944,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 78,
+            "mean": 0.008242,
+            "low": 0.0,
+            "high": 0.024725,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 2.012821,
+          "mean_gold_size": 1.974359,
+          "mean_inter_size": 0.025641
+        },
+        "conditional_complete_path": {
+          "n": 28,
+          "any_overlap": {
+            "n": 28,
+            "k": 2,
+            "rate": 0.071429,
+            "low": 0.019812,
+            "high": 0.226454,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 28,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.120643,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 28,
+            "mean": 0.005952,
+            "low": 0.0,
+            "high": 0.015873,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 28,
+            "mean": 0.00744,
+            "low": 0.0,
+            "high": 0.019345,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 28,
+            "mean": 0.022959,
+            "low": 0.0,
+            "high": 0.063776,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 5.607143,
+          "mean_gold_size": 2.107143,
+          "mean_inter_size": 0.071429
+        }
+      }
+    },
+    "union": {
+      "native_exact": {
+        "unconditional": {
+          "n": 201,
+          "any_overlap": {
+            "n": 201,
+            "k": 5,
+            "rate": 0.024876,
+            "low": 0.010671,
+            "high": 0.0569,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 201,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.018753,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 201,
+            "mean": 0.004037,
+            "low": 0.000452,
+            "high": 0.009898,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 201,
+            "mean": 0.006964,
+            "low": 0.000622,
+            "high": 0.018035,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 201,
+            "mean": 0.008292,
+            "low": 0.001658,
+            "high": 0.016584,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 1.965174,
+          "mean_gold_size": 3.054726,
+          "mean_inter_size": 0.024876
+        },
+        "conditional_complete_path": {
+          "n": 66,
+          "any_overlap": {
+            "n": 66,
+            "k": 5,
+            "rate": 0.075758,
+            "low": 0.032792,
+            "high": 0.165392,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 66,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.055003,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 66,
+            "mean": 0.012294,
+            "low": 0.001377,
+            "high": 0.029402,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 66,
+            "mean": 0.021208,
+            "low": 0.001894,
+            "high": 0.053922,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 66,
+            "mean": 0.025253,
+            "low": 0.005051,
+            "high": 0.049242,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 5.984848,
+          "mean_gold_size": 3.19697,
+          "mean_inter_size": 0.075758
+        }
+      },
+      "version_aligned_exact": {
+        "unconditional": {
+          "n": 201,
+          "any_overlap": {
+            "n": 201,
+            "k": 5,
+            "rate": 0.024876,
+            "low": 0.010671,
+            "high": 0.0569,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 201,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.018753,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 201,
+            "mean": 0.004037,
+            "low": 0.000452,
+            "high": 0.009898,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 201,
+            "mean": 0.006964,
+            "low": 0.000622,
+            "high": 0.018035,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 201,
+            "mean": 0.008292,
+            "low": 0.001658,
+            "high": 0.016584,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 1.965174,
+          "mean_gold_size": 3.054726,
+          "mean_inter_size": 0.024876
+        },
+        "conditional_complete_path": {
+          "n": 66,
+          "any_overlap": {
+            "n": 66,
+            "k": 5,
+            "rate": 0.075758,
+            "low": 0.032792,
+            "high": 0.165392,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 66,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.055003,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 66,
+            "mean": 0.012294,
+            "low": 0.001377,
+            "high": 0.029402,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 66,
+            "mean": 0.021208,
+            "low": 0.001894,
+            "high": 0.053922,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 66,
+            "mean": 0.025253,
+            "low": 0.005051,
+            "high": 0.049242,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 5.984848,
+          "mean_gold_size": 3.19697,
+          "mean_inter_size": 0.075758
+        }
+      },
+      "version_aligned_parent": {
+        "unconditional": {
+          "n": 201,
+          "any_overlap": {
+            "n": 201,
+            "k": 8,
+            "rate": 0.039801,
+            "low": 0.020303,
+            "high": 0.076559,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 201,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.018753,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 201,
+            "mean": 0.006819,
+            "low": 0.001617,
+            "high": 0.014126,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 201,
+            "mean": 0.011153,
+            "low": 0.00228,
+            "high": 0.024627,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 201,
+            "mean": 0.012991,
+            "low": 0.004561,
+            "high": 0.023908,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 1.562189,
+          "mean_gold_size": 3.029851,
+          "mean_inter_size": 0.039801
+        },
+        "conditional_complete_path": {
+          "n": 66,
+          "any_overlap": {
+            "n": 66,
+            "k": 8,
+            "rate": 0.121212,
+            "low": 0.062718,
+            "high": 0.221374,
+            "method": "wilson_95"
+          },
+          "exact_match": {
+            "n": 66,
+            "k": 0,
+            "rate": 0.0,
+            "low": 0.0,
+            "high": 0.055003,
+            "method": "wilson_95"
+          },
+          "jaccard": {
+            "n": 66,
+            "mean": 0.020768,
+            "low": 0.005165,
+            "high": 0.042136,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "precision": {
+            "n": 66,
+            "mean": 0.033965,
+            "low": 0.006944,
+            "high": 0.073232,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "recall": {
+            "n": 66,
+            "mean": 0.039562,
+            "low": 0.01431,
+            "high": 0.069444,
+            "method": "cve_bootstrap_percentile_95",
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mean_pred_size": 4.757576,
+          "mean_gold_size": 3.166667,
+          "mean_inter_size": 0.121212
+        }
+      }
+    }
+  },
+  "inventory": {
+    "capec_gold_technique_count": 189,
+    "t1190_in_capec_gold": false,
+    "primary_cves_with_t1190_in_union": 70,
+    "primary_cves_with_t1190_as_exploitation": 68,
+    "primary_complete_paths_containing_t1190": 0,
+    "locked_eligible_complete_paths_containing_t1190": 0,
+    "locked_eligible_complete_paths": 3167
+  },
+  "dependence": {
+    "circl_vs_ctid_kev_native": {
+      "n": 419,
+      "mean_jaccard_native": 0.974978,
+      "mean_jaccard_aligned": 0.978481,
+      "exact_aligned": {
+        "n": 419,
+        "k": 397,
+        "rate": 0.947494,
+        "low": 0.921784,
+        "high": 0.965073,
+        "method": "wilson_95"
+      }
+    },
+    "circl_vs_original_ctid_csv": {
+      "shared_cves": 812,
+      "scored_cves": 812,
+      "any_overlap": {
+        "n": 812,
+        "k": 811,
+        "rate": 0.998768,
+        "low": 0.993057,
+        "high": 0.999783,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 812,
+        "k": 752,
+        "rate": 0.926108,
+        "low": 0.90604,
+        "high": 0.942164,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 812,
+        "mean": 0.963424,
+        "low": 0.953612,
+        "high": 0.972537,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      }
+    },
+    "cve2attck_enterprise_vs_original_ctid": {
+      "shared_cves": 773,
+      "scored_cves": 769,
+      "any_overlap": {
+        "n": 769,
+        "k": 703,
+        "rate": 0.914174,
+        "low": 0.89226,
+        "high": 0.931971,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 769,
+        "k": 424,
+        "rate": 0.551365,
+        "low": 0.516045,
+        "high": 0.586176,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 769,
+        "mean": 0.708584,
+        "low": 0.683891,
+        "high": 0.733127,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      }
+    },
+    "cve2attck_enterprise_vs_circl": {
+      "shared_cves": 792,
+      "scored_cves": 788,
+      "any_overlap": {
+        "n": 788,
+        "k": 711,
+        "rate": 0.902284,
+        "low": 0.879559,
+        "high": 0.921106,
+        "method": "wilson_95"
+      },
+      "exact_match": {
+        "n": 788,
+        "k": 411,
+        "rate": 0.521574,
+        "low": 0.486676,
+        "high": 0.556262,
+        "method": "wilson_95"
+      },
+      "jaccard": {
+        "n": 788,
+        "mean": 0.684204,
+        "low": 0.658493,
+        "high": 0.709806,
+        "method": "cve_bootstrap_percentile_95",
+        "n_boot": 2000,
+        "seed": 42
+      }
+    },
+    "note": "These comparisons measure source dependence. They are not independent replications of CTID."
+  },
+  "path_vs_circl_derived_primary": {
+    "n": 201,
+    "any_overlap": {
+      "n": 201,
+      "k": 63,
+      "rate": 0.313433,
+      "low": 0.253309,
+      "high": 0.380554,
+      "method": "wilson_95"
+    },
+    "exact_match": {
+      "n": 201,
+      "k": 3,
+      "rate": 0.014925,
+      "low": 0.005089,
+      "high": 0.042956,
+      "method": "wilson_95"
+    },
+    "jaccard": {
+      "n": 201,
+      "mean": 0.141573,
+      "low": 0.105805,
+      "high": 0.179351,
+      "method": "cve_bootstrap_percentile_95",
+      "n_boot": 2000,
+      "seed": 42
+    },
+    "precision": {
+      "n": 201,
+      "mean": 0.3038,
+      "low": 0.242854,
+      "high": 0.367037,
+      "method": "cve_bootstrap_percentile_95",
+      "n_boot": 2000,
+      "seed": 42
+    },
+    "recall": {
+      "n": 201,
+      "mean": 0.114766,
+      "low": 0.082657,
+      "high": 0.148984,
+      "method": "cve_bootstrap_percentile_95",
+      "n_boot": 2000,
+      "seed": 42
+    },
+    "mean_pred_size": 1.965174,
+    "mean_gold_size": 13.477612,
+    "mean_inter_size": 1.840796
+  },
+  "prediction_case_series": {
+    "note": "Saved Phase 26 K=20 top-10 lists exist for locked Task 3 test CVEs only. Phase 27 rankings were not archived. These scores are not comparable to Task 3 Hits@10 0.303.",
+    "locked_test_ctid_cases": 14,
+    "cases_with_saved_phase26_top10": 5,
+    "top10_any_overlap_union_aligned": {
+      "n": 5,
+      "k": 1,
+      "rate": 0.2,
+      "low": 0.036224,
+      "high": 0.624465,
+      "method": "wilson_95"
+    },
+    "top10_any_overlap_exploitation_aligned": {
+      "n": 5,
+      "k": 0,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.434482,
+      "method": "wilson_95"
+    },
+    "cases": [
+      {
+        "cve_id": "CVE-2023-1389",
+        "snapshot_cwes": [
+          "CWE-77"
+        ],
+        "complete_path": false,
+        "path": [],
+        "ctid_union_native": [
+          "T1041",
+          "T1070",
+          "T1106",
+          "T1496",
+          "T1498"
+        ],
+        "ctid_union_aligned": [
+          "T1041",
+          "T1070",
+          "T1106",
+          "T1496",
+          "T1498"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1106"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": false
+      },
+      {
+        "cve_id": "CVE-2023-2136",
+        "snapshot_cwes": [
+          "CWE-190"
+        ],
+        "complete_path": false,
+        "path": [],
+        "ctid_union_native": [
+          "T1204.001"
+        ],
+        "ctid_union_aligned": [
+          "T1204.001"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1204.001"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": false
+      },
+      {
+        "cve_id": "CVE-2023-23397",
+        "snapshot_cwes": [
+          "CWE-20",
+          "CWE-294"
+        ],
+        "complete_path": true,
+        "path": [
+          "T1021",
+          "T1021.002",
+          "T1027",
+          "T1036.001",
+          "T1114.002",
+          "T1133",
+          "T1134.001",
+          "T1539",
+          "T1550.002",
+          "T1550.003",
+          "T1550.004",
+          "T1553.002",
+          "T1557",
+          "T1558",
+          "T1558.003",
+          "T1574.006",
+          "T1574.007"
+        ],
+        "ctid_union_native": [
+          "T1078",
+          "T1203",
+          "T1550.002"
+        ],
+        "ctid_union_aligned": [
+          "T1078",
+          "T1203",
+          "T1550.002"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1203"
+        ],
+        "path_overlap_union_aligned": [
+          "T1550.002"
+        ],
+        "saved_phase26_top10": [
+          "T0885",
+          "T1205",
+          "T1205.001",
+          "T0846.001",
+          "T1499.001",
+          "T1095",
+          "T1205.002",
+          "T1404",
+          "T1423",
+          "T0890"
+        ],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": true
+      },
+      {
+        "cve_id": "CVE-2023-2533",
+        "snapshot_cwes": [
+          "CWE-352"
+        ],
+        "complete_path": false,
+        "path": [],
+        "ctid_union_native": [
+          "T1059",
+          "T1547",
+          "T1566.002"
+        ],
+        "ctid_union_aligned": [
+          "T1059",
+          "T1547",
+          "T1566.002"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1566.002"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": false
+      },
+      {
+        "cve_id": "CVE-2023-27524",
+        "snapshot_cwes": [
+          "CWE-1188"
+        ],
+        "complete_path": true,
+        "path": [
+          "T1211",
+          "T1542.002",
+          "T1556"
+        ],
+        "ctid_union_native": [
+          "T1078",
+          "T1190"
+        ],
+        "ctid_union_aligned": [
+          "T1078",
+          "T1190"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1190"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [
+          "T1563",
+          "T1550.004",
+          "T1539",
+          "T1563.002",
+          "T1550.001",
+          "T0885",
+          "T1205",
+          "T1212",
+          "T1556",
+          "T1110"
+        ],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": true
+      },
+      {
+        "cve_id": "CVE-2023-28229",
+        "snapshot_cwes": [
+          "CWE-591"
+        ],
+        "complete_path": false,
+        "path": [],
+        "ctid_union_native": [
+          "T1068",
+          "T1078"
+        ],
+        "ctid_union_aligned": [
+          "T1068",
+          "T1078"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1078"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": false
+      },
+      {
+        "cve_id": "CVE-2023-29300",
+        "snapshot_cwes": [
+          "CWE-502"
+        ],
+        "complete_path": false,
+        "path": [],
+        "ctid_union_native": [
+          "T1105",
+          "T1190"
+        ],
+        "ctid_union_aligned": [
+          "T1105",
+          "T1190"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1190"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": false
+      },
+      {
+        "cve_id": "CVE-2023-33246",
+        "snapshot_cwes": [
+          "CWE-94"
+        ],
+        "complete_path": true,
+        "path": [
+          "T1027.006",
+          "T1027.009",
+          "T1564.009"
+        ],
+        "ctid_union_native": [
+          "T1059",
+          "T1190",
+          "T1608.001"
+        ],
+        "ctid_union_aligned": [
+          "T1059",
+          "T1190",
+          "T1608.001"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1190"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [
+          "T1027.010",
+          "T1505.001",
+          "T1027.018",
+          "T1203",
+          "T1132.002",
+          "T1132",
+          "T1417",
+          "T1631",
+          "T1056",
+          "T1574.007"
+        ],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": true
+      },
+      {
+        "cve_id": "CVE-2023-34362",
+        "snapshot_cwes": [
+          "CWE-89"
+        ],
+        "complete_path": false,
+        "path": [],
+        "ctid_union_native": [
+          "T1005",
+          "T1059",
+          "T1082",
+          "T1105",
+          "T1136",
+          "T1190",
+          "T1531"
+        ],
+        "ctid_union_aligned": [
+          "T1005",
+          "T1059",
+          "T1082",
+          "T1105",
+          "T1136",
+          "T1190",
+          "T1531"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1190"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": false
+      },
+      {
+        "cve_id": "CVE-2023-38950",
+        "snapshot_cwes": [
+          "CWE-22"
+        ],
+        "complete_path": false,
+        "path": [],
+        "ctid_union_native": [
+          "T1005",
+          "T1190"
+        ],
+        "ctid_union_aligned": [
+          "T1005",
+          "T1190"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1190"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": false
+      },
+      {
+        "cve_id": "CVE-2023-44487",
+        "snapshot_cwes": [
+          "CWE-400"
+        ],
+        "complete_path": true,
+        "path": [
+          "T1499"
+        ],
+        "ctid_union_native": [
+          "T1190",
+          "T1499"
+        ],
+        "ctid_union_aligned": [
+          "T1190",
+          "T1499"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1190"
+        ],
+        "path_overlap_union_aligned": [
+          "T1499"
+        ],
+        "saved_phase26_top10": [
+          "T1071.001",
+          "T1499.002",
+          "T1499.003",
+          "T1036.012",
+          "T1498.001",
+          "T1456",
+          "T1574.009",
+          "T1496",
+          "T1499",
+          "T1505.004"
+        ],
+        "top10_overlap_union_aligned": [
+          "T1499"
+        ],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": true
+      },
+      {
+        "cve_id": "CVE-2023-49103",
+        "snapshot_cwes": [
+          "CWE-200"
+        ],
+        "complete_path": true,
+        "path": [
+          "T1007",
+          "T1016",
+          "T1018",
+          "T1033",
+          "T1036.005",
+          "T1046",
+          "T1049",
+          "T1057",
+          "T1069",
+          "T1082",
+          "T1083",
+          "T1087",
+          "T1111",
+          "T1120",
+          "T1124",
+          "T1134.001",
+          "T1135",
+          "T1217",
+          "T1550.004",
+          "T1574.006",
+          "T1574.007",
+          "T1590",
+          "T1592",
+          "T1595",
+          "T1615"
+        ],
+        "ctid_union_native": [
+          "T1005",
+          "T1190",
+          "T1552"
+        ],
+        "ctid_union_aligned": [
+          "T1005",
+          "T1190",
+          "T1552"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1190"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [
+          "T0885",
+          "T1205",
+          "T1205.001",
+          "T0846.001",
+          "T1499.001",
+          "T1095",
+          "T1205.002",
+          "T1423",
+          "T1595.001",
+          "T1497.003"
+        ],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": true
+      },
+      {
+        "cve_id": "CVE-2023-49897",
+        "snapshot_cwes": [
+          "CWE-78"
+        ],
+        "complete_path": false,
+        "path": [],
+        "ctid_union_native": [
+          "T1203",
+          "T1496",
+          "T1498"
+        ],
+        "ctid_union_aligned": [
+          "T1203",
+          "T1496",
+          "T1498"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1203"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": false
+      },
+      {
+        "cve_id": "CVE-2023-7024",
+        "snapshot_cwes": [
+          "CWE-787"
+        ],
+        "complete_path": false,
+        "path": [],
+        "ctid_union_native": [
+          "T1189",
+          "T1574"
+        ],
+        "ctid_union_aligned": [
+          "T1189",
+          "T1574"
+        ],
+        "ctid_exploitation_aligned": [
+          "T1189"
+        ],
+        "path_overlap_union_aligned": [],
+        "saved_phase26_top10": [],
+        "top10_overlap_union_aligned": [],
+        "top10_overlap_exploitation_aligned": [],
+        "task3_eligible": false
+      }
+    ]
+  },
+  "complete_path_agreements": [
+    {
+      "cve_id": "CVE-2023-23397",
+      "cwes": [
+        "CWE-20",
+        "CWE-294"
+      ],
+      "path": [
+        "T1021",
+        "T1021.002",
+        "T1027",
+        "T1036.001",
+        "T1114.002",
+        "T1133",
+        "T1134.001",
+        "T1539",
+        "T1550.002",
+        "T1550.003",
+        "T1550.004",
+        "T1553.002",
+        "T1557",
+        "T1558",
+        "T1558.003",
+        "T1574.006",
+        "T1574.007"
+      ],
+      "ctid_union_aligned": [
+        "T1078",
+        "T1203",
+        "T1550.002"
+      ],
+      "overlap": [
+        "T1550.002"
+      ],
+      "exploitation_overlap": []
+    },
+    {
+      "cve_id": "CVE-2023-44487",
+      "cwes": [
+        "CWE-400"
+      ],
+      "path": [
+        "T1499"
+      ],
+      "ctid_union_aligned": [
+        "T1190",
+        "T1499"
+      ],
+      "overlap": [
+        "T1499"
+      ],
+      "exploitation_overlap": []
+    },
+    {
+      "cve_id": "CVE-2023-46805",
+      "cwes": [
+        "CWE-287"
+      ],
+      "path": [
+        "T1040",
+        "T1134",
+        "T1185",
+        "T1505.003",
+        "T1548",
+        "T1550.001",
+        "T1557",
+        "T1563"
+      ],
+      "ctid_union_aligned": [
+        "T1078",
+        "T1190",
+        "T1505.003",
+        "T1555"
+      ],
+      "overlap": [
+        "T1505.003"
+      ],
+      "exploitation_overlap": []
+    },
+    {
+      "cve_id": "CVE-2024-4978",
+      "cwes": [
+        "CWE-506"
+      ],
+      "path": [
+        "T1001.002",
+        "T1027.003",
+        "T1027.004",
+        "T1027.009",
+        "T1195.001",
+        "T1195.002",
+        "T1218.001",
+        "T1221"
+      ],
+      "ctid_union_aligned": [
+        "T1005",
+        "T1071.001",
+        "T1105",
+        "T1195.002"
+      ],
+      "overlap": [
+        "T1195.002"
+      ],
+      "exploitation_overlap": [
+        "T1195.002"
+      ]
+    },
+    {
+      "cve_id": "CVE-2025-48928",
+      "cwes": [
+        "CWE-528",
+        "CWE-552"
+      ],
+      "path": [
+        "T1003",
+        "T1039",
+        "T1119",
+        "T1213",
+        "T1530",
+        "T1552.001",
+        "T1552.003",
+        "T1552.004",
+        "T1552.006",
+        "T1555",
+        "T1602"
+      ],
+      "ctid_union_aligned": [
+        "T1005",
+        "T1212",
+        "T1555"
+      ],
+      "overlap": [
+        "T1555"
+      ],
+      "exploitation_overlap": []
+    }
+  ],
+  "complete_path_disagreement_count": 61
+}
